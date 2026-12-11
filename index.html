@@ -1119,15 +1119,10 @@ function local(q){const sa=P.dialect==='saudi',n=P.name,me=P.for==='me',nm=P.biz
  for(const[re,f]of R)if(re.test(q))return ph+f();
  return ph+(sa?pick(['سؤال حلو، في التوأم الحقيقي أجاوب عليه من معلومات '+(me?'شغلك':'نشاطك')+' اللي تعلمتها منك، وإذا ما كنت متأكد أرجع لك','خلني أتأكد منك وأرجع للعميل، هذا اللي أسويه دايما إذا ما عندي معلومة أكيدة']):pick(['سؤال جميل، في التوأم الحقيقي أجيب عنه من معلومات '+(me?'عملك':'نشاطك')+' التي تعلمتها منك، وإن لم أتأكد أعود إليك','دعني أتأكد منك ثم أرد على العميل، هذا ما أفعله دائما حين لا أملك معلومة مؤكدة']))}
 
-/* start */
-renderTabs();renderOpts();paintAv();syncP();
-}
-
-
 /* ElevenLabs: smart text twin + live voice call */
 const EL_TEXT='agent_4601m9hsybr6es3trtex29khv9jp',EL_M='agent_4701m9gm47z7fqma5z4av2sa56pf',EL_F='agent_5501m9gm4rxgf6cvx0dvnxq7q7b4';
-var ELmod=null,tConv=null,tStart=null,tWait=null,tSkip=true,vConv=null,callOn=false;
-function elLib(){return ELmod||(ELmod=import('https://esm.sh/@elevenlabs/client').catch(e=>{ELmod=null;throw e}))}
+var ELmod=null,tConv=null,tStart=null,tWait=null,tSkip=true,vConv=null,callOn=false,callRun=0;
+function elLib(){return ELmod||(ELmod=import('https://esm.sh/@elevenlabs/client@1.40.1').catch(e=>{ELmod=null;throw e}))}
 function dyn(){const tone={friendly:'ودود ودافئ وقريب من الناس',formal:'رسمي ومحترم ومختصر',fun:'مرح وخفيف دم بدون مبالغة'}[P.tone];
  const who=P.for==='me'?`التوأم الرقمي لشخص${P.field?' يشتغل '+P.field:''}، تكتب وترد بأسلوبه وتساعده في منشوراته ورسائله`:`التوأم الرقمي لنشاط من نوع ${BIZ[P.biz]}${P.bizName?' اسمه «'+P.bizName+'»':''}، ترد على العملاء بأسلوب صاحب النشاط`;
  return{greeting:greet(),twin_name:P.name||'توأمي',persona:who,tone,dialect:P.dialect==='saudi'?'باللهجة السعودية البيضاء':'بالعربية الفصحى السهلة',
@@ -1146,17 +1141,38 @@ async function elAsk(q,partial){const c=await elText();await wait(tSkip?400:0);t
  return new Promise((ok,no)=>{const to=setTimeout(()=>{if(tWait){tWait=null;no(new Error('timeout'))}},25000);
   tWait={ok:m=>{clearTimeout(to);partial&&partial(m);ok(m)},no:e=>{clearTimeout(to);no(e)}};c.sendUserMessage(q)})}
 function elEnd(){const c=tConv;tConv=null;tStart=null;if(c)c.endSession().catch(()=>{})}
-async function callStart(){const f=!!FEM[A.ch],cl=$('#call'),vn=$('#vnote');callOn=true;cl.classList.add('rec');$('#callT').textContent='جاري الاتصال…';
- try{await navigator.mediaDevices.getUserMedia({audio:true});const {Conversation}=await elLib();elEnd();
-  vConv=await Conversation.startSession({agentId:f?EL_F:EL_M,connectionType:'webrtc',
-   onConnect:()=>{$('#callT').textContent='إنهاء المكالمة';vn.textContent='المكالمة شغالة، تكلم بشكل طبيعي'},
-   onModeChange:({mode})=>{avc.classList.toggle('talk',mode==='speaking');avc.classList.toggle('listen',mode==='listening')},
-   onMessage:({source,message})=>{const m=clean(message);if(!m)return;bub(source==='user'?'in':'out',m);hist.push({r:source==='user'?'me':'tw',t:m})},
-   onDisconnect:()=>callStop(true),onError:e=>console.warn('call',e)})}
- catch(e){console.warn('call',e);callStop(true);vn.textContent=e&&e.name==='NotAllowedError'?'لازم تسمح للمتصفح يستخدم المايك عشان تكلمه بالصوت':'ما قدرنا نبدأ المكالمة الحين، جرب بعد شوي'}}
-function callStop(quiet){const c=vConv;vConv=null;callOn=false;$('#call').classList.remove('rec');avc.classList.remove('talk','listen');if(c)c.endSession().catch(()=>{});if(!quiet)refreshVoice();else{$('#callT').textContent='كلّمه بالصوت'}}
+function callError(e){
+ const name=e&&e.name;
+ if(name==='NotAllowedError'||name==='SecurityError')return 'اسمح باستخدام المايك من إعدادات المتصفح، ثم جرب الاتصال مرة ثانية';
+ if(name==='NotFoundError')return 'ما لقينا مايك متصل، وصل المايك ثم جرب مرة ثانية';
+ if(name==='NotReadableError')return 'المايك مشغول أو غير متاح، أغلق التطبيق اللي يستخدمه وجرب مرة ثانية';
+ return 'ما قدرنا نتصل بخدمة الصوت، جرب الاتصال مرة ثانية';
+}
+async function callStart(){const f=!!FEM[A.ch],cl=$('#call'),vn=$('#vnote'),run=++callRun;
+ callOn=true;cl.classList.add('rec');$('#callT').textContent='إلغاء الاتصال';vn.textContent='جاري طلب المايك والاتصال بخدمة الصوت…';
+ let permissionStream=null;
+ try{
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('Microphone unavailable');
+  permissionStream=await navigator.mediaDevices.getUserMedia({audio:true});
+  if(run!==callRun)return;
+  const {Conversation}=await elLib();if(run!==callRun)return;elEnd();
+  const c=await Conversation.startSession({agentId:f?EL_F:EL_M,connectionType:'webrtc',dynamicVariables:dyn(),
+   onConnect:()=>{if(run!==callRun)return;$('#callT').textContent='إنهاء المكالمة';vn.textContent='المكالمة شغالة، تكلم بشكل طبيعي'},
+   onModeChange:({mode})=>{if(run!==callRun)return;avc.classList.toggle('talk',mode==='speaking');avc.classList.toggle('listen',mode==='listening')},
+   onMessage:({source,message})=>{if(run!==callRun)return;const m=clean(message);if(!m)return;bub(source==='user'?'in':'out',m);hist.push({r:source==='user'?'me':'tw',t:m})},
+   onDisconnect:()=>{if(run!==callRun)return;vConv=null;callStop(true);vn.textContent='انتهت المكالمة، تقدر تتصل مرة ثانية'},
+   onError:e=>{console.warn('call',e);if(run!==callRun)return;callStop(true);vn.textContent=callError(e)}});
+  if(run!==callRun){await c.endSession();return}vConv=c;
+ }catch(e){console.warn('call',e);if(run!==callRun)return;callStop(true);vn.textContent=callError(e)}
+ finally{if(permissionStream)permissionStream.getTracks().forEach(t=>t.stop())}}
+function callStop(quiet){++callRun;const c=vConv;vConv=null;callOn=false;$('#call').classList.remove('rec');avc.classList.remove('talk','listen');if(c)c.endSession().catch(()=>{});if(!quiet)refreshVoice();else{$('#callT').textContent='كلّمه بالصوت'}}
 $('#call').addEventListener('click',()=>{callOn?callStop():callStart()});
-window.addEventListener('pagehide',()=>{elEnd();if(vConv)vConv.endSession().catch(()=>{})});
+window.addEventListener('pagehide',()=>{elEnd();callStop(true)});
+window.addEventListener('hashchange',()=>{if(location.hash!=='#design'){elEnd();callStop(true)}});
+
+/* start after the conversation state is initialized */
+renderTabs();renderOpts();paintAv();syncP();
+}
 }
 </script>
 </body>
