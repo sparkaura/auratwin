@@ -1156,9 +1156,10 @@ async function callStart(){const f=!!FEM[A.ch],cl=$('#call'),vn=$('#vnote'),run=
   permissionStream=await navigator.mediaDevices.getUserMedia({audio:true});
   if(run!==callRun)return;
   const {Conversation}=await elLib();if(run!==callRun)return;elEnd();
-  const c=await Conversation.startSession({agentId:f?EL_F:EL_M,connectionType:'webrtc',dynamicVariables:dyn(),
+  permissionStream.getTracks().forEach(t=>t.stop());permissionStream=null;
+  const c=await Conversation.startSession({agentId:f?EL_F:EL_M,connectionType:'websocket',dynamicVariables:dyn(),
    onConnect:()=>{if(run!==callRun)return;$('#callT').textContent='إنهاء المكالمة';vn.textContent='المكالمة شغالة، تكلم بشكل طبيعي'},
-   onModeChange:({mode})=>{if(run!==callRun)return;avc.classList.toggle('talk',mode==='speaking');avc.classList.toggle('listen',mode==='listening')},
+   onModeChange:({mode})=>{if(run!==callRun)return;avc.classList.toggle('talk',mode==='speaking');avc.classList.toggle('listen',mode==='listening');vn.textContent=mode==='speaking'?'التوأم يتكلم الآن':'دورك تتكلم، المايك مفتوح'},
    onMessage:({source,message})=>{if(run!==callRun)return;const m=clean(message);if(!m)return;bub(source==='user'?'in':'out',m);hist.push({r:source==='user'?'me':'tw',t:m})},
    onDisconnect:()=>{if(run!==callRun)return;vConv=null;callStop(true);vn.textContent='انتهت المكالمة، تقدر تتصل مرة ثانية'},
    onError:e=>{console.warn('call',e);if(run!==callRun)return;callStop(true);vn.textContent=callError(e)}});
