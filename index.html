@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أورا توين | توأم رقمي بالذكاء الاصطناعي يرد ويكتب كأنه أنت</title>
+<meta name="description" content="أورا توين تبني لك ولنشاطك توأما رقميا بالذكاء الاصطناعي يرد على عملائك في واتساب وإنستقرام وتقييمات قوقل ويكتب محتواك بلهجتك، ووراه إنسان يراجعه كل أسبوع">
+<meta name="theme-color" content="#0A0705">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_SA"><meta property="og:site_name" content="أورا توين">
+<meta property="og:title" content="أورا توين | توأم رقمي بالذكاء الاصطناعي يرد ويكتب كأنه أنت"><meta property="og:description" content="أورا توين تبني لك ولنشاطك توأما رقميا بالذكاء الاصطناعي يرد على عملائك في واتساب وإنستقرام وتقييمات قوقل ويكتب محتواك بلهجتك، ووراه إنسان يراجعه كل أسبوع">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23FFE0B8'/%3E%3Cstop offset='.5' stop-color='%23EA7A3E'/%3E%3Cstop offset='1' stop-color='%23C04E27'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230A0705'/%3E%3Crect x='14' y='27' width='36' height='10' rx='5' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bukra.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/alex5.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" as="image" href="seq/001.webp">
+<style>
+/* VOICE: warm, calm, sure of itself; a studio for a premium Saudi service
+   IDEA: a dark cinema where each twin is lit by one warm orange light
+   PICTURE: cinematic orange-lit photography, and a real face once the video exists
+   COLOUR and TYPE: Spark Aura night ground, cream ink, amber to rust light; Bukra titles, Alexandria text, Monument for the Latin lockup
+   LAYOUT: one idea per section, wide air, pages instead of one long scroll */
+
+@font-face{font-family:Bukra;src:url(fonts/bukra.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Alex;src:url(fonts/alex5.woff) format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:Alex;src:url(fonts/alex7.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:Monument;src:url(fonts/monument.woff) format('woff');font-weight:400;font-display:swap}
+:root{color-scheme:dark;--bg:#0A0705;--bg2:#0F0A07;--ink:#FBF6F1;--soft:rgba(251,246,241,.74);--mute:rgba(251,246,241,.5);--line:rgba(255,226,204,.09);--line2:rgba(255,226,204,.17);--amber:#FAB75C;--orange:#EA7A3E;--rust:#C04E27;--grad:linear-gradient(120deg,#FFE0B8 0%,#FAB75C 34%,#EA7A3E 68%,#C04E27 100%);--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.95 Alex,Tahoma,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4{font-family:Bukra,Alex,sans-serif;font-weight:700;line-height:1.5;margin:0;text-wrap:balance}
+p,figure,dl,dd,ul,ol{margin:0}ul,ol{padding:0;list-style:none}a{color:inherit}img{display:block;max-width:100%}
+::selection{background:rgba(234,122,62,.45)}
+.lat{font-family:Monument,Arial,sans-serif;direction:ltr;unicode-bidi:isolate;font-weight:400}
+.wrap{width:min(1120px,100% - 2*max(5vw,20px));margin-inline:auto}
+.narrow{width:min(760px,100% - 2*max(5vw,20px));margin-inline:auto}
+.sec{padding-block:clamp(76px,9vw,128px)}.sec.tight{padding-block:clamp(56px,7vw,96px)}
+.alt{background:var(--bg2)}
+.eb{display:block;font:700 14px/1.7 Alex,sans-serif;color:var(--amber);margin-bottom:12px}
+.h2{font-size:clamp(27px,2.9vw,40px)}.h3{font-size:clamp(18.5px,1.45vw,21px)}
+.lead{font-size:clamp(16.5px,1.2vw,18px);color:var(--soft);max-width:60ch}
+.sh{max-width:680px;margin-bottom:clamp(36px,5vw,60px)}.sh .lead{margin-top:14px}.sh.c{margin-inline:auto;text-align:center}.sh.c .lead{margin-inline:auto}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.muted{color:var(--mute)}.soft{color:var(--soft)}
+.fine{font-size:14px;color:var(--mute);margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:700 15.5px/1 Alex,sans-serif;text-decoration:none;color:var(--ink);border:1px solid var(--line2);background:transparent;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.05)}
+.btn.pri{background:var(--grad);color:#1A0803;border-color:transparent;box-shadow:0 14px 34px -16px rgba(234,122,62,.85)}
+.btn.pri:hover{box-shadow:0 18px 42px -14px rgba(234,122,62,.95)}
+.btn.sm{min-height:42px;padding:0 20px;font-size:14.5px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.more{display:inline-flex;align-items:center;gap:10px;color:var(--amber);font-weight:700;text-decoration:none;margin-top:22px}
+.more::after{content:"←";transition:transform .35s var(--ease)}.more:hover::after{transform:translateX(-5px)}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:var(--amber);background:radial-gradient(circle at 50% 30%,rgba(250,183,92,.16),rgba(250,183,92,.03));border:1px solid rgba(250,183,92,.22)}
+.card{background:linear-gradient(180deg,rgba(255,240,228,.045),rgba(255,240,228,.012));border:1px solid var(--line);border-radius:22px}
+.ph-chip{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px dashed rgba(250,183,92,.7);color:var(--amber);font-weight:700;font-size:15px}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+[data-r]{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+[data-r].in{opacity:1;transform:none}[data-r="2"]{transition-delay:.12s}[data-r="3"]{transition-delay:.24s}[data-r="4"]{transition-delay:.36s}
+.view{animation:viewIn .7s var(--ease)}.view[hidden]{display:none}
+@keyframes viewIn{from{opacity:0}to{opacity:1}}
+.cur{position:fixed;z-index:0;left:0;top:0;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(234,122,62,.11),rgba(234,122,62,0) 62%);opacity:0;transition:opacity .6s}
+.cur.on{opacity:1}
+main{position:relative;z-index:1}
+.prog{position:fixed;z-index:45;top:0;inset-inline:0;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:100% 50%;pointer-events:none}
+.grain{position:fixed;z-index:60;inset:0;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .8 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* header */
+.hd{position:fixed;z-index:40;top:0;inset-inline:0;display:flex;align-items:center;gap:22px;padding:18px max(4vw,18px);transition:background .4s,padding .4s,border-color .4s;border-bottom:1px solid transparent}
+.hd.solid{background:rgba(10,7,5,.72);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);padding-block:12px;border-color:var(--line)}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;white-space:nowrap}
+.logo b{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:400}.logo b i{width:22px;height:8px;border-radius:8px;background:var(--grad)}
+.logo small{font-size:12px;opacity:.55}
+.nav{display:flex;gap:4px;margin-inline-start:auto}
+.nav a{font-size:15px;text-decoration:none;color:var(--soft);padding:8px 13px;border-radius:999px;transition:color .3s,background .3s}
+.nav a:hover,.nav a.on{color:var(--ink);background:rgba(255,255,255,.05)}
+.nav a.try{color:var(--amber);border:1px solid rgba(250,183,92,.35)}.nav a.try:hover,.nav a.try.on{color:#1A0803;background:var(--grad);border-color:transparent}
+.mbtn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-content:center;gap:6px;flex:none}
+.mbtn span{display:block;width:18px;height:1.6px;background:currentColor;border-radius:2px;transition:transform .4s var(--ease)}
+.menu-open .mbtn span:first-child{transform:translateY(3.8px) rotate(45deg)}.menu-open .mbtn span:last-child{transform:translateY(-3.8px) rotate(-45deg)}
+@media(max-width:1060px){.nav{display:none}.hd .btn{margin-inline-start:auto}}
+@media(max-width:560px){.logo small{display:none}.hd .btn{display:none}.mbtn{margin-inline-start:auto}}
+.menu{position:fixed;z-index:35;inset:0;background:radial-gradient(70% 60% at 80% 10%,rgba(192,78,39,.22),transparent 70%),rgba(10,7,5,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:110px max(6vw,22px) 40px;overflow:auto;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+.menu-open .menu{opacity:1;visibility:visible}
+.menu .mg{width:min(1120px,100%);margin-inline:auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px}
+.menu .big a{display:flex;align-items:baseline;gap:14px;font:700 clamp(26px,3.4vw,40px)/1.6 Bukra,sans-serif;text-decoration:none;color:var(--soft);transition:color .3s}
+.menu .big a:hover,.menu .big a.on{color:var(--ink)}.menu .big a small{font:500 14px Alex,sans-serif;color:var(--mute)}
+.menu .side p{color:var(--amber);font-weight:700;font-size:14px;margin:6px 0 8px}
+.menu .side a{display:block;color:var(--soft);text-decoration:none;font-size:16px;padding:5px 0}.menu .side a:hover{color:var(--ink)}
+.menu .side .btn{margin-top:22px;color:#1A0803}
+@media(max-width:760px){.menu .mg{grid-template-columns:minmax(0,1fr);gap:26px}}
+
+/* footer */
+.ft{position:relative;z-index:1;border-top:1px solid var(--line);padding:clamp(44px,6vw,72px) 0 34px;background:radial-gradient(60% 80% at 15% 0%,rgba(192,78,39,.12),transparent 70%),var(--bg)}
+.ft .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:26px;padding-bottom:44px;border-bottom:1px solid var(--line)}
+.ft .say{font:700 clamp(26px,3vw,40px)/1.5 Bukra,sans-serif}
+.ft .cols{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:30px;padding-block:0 44px}
+.ft .cols p.t{color:var(--amber);font-weight:700;font-size:14px;margin-bottom:10px}
+.ft .cols a{display:block;color:var(--soft);text-decoration:none;font-size:15px;padding:4px 0}.ft .cols a:hover{color:var(--ink)}
+.ft .about{color:var(--mute);font-size:14.5px;max-width:34ch}
+.ft .lock{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}.ft .lock b{font-size:17px;font-weight:400}.ft .lock small{font-size:12px;opacity:.55}
+.ft .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:var(--mute);font-size:13.5px;padding-top:22px;border-top:1px solid var(--line)}
+@media(max-width:860px){.ft .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .cols>div:first-child{grid-column:1/-1}}
+
+/* page hero (inner pages) */
+.ph{position:relative;padding:clamp(128px,15vw,180px) 0 clamp(56px,7vw,90px);overflow:hidden}
+.ph::before{content:"";position:absolute;inset:-20% -10% auto auto;width:60%;aspect-ratio:1;background:radial-gradient(circle,rgba(234,122,62,.16),transparent 62%);pointer-events:none}
+.ph::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,rgba(10,7,5,0),var(--bg));pointer-events:none}
+.ph .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(34px,6vw,84px);align-items:center}
+.ph h1{font-size:clamp(32px,3.8vw,52px)}.ph .lead{margin-top:18px}
+.ph figure{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 40px 100px -50px rgba(234,122,62,.6)}
+.ph figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:kb 18s ease-in-out infinite alternate}
+.ph figure::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 40%,rgba(10,7,5,.55))}
+@keyframes kb{to{transform:scale(1.14) translateY(-2%)}}
+.ph.txt .wrap{grid-template-columns:minmax(0,1fr)}.ph.txt h1{font-size:clamp(30px,3.4vw,46px)}
+@media(max-width:860px){.ph .wrap{grid-template-columns:minmax(0,1fr)}.ph figure{aspect-ratio:16/11}}
+
+/* shared blocks */
+.lines{border-top:1px solid var(--line)}
+.lines>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.lines h3{font-size:clamp(19px,1.6vw,23px)}.lines p{color:var(--soft)}
+@media(max-width:700px){.lines>div{grid-template-columns:minmax(0,1fr);gap:4px}}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,52px) clamp(22px,3vw,40px)}
+.feats.two{grid-template-columns:repeat(2,minmax(0,1fr))}.feats.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.feat .ico{margin-bottom:18px}.feat h3{font-size:19px;margin-bottom:6px}.feat p{color:var(--soft);font-size:15.5px}
+@media(max-width:900px){.feats,.feats.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.feats,.feats.two,.feats.four{grid-template-columns:minmax(0,1fr)}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(34px,6vw,90px);align-items:center}
+.split figure{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.4}
+.split figure img{width:100%;height:100%;object-fit:cover}
+.split figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(10,7,5,.7))}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.split figure{aspect-ratio:16/11}}
+.ticks{display:grid;gap:12px;margin-top:22px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;color:var(--soft)}.ticks li .ic{color:var(--amber);margin-top:5px;width:19px;height:19px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;top:9px;inset-inline:0;height:1px;background:linear-gradient(90deg,transparent,var(--rust),var(--amber),var(--rust),transparent)}
+.steps li{position:relative;padding-top:40px}
+.steps li::before{content:"";position:absolute;top:2px;inset-inline-start:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--amber);box-shadow:0 0 18px rgba(250,183,92,.6)}
+.steps .d{font-size:13.5px;color:var(--amber);font-weight:700}.steps h3{font-size:18px;margin:2px 0 6px}.steps p{color:var(--soft);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:24px}.steps::before{top:0;bottom:0;inset-inline:7px auto;width:1px;height:auto;background:linear-gradient(180deg,var(--rust),var(--amber),var(--rust))}.steps li{padding:0;padding-inline-start:40px}}
+.chat{display:grid;gap:10px}
+.bub{max-width:84%;padding:11px 16px;border-radius:18px;font-size:15px;line-height:1.75;width:fit-content}
+.bub.in{background:rgba(255,255,255,.07);border-start-start-radius:6px}
+.bub.out{margin-inline-start:auto;background:linear-gradient(135deg,rgba(250,183,92,.95),rgba(234,122,62,.95));color:#1E0A04;border-start-end-radius:6px}
+.bub small{display:block;font-size:12.5px;opacity:.65;margin-top:2px}
+.who{font-size:13px;color:var(--mute);margin-bottom:-2px}
+.qa{display:grid;gap:10px}
+.qa details{border:1px solid var(--line);border-radius:18px;padding:0 22px;background:rgba(255,240,228,.02);transition:background .3s,border-color .3s}
+.qa details[open]{background:rgba(255,240,228,.04);border-color:var(--line2)}
+.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 0;font:700 17px/1.7 Alex,sans-serif}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";flex:none;width:10px;height:10px;border-right:1.6px solid var(--amber);border-bottom:1.6px solid var(--amber);transform:rotate(45deg);transition:transform .4s var(--ease);margin-top:-5px}
+.qa details[open] summary::after{transform:rotate(225deg);margin-top:5px}
+.qa details p{padding:0 0 20px;color:var(--soft);max-width:70ch}
+.cta{position:relative;text-align:center;overflow:hidden;padding-block:clamp(96px,13vw,170px)}
+.cta::before{content:"";position:absolute;left:50%;top:50%;width:min(900px,130vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(234,122,62,.24),rgba(192,78,39,.08) 40%,transparent 66%);animation:breathe 9s ease-in-out infinite;pointer-events:none}
+@keyframes breathe{50%{transform:translate(-50%,-50%) scale(1.12);opacity:.8}}
+.cta h2{position:relative;font-size:clamp(36px,4.6vw,64px);line-height:1.45}
+.cta .lead{position:relative;margin:16px auto 0}.cta .acts{position:relative;justify-content:center}
+.tbl{width:100%;border-collapse:collapse;font-size:15.5px}
+.tbl th,.tbl td{text-align:start;padding:15px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{color:var(--mute);font-weight:700;font-size:14px}
+.tbl td:first-child{color:var(--ink);font-weight:700}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:8px 16px;border-radius:999px;border:1px solid var(--line2);font-size:15px;color:var(--soft)}
+.legal{padding-block:0 clamp(80px,10vw,130px)}
+.legal .toc{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:46px}
+.legal .toc a{font-size:14px;color:var(--soft);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:6px 14px}.legal .toc a:hover{color:var(--ink)}
+.legal section{padding-block:26px;border-top:1px solid var(--line);scroll-margin-top:96px}
+.legal h2{font-size:22px;margin-bottom:12px}
+.legal li{position:relative;padding-inline-start:22px;color:var(--soft);margin-top:10px}
+.legal li::before{content:"";position:absolute;inset-inline-start:2px;top:.85em;width:7px;height:7px;border-radius:50%;background:var(--amber)}
+.legal p{color:var(--soft);margin-top:10px}
+.upd{display:inline-block;margin-top:16px;font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}[data-r]{opacity:1;transform:none}}
+
+/* home stage: her face turns in the middle while the story changes around her */
+.stage{position:relative;height:470vh}
+.st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;--ph:min(70vh,660px);--pw:calc(var(--ph)*.889);--gap:max(4.5vw,22px);--side:calc((100% - var(--pw))/2 - var(--gap) - 28px)}
+.st-glow{position:absolute;left:50%;bottom:-12%;width:calc(var(--pw)*2.3);height:calc(var(--ph)*1.55);transform:translateX(-50%);background:radial-gradient(closest-side,rgb(54,18,7) 0%,rgba(54,18,7,.92) 40%,rgba(28,10,5,.55) 70%,rgba(10,7,5,0) 100%);pointer-events:none}
+.aura{position:absolute;z-index:1;border-radius:50%;pointer-events:none;mix-blend-mode:screen}
+.a1{width:40vw;aspect-ratio:1;right:-8%;top:-12%;background:radial-gradient(circle,rgba(234,122,62,.13),transparent 64%);animation:drift 14s ease-in-out infinite alternate}
+.a2{width:30vw;aspect-ratio:1;left:-6%;bottom:-10%;background:radial-gradient(circle,rgba(250,183,92,.08),transparent 64%);animation:drift 19s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(5%,-7%) scale(1.1)}}
+.pfig{position:absolute;z-index:1;left:50%;bottom:0;width:var(--pw);height:var(--ph);margin:0;transform:translateX(-50%) scale(calc(1 + var(--p,0)*.03));transform-origin:50% 100%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 17%,#000 83%,transparent 100%),linear-gradient(180deg,transparent 0,#000 8%,#000 72%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 17%,#000 83%,transparent 100%),linear-gradient(180deg,transparent 0,#000 8%,#000 72%,transparent 100%);mask-composite:intersect}
+.pfig img,.pfig canvas{position:absolute;inset:0;width:100%;height:100%}
+.pfig img{object-fit:cover;object-position:50% 30%}
+.pfig canvas{opacity:0;transition:opacity 1.4s var(--ease)}.stage.ready .pfig canvas{opacity:1}.stage.seq .pfig img{display:none}
+.chp{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:var(--v,0);visibility:hidden}
+.chp.vis{visibility:visible}.chp.on .ss,.chp.on .se,.chp.on .cap{pointer-events:auto}
+.ss,.se{position:absolute;top:52%;width:var(--side)}
+.ss{inset-inline-start:var(--gap);transform:translate(calc((1 - var(--v,0))*36px),-50%)}
+.se{inset-inline-end:var(--gap);transform:translate(calc((1 - var(--v,0))*-36px),-50%);display:grid;gap:14px;justify-items:start}
+.hh{font-size:clamp(42px,4.6vw,66px);line-height:1.45}
+.sh2{font-size:clamp(25px,2.3vw,33px)}
+.sl{color:var(--soft);font-size:clamp(15.5px,1.1vw,17px);margin-top:12px;max-width:38ch}
+.st .acts{margin-top:24px}.st .ticks{margin-top:16px}.st .ticks li{font-size:15.5px}
+.gc{display:block;width:min(100%,340px);padding:16px 18px;border-radius:18px;background:linear-gradient(160deg,rgba(255,240,228,.09),rgba(255,240,228,.025));border:1px solid rgba(255,226,204,.14);-webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);box-shadow:0 24px 60px -30px rgba(0,0,0,.75);color:var(--ink);text-decoration:none}
+.gh{display:flex;gap:10px;align-items:center;margin-bottom:8px}.gh .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#1A0803;flex:none}.gh .av .ic{width:17px;height:17px}
+.gh b{display:block;font-size:14px;line-height:1.5}.gh small{display:block;font-size:12px;color:var(--mute);line-height:1.4}
+.gc .bub{font-size:14px;max-width:94%;margin-top:6px;padding:8px 13px}
+.ex{display:block;font-size:11.5px;color:var(--mute);margin-top:8px}
+.stat b{display:block;font:700 clamp(23px,2.1vw,29px)/1.45 Bukra,sans-serif}.stat span{color:var(--soft);font-size:14px}
+.gt{font-weight:700;font-size:14.5px;margin-bottom:8px}
+.chips.sm{gap:7px}.chips.sm .chip{font-size:13px;padding:4px 11px}
+.meter{height:8px;border-radius:8px;background:rgba(255,255,255,.09);overflow:hidden;margin:6px 0 10px}.meter i{display:block;height:100%;width:calc(var(--v,0)*95%);background:var(--grad);border-radius:8px}
+.mv{font-size:13.5px;color:var(--soft)}
+.split3 .se{justify-items:end;text-align:end}
+.big{font:700 clamp(48px,5.6vw,84px)/1.25 Bukra,sans-serif}.bsub{font:700 clamp(21px,2vw,29px)/1.55 Bukra,sans-serif}.bl{color:var(--soft);font-size:15px;margin-top:14px;line-height:1.9}
+.metrics .gc{width:220px}.metrics .ss .gc:nth-child(2),.metrics .se .gc:nth-child(1){margin-inline-start:56px}
+.m b{display:block;font:700 clamp(24px,2.2vw,31px)/1.4 Bukra,sans-serif}.m span{font-size:13.5px;color:var(--soft)}
+.cap{position:absolute;z-index:3;left:50%;bottom:6vh;width:min(90%,560px);transform:translate(-50%,calc((1 - var(--v,0))*14px));text-align:center;font:700 clamp(17px,1.5vw,21px)/1.7 Bukra,sans-serif;text-shadow:0 2px 24px rgba(0,0,0,.7)}
+.tw{width:min(100%,360px);padding:14px 18px;transition:border-color .35s,background .35s}.tw:hover{border-color:rgba(250,183,92,.45)}
+.tw .k{display:block;font-size:12.5px;color:var(--amber);font-weight:700;line-height:1.6}
+.tw .r{display:flex;align-items:baseline;gap:12px}.tw b{font:700 19px/1.5 Bukra,sans-serif}.tw .pr{margin-inline-start:auto;color:var(--soft);font-size:13.5px;white-space:nowrap}.tw i{font-style:normal;color:var(--amber);transition:transform .35s var(--ease)}.tw:hover i{transform:translateX(-5px)}
+.dots{position:absolute;z-index:3;inset-inline-end:max(1.4vw,10px);top:50%;transform:translateY(-50%);display:grid;gap:4px}
+.dots button{width:26px;height:26px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:7px;height:7px;border-radius:7px;background:rgba(251,246,241,.28);transition:height .45s var(--ease),background .45s}
+.dots button.on::before{height:22px;background:var(--amber)}
+.cue{position:absolute;z-index:3;bottom:22px;left:50%;transform:translateX(-50%);display:grid;justify-items:center;gap:8px;font-size:13px;color:var(--mute);opacity:clamp(0,calc(1 - var(--p,0)*14),1)}
+.cue i{width:24px;height:38px;border:1.5px solid var(--mute);border-radius:14px;position:relative}
+.cue i::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:3px;background:var(--amber);animation:cue 1.9s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(-3px)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@media(max-width:1180px){.metrics .gc{width:200px}.metrics .ss .gc:nth-child(2),.metrics .se .gc:nth-child(1){margin-inline-start:24px}.gc{padding:14px 15px}}
+@media(max-width:900px){
+ .stage{height:430vh}
+ .st{--ph:min(60svh,560px)}
+ .ss{top:90px;inset-inline:20px;width:auto;transform:translateX(calc((1 - var(--v,0))*24px))}
+ .se{top:auto;bottom:16px;inset-inline:14px;width:auto;transform:translateX(calc((1 - var(--v,0))*-24px));display:flex;justify-content:center;align-items:flex-end;gap:10px}
+ .se .gc{flex:1 1 0;width:auto;max-width:360px;padding:12px 14px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+ .dsk{display:none!important}
+ .hh{font-size:40px}.sh2{font-size:24px}.sl{font-size:15px;max-width:none}.st .acts{margin-top:18px}
+ .split3 .ss{inset-inline:20px 51%}.split3 .se{top:90px;bottom:auto;inset-inline:51% 20px;display:block}
+ .big{font-size:46px}.bsub{font-size:19px}.bl{font-size:13.5px;margin-top:10px}
+ .metrics .ss,.metrics .se{top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;inset-inline:14px;transform:none}
+ .metrics .ss{bottom:122px}.metrics .se{bottom:16px}
+ .metrics .gc{width:auto;max-width:none;margin:0!important;padding:10px 12px}
+ .m b{font-size:21px}.m span{font-size:12.5px;line-height:1.6;display:block}
+ .metrics .cap{bottom:auto;top:92px;transform:translate(-50%,0);font-size:21px}
+ .twins .se{display:grid;gap:8px;justify-items:stretch}.twins .se .gc{max-width:none}
+ .tw{padding:10px 14px}.tw b{font-size:17px}
+ .dots,.cue{display:none}
+}
+/* manifesto */
+.mt{font:700 clamp(22px,2.5vw,32px)/1.95 Bukra,sans-serif;text-align:center;text-wrap:balance}
+.mt span{color:rgba(251,246,241,.14);transition:color .6s var(--ease)}.mt span.lit{color:var(--ink)}
+/* try the twin */
+.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(40px,7vw,110px);align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tabs button{font:700 15px/1 Alex,sans-serif;color:var(--soft);background:transparent;border:1px solid var(--line2);border-radius:999px;padding:12px 18px;cursor:pointer;transition:all .35s var(--ease)}
+.tabs button[aria-selected=true]{color:#1A0803;background:var(--grad);border-color:transparent}
+.qbox{display:grid;gap:10px;margin-top:18px}
+.qbtn{font:500 16px/1.6 Alex,sans-serif;text-align:start;color:var(--ink);background:rgba(255,240,228,.03);border:1px solid var(--line);border-radius:16px;padding:14px 18px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;transition:all .35s var(--ease)}
+.qbtn::after{content:"←";color:var(--amber);transition:transform .35s var(--ease)}
+.qbtn:hover{border-color:var(--line2);background:rgba(255,240,228,.06)}.qbtn:hover::after{transform:translateX(-5px)}
+.phone{position:relative;border-radius:42px;padding:12px;background:linear-gradient(160deg,#2a1a12,#0d0806);border:1px solid var(--line2);box-shadow:0 50px 120px -40px rgba(234,122,62,.45),inset 0 1px 0 rgba(255,255,255,.06)}
+.phone .scr{border-radius:32px;overflow:hidden;background:radial-gradient(120% 60% at 50% 0%,rgba(234,122,62,.12),transparent 60%),#0c0806;display:flex;flex-direction:column;height:560px}
+.pt{display:flex;align-items:center;gap:12px;padding:18px 18px 14px;border-bottom:1px solid var(--line)}
+.pt .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#1A0803}
+.pt b{display:block;font-size:15px}.pt small{display:block;font-size:12.5px;color:var(--mute);line-height:1.4}
+.pbody{flex:1 1 0;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:18px 14px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.pbody>*{flex:none}.phone .pt,.phone .pin{flex:none}
+.bub.sys{margin-inline:auto;background:none;color:var(--mute);font-size:13.5px}
+.typing{display:flex;gap:5px;align-items:center;min-height:42px}
+.typing i{width:6px;height:6px;border-radius:50%;background:#1E0A04;animation:blink 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.pin{margin:10px 12px 14px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:14px}
+@media(max-width:900px){.dg{grid-template-columns:minmax(0,1fr);gap:22px}.dg>div:first-child{display:contents}.dg .sh{order:1;margin-bottom:0}.dg .tabs{order:2;margin-top:0}.dg .phone{order:3}.dg .qbox{order:4;margin-top:0}.dg .fine{order:5;margin-top:0}.phone{max-width:400px;width:100%;margin-inline:auto}.phone .scr{height:440px}}
+/* three twins */
+.paths{border-top:1px solid var(--line)}
+.path{position:relative;display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.5fr) 180px 30px;gap:20px;align-items:center;padding:30px 8px;border-bottom:1px solid var(--line);text-decoration:none;overflow:hidden;isolation:isolate}
+.path::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,rgba(234,122,62,.14),transparent 70%);opacity:0;transition:opacity .5s var(--ease)}
+.path:hover::before{opacity:1}
+.path .pk{font-size:14px;color:var(--amber);font-weight:700}.path .pnm{font:700 clamp(22px,2.2vw,30px)/1.5 Bukra,sans-serif}
+.path .pd{color:var(--soft)}.path .pp{color:var(--soft);font-size:15px;white-space:nowrap}.path .go{color:var(--amber);font-size:22px;transition:transform .45s var(--ease)}
+.path:hover .go{transform:translateX(-8px)}
+@media(max-width:860px){.path{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:24px 4px}.path .pk{grid-column:1/-1}.path .pd{grid-column:1/-1}.path .pp{grid-column:1}.path .go{grid-row:2;grid-column:2}}
+/* founding seats */
+.seats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.seat{padding:clamp(26px,3vw,40px);display:grid;gap:10px;position:relative;overflow:hidden}
+.seat::after{content:"";position:absolute;inset:auto -20% -60% auto;width:70%;aspect-ratio:1;background:radial-gradient(circle,rgba(234,122,62,.18),transparent 62%);pointer-events:none}
+.seat .n{font:700 clamp(50px,5vw,72px)/1.25 Bukra,sans-serif}.seat h3{font-size:22px}.seat p{color:var(--soft)}
+@media(max-width:760px){.seats{grid-template-columns:minmax(0,1fr)}}
+.big-n{font:700 clamp(44px,5vw,68px)/1.2 Bukra,sans-serif}
+.wk{display:grid;gap:0;border-top:1px solid var(--line)}
+.wk div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.wk b{color:var(--amber);font-size:15px}.wk span{color:var(--soft)}
+.plan-mini{padding:clamp(26px,3vw,38px);display:grid;gap:8px}
+.plan-mini .p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.plan-mini .p b{font:700 clamp(40px,4.4vw,56px)/1.2 Bukra,sans-serif}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.plan{padding:28px 24px;display:flex;flex-direction:column;gap:6px;position:relative}
+.plan .pn{font:700 22px/1.5 Bukra,sans-serif}.plan .pw{color:var(--mute);font-size:14.5px}
+.plan .pv{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;margin-top:16px}.plan .pv b{font:700 clamp(36px,3.2vw,46px)/1.2 Bukra,sans-serif}.plan .pv span{color:var(--soft);font-size:14.5px}
+.plan .ps{color:var(--soft);font-size:14.5px}
+.plan .ticks{margin-top:18px;flex:1;align-content:start}.plan .ticks li{font-size:15px}
+.plan .btn{margin-top:24px}
+.plan.hot{border-color:rgba(250,183,92,.45);background:radial-gradient(120% 60% at 50% 0%,rgba(234,122,62,.16),transparent 70%),linear-gradient(180deg,rgba(255,240,228,.05),rgba(255,240,228,.012))}
+.plan .tagp{position:absolute;top:-13px;inset-inline-start:22px;font-size:12.5px;font-weight:700;color:#1A0803;background:var(--grad);padding:3px 12px;border-radius:999px}
+@media(max-width:1060px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.plans{grid-template-columns:minmax(0,1fr)}}
+.cmp{min-width:760px}.cmp td,.cmp th{font-size:14.5px}.cmp td{color:var(--soft)}.cmp td:first-child{color:var(--ink)}
+.cmp th:not(:first-child),.cmp td:not(:first-child){text-align:center}
+.calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);padding:clamp(26px,4vw,48px);align-items:center}
+.seg{border:0;padding:0;margin:0 0 24px;display:flex;flex-wrap:wrap;gap:8px}.seg legend{font-size:14px;color:var(--mute);margin-bottom:10px;padding:0}
+.seg label{cursor:pointer}.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-block;padding:11px 18px;border-radius:999px;border:1px solid var(--line2);font-weight:700;font-size:15px;color:var(--soft);transition:all .3s var(--ease)}
+.seg input:checked+span{background:var(--grad);color:#1A0803;border-color:transparent}.seg input:focus-visible+span{outline:2px solid var(--amber);outline-offset:3px}
+.rng{display:grid;gap:10px;margin-top:18px;font-size:15.5px;color:var(--soft)}.rng b{color:var(--ink)}
+.rng input{width:100%;accent-color:var(--orange);height:28px}
+.cout{text-align:center;padding:24px;border-radius:20px;background:radial-gradient(circle at 50% 30%,rgba(234,122,62,.16),transparent 70%);border:1px solid var(--line)}
+.cout .big-n{display:block;margin:4px 0}
+@media(max-width:820px){.calc{grid-template-columns:minmax(0,1fr)}}
+.addons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;border-top:1px solid var(--line)}
+.addons div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}.addons b{font-weight:700}.addons span{color:var(--soft);text-align:end}
+@media(max-width:760px){.addons{grid-template-columns:minmax(0,1fr)}}
+/* contact */
+.chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ch{padding:26px 24px;display:grid;gap:8px;justify-items:start}.ch h3{font-size:20px;margin-top:10px}.ch p{color:var(--soft);font-size:15px}
+.sayrows{display:grid;gap:14px}
+.sayrow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:22px 24px}
+.sayrow .w{font:700 clamp(22px,2.4vw,30px)/1.5 Bukra,sans-serif}.sayrow .eb{margin:0}.sayrow .cfb{font-size:13.5px;color:var(--amber);min-height:1.4em;margin-top:6px;text-align:center}
+@media(max-width:760px){.chan{grid-template-columns:minmax(0,1fr)}}
+.dl{display:grid;gap:0;border-top:1px solid var(--line)}.dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.dl b{color:var(--amber)}.dl span{color:var(--soft)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.duo>div{padding:clamp(24px,3vw,36px)}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+.story p{color:var(--soft);font-size:clamp(16.5px,1.2vw,18px);margin-top:18px}
+
+.lg{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.lg .toc{position:sticky;top:100px;display:grid;gap:0;margin:0;border-inline-start:1px solid var(--line)}
+.lg .toc a{display:block;border:0;border-radius:0;padding:7px 18px;font-size:14px;line-height:1.7;color:var(--mute);text-decoration:none;border-inline-start:2px solid transparent;margin-inline-start:-1.5px;transition:color .3s,border-color .3s}
+.lg .toc a:hover,.lg .toc a.on{color:var(--ink);border-color:var(--amber)}
+.lg .body{max-width:720px}
+.brief{padding:clamp(24px,3vw,34px);margin-bottom:20px}
+.brief .eb{margin-bottom:4px}.brief .ticks{margin-top:12px}
+.lg section{padding-block:30px;border-top:1px solid var(--line);scroll-margin-top:96px}
+.lg section:first-of-type{border-top:0}
+.lg h2{display:flex;align-items:baseline;gap:14px;font-size:clamp(19px,1.6vw,22px);margin-bottom:6px}
+.lg h2 .n{font-size:12px;color:var(--amber);letter-spacing:.06em;flex:none}
+.lg li{position:relative;padding-inline-start:22px;color:var(--soft);margin-top:12px;font-size:15.5px}
+.lg li::before{content:"";position:absolute;inset-inline-start:2px;top:.9em;width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.lg .ticks li{padding:0}.lg .ticks li::before{display:none}
+.lg .ph-chip{min-height:32px;padding:0 12px;font-size:13.5px;margin-inline:4px;vertical-align:middle}
+@media(max-width:960px){.lg{grid-template-columns:minmax(0,1fr)}.lg .toc{position:static;display:flex;gap:8px;overflow-x:auto;border:0;padding-bottom:8px;margin-bottom:8px;scrollbar-width:none}.lg .toc::-webkit-scrollbar{display:none}.lg .toc a{flex:none;white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:6px 14px;margin:0}}
+.ticks.no li .ic{color:var(--rust)}
+
+[hidden]{display:none!important}
+/* studio */
+.studio{position:relative;padding:clamp(104px,11vw,136px) 0 clamp(64px,8vw,100px)}
+.studio::before{content:"";position:absolute;inset:-10% -10% auto auto;width:60%;aspect-ratio:1;background:radial-gradient(circle,rgba(234,122,62,.14),transparent 62%);pointer-events:none}
+.sthd{position:relative;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 40px;margin-bottom:24px}
+.sthd h1{font-size:clamp(30px,3.3vw,44px)}.sthd .lead{margin-top:8px}
+.stp{display:flex;gap:8px;margin:0;padding:0}
+.stp button{display:flex;align-items:center;gap:8px;font:700 14px/1 Alex,sans-serif;color:var(--mute);background:none;border:1px solid var(--line2);border-radius:999px;padding:9px 14px 9px 16px;cursor:pointer;transition:all .3s var(--ease)}
+.stp button i{font-style:normal;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.06);font-size:12.5px}
+.stp button[aria-current=step]{color:var(--ink);border-color:rgba(250,183,92,.6)}.stp button[aria-current=step] i{background:var(--grad);color:#1A0803}
+.stp button:disabled{opacity:.45;cursor:default}
+.sg{position:relative;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(18px,3vw,36px);align-items:start}
+.avc{position:sticky;top:88px;display:grid;justify-items:center;gap:4px;padding:clamp(18px,2.4vw,28px);border-radius:28px;background:radial-gradient(90% 70% at 50% 30%,rgba(234,122,62,.10),transparent 70%),linear-gradient(180deg,rgba(255,240,228,.045),rgba(255,240,228,.012));border:1px solid var(--line)}
+.avf{width:min(100%,340px);aspect-ratio:1;border-radius:50%;transition:box-shadow .5s var(--ease),width .5s var(--ease)}
+.avf svg{display:block;width:100%;height:100%;filter:drop-shadow(0 24px 34px rgba(0,0,0,.45))}
+.listen .avf{box-shadow:0 0 0 3px rgba(250,183,92,.75),0 0 60px rgba(234,122,62,.45);animation:ring 1.4s ease-in-out infinite}
+@keyframes ring{50%{box-shadow:0 0 0 6px rgba(250,183,92,.35),0 0 70px rgba(234,122,62,.55)}}
+.avn{font:700 22px/1.5 Bukra,sans-serif;margin-top:12px}.avst{display:flex;align-items:center;gap:7px;font-size:13.5px;color:var(--mute)}
+.avst::before{content:"";width:8px;height:8px;border-radius:50%;background:#58c27d;box-shadow:0 0 10px #58c27d}
+.avtools{display:flex;gap:8px;margin-top:10px}
+.pnl{display:flex;flex-direction:column;min-height:560px;padding:clamp(18px,2.4vw,28px);border-radius:28px;background:linear-gradient(180deg,rgba(255,240,228,.045),rgba(255,240,228,.012));border:1px solid var(--line)}
+.pane{flex:1 1 auto;display:flex;flex-direction:column}.pane .nav2{margin-top:auto}#opts{margin-bottom:24px}
+.pane[hidden]{display:none}
+.tabs2{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:4px;margin:0 0 6px}.tabs2::-webkit-scrollbar{display:none}
+.tabs2 button{flex:none;font:700 14px/1 Alex,sans-serif;color:var(--soft);background:none;border:1px solid var(--line2);border-radius:999px;padding:11px 15px;cursor:pointer;transition:all .3s var(--ease)}
+.tabs2 button[aria-selected=true]{color:#1A0803;background:var(--grad);border-color:transparent}
+.opt h4{font:700 14px/1.6 Alex,sans-serif;color:var(--mute);margin:16px 0 10px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px}
+.tile{display:grid;gap:4px;justify-items:center;padding:6px 6px 8px;border-radius:16px;border:1px solid var(--line2);background:rgba(255,255,255,.02);color:var(--soft);font:500 12.5px/1.4 Alex,sans-serif;cursor:pointer;transition:border-color .25s,background .25s,transform .25s var(--ease)}
+.tile:hover{background:rgba(255,255,255,.05);transform:translateY(-2px)}
+.tile svg{display:block;width:100%;aspect-ratio:1;border-radius:12px}
+.tile[aria-pressed=true]{border-color:var(--amber);box-shadow:inset 0 0 0 1px var(--amber);color:var(--ink)}
+.sw{display:flex;flex-wrap:wrap;gap:12px}
+.sw button{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.16);cursor:pointer;transition:transform .25s var(--ease)}
+.sw button:hover{transform:scale(1.08)}.sw button[aria-pressed=true]{outline:2px solid var(--amber);outline-offset:3px}
+.nav2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.nav2 .btn{min-height:48px}
+.fld{display:grid;gap:9px;margin-top:18px}.fld>label,.fld>p{font-weight:700;font-size:14.5px}
+.fld input,.fld select{width:100%;font:500 16px/1.5 Alex,sans-serif;color:var(--ink);background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:14px;padding:12px 14px;outline:none;transition:border-color .25s}
+.fld input:focus,.fld select:focus{border-color:var(--amber)}.fld select option{background:#1a120d}
+.fld small{color:var(--mute);font-size:13px}
+.segs{display:flex;flex-wrap:wrap;gap:8px}
+.segs button{font:700 14.5px/1 Alex,sans-serif;color:var(--soft);background:none;border:1px solid var(--line2);border-radius:999px;padding:12px 16px;cursor:pointer;transition:all .3s var(--ease)}
+.segs button[aria-pressed=true]{color:#1A0803;background:var(--grad);border-color:transparent}
+.vrow{display:flex;flex-wrap:wrap;gap:8px}.vrow button{display:inline-flex;align-items:center;gap:8px}
+.vrow .ic{width:16px;height:16px}
+.avf{position:relative;overflow:hidden;background:#3a1a0c}
+.avf .avi{position:absolute;inset:0;animation:avbr 5s ease-in-out infinite;transform-origin:50% 100%}
+.avf .fr{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;transform:scale(1.18);transform-origin:50% 30%;opacity:0;pointer-events:none;user-select:none}
+.avf .fa{opacity:1}.blink .avf .fc{opacity:1}
+.talk .avf .fb{animation:flapO .24s steps(1,end) infinite}
+.avf::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 -40px 60px -30px rgba(0,0,0,.35);pointer-events:none}
+@keyframes avbr{50%{transform:translateY(-2px) scale(1.008)}}
+.tiles.chars{grid-template-columns:repeat(auto-fill,minmax(78px,1fr))}
+.tiles.chars{grid-template-columns:repeat(6,minmax(0,1fr));align-items:start;align-content:start;grid-auto-rows:min-content}.tiles.chars .tile{position:relative;display:block;width:100%;height:0;padding:0 0 100%;overflow:hidden}.tiles.chars img{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);border-radius:12px;object-fit:cover}
+@media(max-width:900px){.tiles.chars{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.avf .avi{animation:none}}
+/* chat */
+.chatp{display:flex;flex-direction:column;height:min(72vh,640px)}
+.ctop{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.ctop div{flex:1;min-width:0}.ctop b{display:block;font-size:16px}.ctop small{display:block;font-size:12.5px;color:var(--mute)}
+.clog{flex:1 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:14px 2px;scroll-behavior:smooth}
+.clog>*{flex:none}.clog .bub{font-size:15.5px;max-width:86%;white-space:pre-line}
+.clog .bub.sys{margin-inline:auto;background:none;color:var(--mute);font-size:13px;text-align:center}
+.sugs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:8px 0 10px}.sugs::-webkit-scrollbar{display:none}
+.sugs button{flex:none;font:500 14px/1 Alex,sans-serif;color:var(--soft);background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:999px;padding:10px 14px;cursor:pointer}
+.sugs button:hover{color:var(--ink);border-color:rgba(250,183,92,.5)}
+.cin{display:flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:999px;padding:5px;background:rgba(255,255,255,.03)}
+.cin:focus-within{border-color:rgba(250,183,92,.6)}
+.cin input{flex:1;min-width:0;background:none;border:0;outline:none;color:var(--ink);font:500 16px/1.4 Alex,sans-serif;padding:9px 10px}
+.icb{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;transition:all .25s var(--ease)}
+.icb .ic{width:20px;height:20px}
+.icb.send{background:var(--grad);color:#1A0803;border:0}.icb.send .ic{transform:scaleX(-1)}
+.icb[aria-pressed=true]{background:rgba(250,183,92,.16);border-color:var(--amber);color:var(--amber)}
+.icb.rec{background:#C04E27;border-color:#C04E27;color:#fff;animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(192,78,39,.25)}}
+.cnote{font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.8}
+/* the avatar comes alive */
+.avs .avb,.avs .hd{transform-box:view-box}.avf .avs .avb{animation:breathe 4.6s ease-in-out infinite;transform-origin:150px 300px}
+.avs .hd{transform-origin:150px 220px}
+.talk .avs .hd{animation:nod 1.5s ease-in-out infinite}
+.avs .eye{transform-box:fill-box;transform-origin:center;transition:transform .08s}
+.blink .avs .eye{transform:scaleY(.08)}
+.avs .iris{transform:translate(var(--ex,0px),var(--ey,0px));transition:transform .3s var(--ease)}
+.avs .mo{opacity:0}
+.talk .avs .mo{animation:flapO .26s steps(1,end) infinite}.talk .avs .mc{animation:flapC .26s steps(1,end) infinite}
+@keyframes flapO{0%{opacity:1}50%{opacity:0}}@keyframes flapC{0%{opacity:0}50%{opacity:1}}
+@keyframes breathe{50%{transform:translateY(-3px)}}
+@keyframes nod{25%{transform:rotate(1.5deg)}75%{transform:rotate(-1.2deg)}}
+@media(max-width:900px){
+ .sthd{margin-bottom:16px}.stp{width:100%}.stp button{flex:1;justify-content:center;padding:9px 8px}
+ .sg{grid-template-columns:minmax(0,1fr);gap:14px}
+ .avc{top:64px;z-index:3;padding:10px 12px 12px;grid-template-columns:auto minmax(0,1fr);justify-items:start;align-items:center;column-gap:14px;background:rgba(15,10,7,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+ .avf{width:112px;grid-row:span 3}.avn{margin-top:0;font-size:19px}.avtools{margin-top:4px}
+ .chatp{height:min(64svh,560px)}
+ .tiles{grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+ .tabs2{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs2::-webkit-scrollbar{display:none}.tabs2 button{flex:none}
+ .pnl{min-height:0}
+}
+@media (prefers-reduced-motion:reduce){.avf .avs .avb,.talk .avs .hd{animation:none}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"#org","name":"أورا توين","alternateName":["AURA TWIN","Aura Twin"],"description":"علامة من عائلة سبارك أورا تبني توائم رقمية بالذكاء الاصطناعي للأفراد وأصحاب الأعمال والشركات في المملكة العربية السعودية","parentOrganization":{"@type":"Organization","name":"سبارك أورا","alternateName":"Spark Aura"},"address":{"@type":"PostalAddress","addressLocality":"الرياض","addressCountry":"SA"},"areaServed":{"@type":"Country","name":"المملكة العربية السعودية"},"knowsLanguage":["ar","en"],"slogan":"كأنه أنت"},{"@type":"WebSite","@id":"#site","name":"أورا توين","alternateName":"AURA TWIN","inLanguage":"ar-SA","publisher":{"@id":"#org"}},{"@type":"Service","@id":"#service","name":"التوأم الرقمي بالذكاء الاصطناعي","alternateName":"AI twin","serviceType":"مساعد ذكي لخدمة العملاء وكتابة المحتوى بأسلوب صاحبه","provider":{"@id":"#org"},"areaServed":{"@type":"Country","name":"المملكة العربية السعودية"},"availableLanguage":["ar","en"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"باقات أورا توين","itemListElement":[{"@type":"Offer","name":"توأمك","description":"للأفراد المهنيين: 16 منشورا مقترحا شهريا وحتى 150 ردا جاهزا، وما ينشر شي بدون موافقتك","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"price":"199"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"price":"499"}],"areaServed":"SA","price":"199"},{"@type":"Offer","name":"توأم الرد","description":"لأصحاب الأعمال: ردود واتساب وإنستقرام وتقييمات قوقل 24 ساعة، حتى 1,000 محادثة شهريا","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"price":"990"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"price":"1500"}],"areaServed":"SA","price":"990"},{"@type":"Offer","name":"توأم النشاط","description":"لأصحاب الأعمال: كل ما في توأم الرد، حتى 2,500 محادثة و12 منشورا شهريا، ومراجعة شهرية","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"price":"2490"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"price":"2500"}],"areaServed":"SA","price":"2490"},{"@type":"Offer","name":"توأم العلامة","description":"للشركات: صوت واحد في كل القنوات مع ربط بالأنظمة ومخرج مخصص، بعد تجربة مدفوعة 30 يوما","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"minPrice":"15000"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"minPrice":"25000"}],"areaServed":"SA"}]}},{"@type":"FAQPage","@id":"#faq","mainEntity":[{"@type":"Question","name":"ما هو التوأم الرقمي من أورا توين؟","acceptedAnswer":{"@type":"Answer","text":"مساعد ذكي مبني بالذكاء الاصطناعي، يتعلم أسلوبك ومعرفتك، ثم يرد على عملائك في واتساب وإنستقرام وتقييمات قوقل ويكتب محتواك بلهجتك، ووراه مخرج بشري من فريق أورا توين يراجعه كل أسبوع"}},{"@type":"Question","name":"ما الفرق بين التوأم الرقمي وروبوت الردود أو وكيل ميتا للأعمال؟","acceptedAnswer":{"@type":"Answer","text":"الروبوت يرد بردود جاهزة، ووكيل ميتا أداة، أما أورا توين فتبني التوأم على كتاب مكتوب لنشاطك، وتختبره على 100 سؤال قبل الإطلاق، وتشغله وتراقبه كل أسبوع، وإذا كان وكيل ميتا يكفي نشاطك نبنيه لك عليه"}},{"@type":"Question","name":"هل يعرف العميل أنه يكلم ذكاء اصطناعيا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، كل توأم يعرف نفسه بأنه مساعد ذكي، ويحول المحادثة لموظف متى ما طلب العميل"}},{"@type":"Question","name":"هل يكتب التوأم باللهجة السعودية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، يكتب بلهجتك أو بالفصحى، وبالإنجليزية إذا جمهورك يحتاجها"}},{"@type":"Question","name":"ماذا يحدث إذا أخطأ التوأم؟","acceptedAnswer":{"@type":"Answer","text":"نصحح أي إجابة خاطئة خلال 24 ساعة من اكتشافها، والأمور الحساسة مثل الشكاوى والأسعار الخاصة تروح لفريقك أصلا، وإذا أخلفنا وعدا مرتين في شهر واحد تحصل على خصم 25% من اشتراك ذلك الشهر"}},{"@type":"Question","name":"كم سعر التوأم الرقمي؟","acceptedAnswer":{"@type":"Answer","text":"للأفراد 199 ريال شهريا مع 499 ريال تأسيس، ولأصحاب الأعمال توأم الرد بسعر 990 ريال شهريا وتأسيس 1,500 ريال، أو توأم النشاط بسعر 2,490 ريال شهريا وتأسيس 2,500 ريال، وللشركات يبدأ توأم العلامة من 15,000 ريال شهريا، والأسعار لا تشمل ضريبة القيمة المضافة"}},{"@type":"Question","name":"كم يستغرق بناء التوأم؟","acceptedAnswer":{"@type":"Answer","text":"لأصحاب الأعمال 14 يوما من استلام المواد والصلاحيات كاملة، وللأفراد 7 أيام، وللشركات من 4 إلى 6 أسابيع بسبب الربط مع الأنظمة"}},{"@type":"Question","name":"هل فيه عقد؟","acceptedAnswer":{"@type":"Answer","text":"الأفراد اشتراك شهري، وأصحاب الأعمال عقد 3 أشهر أولا ثم شهري، والشركات عقد سنوي بعد تجربة مدفوعة 30 يوما"}},{"@type":"Question","name":"وش هي المقاعد المؤسسة؟","acceptedAnswer":{"@type":"Answer","text":"أول 10 أنشطة يحصلون على 14 يوما مجانا بعد الإطلاق وبدون تأسيس وخصم 50% أول شهرين، وأول 30 فردا يشتركون بسعر 99 ريال شهريا لأول 3 أشهر وبدون تأسيس"}},{"@type":"Question","name":"هل أقدر ألغي الاشتراك؟","acceptedAnswer":{"@type":"Answer","text":"للأفراد الاشتراك شهري وتلغيه قبل التجديد، ولأصحاب الأعمال بعد الأشهر الثلاثة الأولى يصير شهريا وتلغيه قبل التجديد"}},{"@type":"Question","name":"هل بياناتي وبيانات عملائي آمنة؟","acceptedAnswer":{"@type":"Answer","text":"نلتزم بنظام حماية البيانات الشخصية في المملكة: اتفاقية معالجة بيانات مع كل عميل، وأقل بيانات ممكنة، وحذف المحادثات بعد 90 يوما، وخطة للإبلاغ عن أي حادث خلال 72 ساعة"}},{"@type":"Question","name":"هل تستخدمون بياناتي لعملاء ثانيين؟","acceptedAnswer":{"@type":"Answer","text":"لا، بيانات كل عميل تستخدم لتشغيل توأمه فقط، وما نبيعها ولا نشاركها لأغراض تسويقية"}},{"@type":"Question","name":"هل تستنسخون صوتي أو صورتي؟","acceptedAnswer":{"@type":"Answer","text":"ما نستنسخ صوت أحد أو صورته إلا بطلبه وموافقته الموقعة، ولا نقلد أي شخص"}},{"@type":"Question","name":"وين تشتغل النماذج؟","acceptedAnswer":{"@type":"Answer","text":"بعض أدوات الذكاء الاصطناعي تعمل على خوادم خارج المملكة، ونلتزم بشروط نقل البيانات في النظام، ونستخدم أقل بيانات ممكنة"}},{"@type":"Question","name":"هل يشتغل التوأم على رقم الواتساب الحالي؟","acceptedAnswer":{"@type":"Answer","text":"غالبا نعم عبر منصة واتساب للأعمال الرسمية، ونأكد ذلك في الجلسة الأولى حسب وضع حسابك، ولا نرسل رسائل لأي شخص قبل موافقته"}},{"@type":"Question","name":"هل تخدمون العيادات والقطاعات الطبية؟","acceptedAnswer":{"@type":"Answer","text":"ليس حاليا، نبدأ بالمقاهي والمطاعم والصالونات والمتاجر الإلكترونية ومكاتب العقار، لأن الكلام الطبي يحتاج ضوابط خاصة"}},{"@type":"Question","name":"كم ياخذ التوأم من وقتي؟","acceptedAnswer":{"@type":"Answer","text":"للأفراد جلسة 30 دقيقة ثم قرابة 15 دقيقة أسبوعيا، ولأصحاب الأعمال جلسة ساعة وساعة لتقييم الاختبار ثم مراجعة شهرية 30 دقيقة"}},{"@type":"Question","name":"هل أقدر أوقف التوأم؟","acceptedAnswer":{"@type":"Answer","text":"إيه، توقفه بضغطة متى ما بغيت، ويتوقف فورا"}}]}]}</script>
+</head>
+<body data-mode="spa">
+<header class="hd" id="hd">
+  <a class="logo lat" href="#home" aria-label="AURA TWIN by spark aura, الصفحة الرئيسية"><b><i></i>AURA TWIN</b><small>by spark aura</small></a>
+  <nav class="nav" aria-label="الأقسام الرئيسية"><a class="try" href="#design">صمم توأمك</a><a href="#individuals">الأفراد</a><a href="#business">الأعمال</a><a href="#enterprise">الشركات</a><a href="#pricing">الأسعار</a><a href="#how">كيف نشتغل</a></nav>
+  <a class="btn pri sm" href="#contact">ابدأ الآن</a>
+  <button class="mbtn" id="mbtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="mg">
+    <nav class="big" aria-label="كل الصفحات">
+      <a href="#home">الرئيسية</a>
+      <a href="#design">صمم توأمك <small>تجربة مجانية</small></a>
+      <a href="#individuals">توأمك <small>للأفراد</small></a>
+      <a href="#business">توأم نشاطك <small>لأصحاب الأعمال</small></a>
+      <a href="#enterprise">توأم العلامة <small>للشركات</small></a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#how">كيف نشتغل</a>
+    </nav>
+    <div class="side">
+      <p>أورا توين</p><a href="#about">من نحن</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a>
+      <p style="margin-top:22px">السياسات</p><a href="#privacy">سياسة الخصوصية</a><a href="#terms">الشروط والأحكام</a><a href="#refunds">الإلغاء والاسترجاع</a><a href="#ai-policy">الذكاء الاصطناعي والإفصاح</a>
+      <a class="btn pri" href="#contact">ابدأ الآن</a>
+    </div>
+  </div>
+</div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<main id="main">
+<div class="view" data-route="home" data-title="أورا توين | توأم رقمي بالذكاء الاصطناعي يرد ويكتب كأنه أنت">
+
+<section class="stage" id="hero" aria-label="أورا توين، توأم رقمي بالذكاء الاصطناعي">
+  <div class="st">
+    <div class="st-glow" aria-hidden="true"></div><div class="aura a1" aria-hidden="true"></div><div class="aura a2" aria-hidden="true"></div>
+    <figure class="pfig" aria-hidden="true"><img src="img/face.jpg" alt="" loading="lazy"><canvas id="seq"></canvas></figure>
+
+    <div class="chp vis on" data-i="0" style="--v:1">
+      <div class="ss">
+        <p class="eb">توأم رقمي بالذكاء الاصطناعي، لك ولنشاطك</p>
+        <h1 class="hh"><span class="grad">كأنه أنت</span></h1>
+        <p class="sl">يرد على عملائك ويكتب محتواك بأسلوبك ولهجتك، ووراه إنسان يراجعه كل أسبوع</p>
+        <div class="acts"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#design">صمم توأمك</a></div>
+      </div>
+      <div class="se">
+        <div class="gc"><div class="gh"><span class="av"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.5 11l5.6-1.9z"/></svg></span><div><b>توأم مقهى المساء</b><small>مساعد ذكي · يرد الآن</small></div></div><div class="bub in">فرع الملقا مفتوح الحين؟</div><div class="bub out">إيه مفتوح لين 1 الليل، تبي الموقع أو تطلب توصيل؟</div><small class="ex">مثال توضيحي لنشاط افتراضي</small></div>
+        <div class="gc stat dsk"><b class="grad">أقل من دقيقة</b><span>زمن رد التوأم على 95% من الرسائل، 24 ساعة في اليوم</span></div>
+      </div>
+    </div>
+
+    <div class="chp" data-i="1" inert>
+      <div class="ss">
+        <p class="eb">كيف يصير كأنه أنت</p>
+        <h2 class="sh2">يتعلم صوتك قبل ما يتكلم</h2>
+        <div class="dsk"><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>لهجتك وكلماتك وطول ردك</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>منتجاتك وأسعارك وفروعك وساعاتك</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>خطوطك الحمراء، ومتى يحول لموظف</span></li></ul></div>
+      </div>
+      <div class="se">
+        <div class="gc dsk"><p class="gt">كتاب التوأم</p><div class="chips sm"><span class="chip">الصوت</span><span class="chip">المعرفة</span><span class="chip">الأسئلة المتكررة</span><span class="chip">قواعد البيع</span><span class="chip">الخطوط الحمراء</span><span class="chip">التصعيد</span></div></div>
+        <div class="gc"><p class="gt">اختبار قبل الإطلاق</p><div class="meter"><i></i></div><p class="mv">شرط الإطلاق: 95 إجابة صحيحة من 100، وصفر أخطاء خطيرة</p></div>
+      </div>
+    </div>
+
+    <div class="chp split3" data-i="2" inert>
+      <div class="ss"><p class="big">يرد</p><p class="bsub grad">وأنت مشغول</p><p class="bl">واتساب · إنستقرام · تقييمات قوقل<br>24 ساعة، بأسلوبك</p></div>
+      <div class="se"><p class="big">يكتب</p><p class="bsub grad">وأنت تقرر</p><p class="bl">منشورات بلهجتك وكلماتك<br>ولا منشور يطلع باسمك بدون اعتمادك</p></div>
+    </div>
+
+    <div class="chp metrics" data-i="3" inert>
+      <div class="ss"><div class="gc m"><b class="grad">14 يوما</b><span>من استلام المواد إلى الإطلاق</span></div><div class="gc m"><b class="grad">100 سؤال</b><span>اختبار قبل ما يتكلم باسمك</span></div></div>
+      <div class="se"><div class="gc m"><b class="grad">95%</b><span>دقة مطلوبة قبل الإطلاق</span></div><div class="gc m"><b class="grad">كل أحد</b><span>تقرير بالمحادثات والفرص اللي ضاعت</span></div></div>
+      <p class="cap">وخلف كل توأم، إنسان يراجعه كل أسبوع</p>
+    </div>
+
+    <div class="chp twins" data-i="4" inert>
+      <div class="ss">
+        <p class="eb">ثلاثة توائم</p>
+        <h2 class="sh2">توأم على مقاسك</h2>
+        <p class="sl">نفس الفكرة بثلاثة أحجام: لك أنت، ولنشاطك، ولعلامتك</p>
+        <a class="more dsk" href="#pricing">قارن الأسعار</a>
+      </div>
+      <div class="se">
+        <a class="gc tw" href="#individuals"><span class="k">للأفراد</span><span class="r"><b>توأمك</b><span class="pr">من 199 ريال شهريا</span><i aria-hidden="true">←</i></span></a>
+        <a class="gc tw" href="#business"><span class="k">لأصحاب الأعمال</span><span class="r"><b>توأم نشاطك</b><span class="pr">من 990 ريال شهريا</span><i aria-hidden="true">←</i></span></a>
+        <a class="gc tw" href="#enterprise"><span class="k">للشركات</span><span class="r"><b>توأم العلامة</b><span class="pr">من 15,000 ريال شهريا</span><i aria-hidden="true">←</i></span></a>
+      </div>
+    </div>
+
+    <div class="dots" aria-label="أجزاء التعريف"><button type="button" aria-label="الجزء 1 من 5"></button><button type="button" aria-label="الجزء 2 من 5"></button><button type="button" aria-label="الجزء 3 من 5"></button><button type="button" aria-label="الجزء 4 من 5"></button><button type="button" aria-label="الجزء 5 من 5"></button></div>
+    <div class="cue" aria-hidden="true"><i></i>انزل</div>
+  </div>
+</section>
+
+<section class="sec"><div class="narrow"><p class="mt" data-words>كل رسالة تتأخر عميل يروح لغيرك، وكل منشور ما ينكتب فرصة ما تنشاف، والتوأم موجود عشان ما يضيع منك شي</p></div></section>
+
+<section class="sec alt" id="demo">
+  <div class="wrap dg">
+    <div>
+      <div class="sh" data-r><p class="eb">جربه بنفسك</p><h2 class="h2">اسأل التوأم، وشوف كيف يرد</h2><p class="lead">اختر النشاط واضغط على أي سؤال، والتوأم يرد بأسلوب صاحب النشاط خلال ثواني</p></div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="نوع النشاط" data-r><button type="button" role="tab" data-k="cafe">مقهى</button><button type="button" role="tab" data-k="salon">صالون</button><button type="button" role="tab" data-k="store">متجر إلكتروني</button><button type="button" role="tab" data-k="estate">مكتب عقار</button></div>
+      <div class="qbox" id="qs" data-r></div>
+      <p class="fine">ردود توضيحية مكتوبة مسبقا لأنشطة افتراضية، والتوأم الحقيقي يتعلم من معلومات نشاطك</p>
+      <a class="more" href="#design">صمم توأمك وكلّمه بنفسك</a>
+    </div>
+    <div class="phone" data-r="2"><div class="scr">
+      <div class="pt"><span class="av"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.5 11l5.6-1.9z"/></svg></span><div><b id="pname">توأم مقهى المساء</b><small>مساعد ذكي · يرد الآن</small></div></div>
+      <div class="pbody" id="pbody" aria-live="polite"></div>
+      <div class="pin"><span>اكتب رسالة</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sh" data-r><p class="eb">من الجلسة إلى الإطلاق</p><h2 class="h2">جاهز خلال 14 يوما</h2><p class="lead">نفس الطريقة مع كل عميل، وما يتكلم التوأم باسمك قبل ما تقيم إجاباته بنفسك</p></div>
+    <ol class="steps"><li data-r="1"><span class="d">اليوم 0</span><h3>المواد والصلاحيات</h3><p>جلسة، ونستلم معلومات نشاطك وصلاحيات القنوات</p></li><li data-r="2"><span class="d">اليوم 1 إلى 5</span><h3>كتاب التوأم</h3><p>صوتك ومعرفتك وقواعدك وخطوطك الحمراء</p></li><li data-r="3"><span class="d">اليوم 6 إلى 9</span><h3>اختبار 100 سؤال</h3><p>تقيم الإجابات، ونعدل حتى 95 صحيحة</p></li><li data-r="4"><span class="d">اليوم 10 إلى 12</span><h3>تشغيل جزئي</h3><p>يرد على جزء من الرسائل تحت المراقبة</p></li><li data-r="4"><span class="d">اليوم 13 إلى 14</span><h3>الإطلاق</h3><p>تشغيل كامل، وأول تقرير</p></li></ol>
+    <a class="more" href="#how">شوف كيف نشتغل</a>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap split">
+    <figure data-r><img src="img/stage.jpg" alt="أشخاص يقفون على درج بإضاءة برتقالية" loading="lazy" style="object-position:55% 50%"></figure>
+    <div>
+      <div class="sh" data-r><p class="eb">الإنسان خلف التوأم</p><h2 class="h2">ذكاء اصطناعي، وإنسان عند كل قرار حساس</h2><p class="lead">خلف كل توأم مخرج من فريقنا، يراجع محادثاته ويحدث كتابه كل أسبوع</p></div>
+      <ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الشكاوى والاسترجاع والأسعار الخاصة تروح لفريقك دائما</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>التوأم يعرف نفسه بأنه مساعد ذكي، ويحول لموظف متى ما طلب العميل</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>ولا كلمة تطلع باسمك بدون اعتمادك، وتوقفه بضغطة</span></li></ul>
+      <a class="more" href="#how">كيف نضمن الجودة</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sh" data-r><p class="eb">المقاعد المؤسسة</p><h2 class="h2">أول العملاء يبنون المنتج معنا</h2><p class="lead">أفضل الشروط لأول المشتركين، والبرنامج ينتهي إذا اكتمل العدد</p></div>
+    <div class="seats">
+      <div class="seat card" data-r><span class="n grad" data-count="10">10</span><h3>أنشطة فقط</h3><p>14 يوما مجانا بعد الإطلاق، وبدون رسوم تأسيس، وخصم 50% أول شهرين</p></div>
+      <div class="seat card" data-r="2"><span class="n grad" data-count="30">30</span><h3>فردا فقط</h3><p>99 ريال شهريا لأول 3 أشهر بدل 199، وبدون رسوم تأسيس</p></div>
+    </div>
+    <a class="more" href="#pricing">كل الأسعار والتفاصيل</a>
+  </div>
+</section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">أرسل كلمة «توأمي» على واتساب، ونبدأ معك من أول جلسة</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#pricing">شوف الأسعار</a></div></div></section>
+
+</div>
+<div class="view" data-route="design" data-title="صمم توأمك | جرب التوأم الرقمي بنفسك | أورا توين" hidden>
+
+<section class="studio" id="studio">
+  <div class="wrap">
+    <div class="sthd">
+      <div><p class="eb">تجربة مجانية</p><h1>صمم توأمك</h1><p class="lead">اختار شكله وشخصيته، وبعدها كلّمه بالكتابة أو بالصوت وشوف كيف يرد عليك</p></div>
+      <div class="stp" id="stp" aria-label="خطوات التجربة"><button type="button" data-s="1" aria-current="step"><i>1</i>الشكل</button><button type="button" data-s="2"><i>2</i>الشخصية</button><button type="button" data-s="3"><i>3</i>كلّمه</button></div>
+    </div>
+    <div class="sg">
+      <div class="avc" id="avc">
+        <div class="avf" id="avf"></div>
+        <p class="avn" id="avn">توأمي</p>
+        <p class="avst">مساعد ذكي</p>
+        <div class="avtools"><button class="btn sm" type="button" id="rnd"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="15" r="1.2"/><circle cx="15" cy="9" r="1.2"/><circle cx="9" cy="15" r="1.2"/></svg>عشوائي</button></div>
+      </div>
+      <div class="pnl">
+        <div class="pane" data-p="1">
+          <div class="tabs2" id="tabs2" role="tablist" aria-label="أجزاء الشكل"></div>
+          <div id="opts"></div>
+          <div class="nav2"><span class="muted" style="font-size:13.5px">اختياراتك تنحفظ في متصفحك</span><button class="btn pri" type="button" data-go="2">التالي: الشخصية</button></div>
+        </div>
+        <div class="pane" data-p="2" hidden>
+          <div class="fld"><label for="pName">اسم توأمك</label><input id="pName" maxlength="24" placeholder="مثلا: توأم سارة"></div>
+          <div class="fld"><p>توأمك لمين؟</p><div class="segs" data-k="for"><button type="button" data-v="me">لي أنا</button><button type="button" data-v="biz">لنشاطي</button></div></div>
+          <div class="fld" data-show="me"><label for="pField">وش تشتغل؟</label><input id="pField" maxlength="40" placeholder="مثلا: مصمم مستقل، مدربة لياقة، مستشار"></div>
+          <div class="fld" data-show="biz"><label for="pBiz">نوع النشاط</label><select id="pBiz"><option value="cafe">مقهى أو مطعم</option><option value="salon">صالون أو مركز عناية</option><option value="store">متجر إلكتروني</option><option value="estate">مكتب عقار</option><option value="service">خدمات أخرى</option></select></div>
+          <div class="fld" data-show="biz"><label for="pBizName">اسم النشاط</label><input id="pBizName" maxlength="30" placeholder="مثلا: مقهى المساء"></div>
+          <div class="fld"><p>أسلوبه</p><div class="segs" data-k="tone"><button type="button" data-v="friendly">ودي</button><button type="button" data-v="formal">رسمي</button><button type="button" data-v="fun">مرح</button></div></div>
+          <div class="fld"><p>لهجته</p><div class="segs" data-k="dialect"><button type="button" data-v="saudi">سعودية</button><button type="button" data-v="fusha">فصحى</button></div></div>
+          <div class="fld"><label for="pPhrase">كلمة تقولها كثير</label><input id="pPhrase" maxlength="30" placeholder="مثلا: أبشر، ولا يهمك"><small>يستخدمها توأمك أحيانا عشان يصير شبهك أكثر</small></div>
+          <div class="fld" id="voiceFld" hidden><p>صوته</p><div class="vrow segs" data-k="voice"><button type="button" data-v="buttery"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>دافئ</button><button type="button" data-v="airy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>ناعم</button><button type="button" data-v="glassy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>صافي</button><button type="button" data-v="rounded"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>هادئ</button></div><small>اضغط على أي صوت عشان تسمعه</small></div>
+          <div class="nav2"><button class="btn" type="button" data-go="1">رجوع</button><button class="btn pri" type="button" data-go="3">التالي: كلّمه</button></div>
+        </div>
+        <div class="pane chatp" data-p="3" hidden>
+          <div class="ctop"><div><b id="cName">توأمي</b><small>مساعد ذكي · متصل الحين</small></div><button class="icb" type="button" id="spk" aria-pressed="false" aria-label="خله يرد بالصوت" title="خله يرد بالصوت" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11"/></svg></button><button class="btn sm pri" id="call" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.2a11 11 0 005.3 5.3l1.2-2 4 1.5v3a2 2 0 01-2 2A16.5 16.5 0 014.5 5.5a2 2 0 012-2z"/></svg><span id="callT">كلّمه بالصوت</span></button><button class="btn sm" type="button" data-go="1">عدّل الشكل</button></div>
+          <div class="clog" id="clog" aria-live="polite"></div>
+          <div class="sugs" id="sugs"></div>
+          <form class="cin" id="cin" autocomplete="off"><input id="ctext" maxlength="400" placeholder="اكتب لتوأمك" aria-label="رسالتك لتوأمك"><button class="icb send" type="submit" aria-label="أرسل"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-7-6 16-3-6.5z"/><path d="M11 14.5L20 5"/></svg></button></form>
+          <p class="cnote" id="vnote" aria-live="polite"></p>
+          <p class="cnote" id="cnote">ردود التوأم في هذي التجربة يولدها الذكاء الاصطناعي وقد تخطئ، وما نحفظ محادثتك، والتوأم الحقيقي يتعلم من معلومات نشاطك ويراجعه إنسان من فريقنا</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">عجبك توأمك؟ خلنا نبني لك التوأم الحقيقي اللي يتعلم من شغلك وأسلوبك</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#how">كيف نشتغل</a></div></div></section>
+
+</div>
+<div class="view" data-route="individuals" data-title="توأمك للأفراد | مساعد ذكي يكتب منشوراتك ويجهز ردودك | أورا توين" hidden>
+
+<section class="ph"><div class="wrap"><div><p class="eb" data-r>توأمك · للأفراد المهنيين</p><h1 data-r="2">حضورك يشتغل، وأنت مشغول بشغلك</h1><p class="lead" data-r="3">مساعد ذكي يتعلم أسلوبك، يكتب عنك ويجهز ردودك، وما ينشر شي إلا بموافقتك</p><div class="acts" data-r="4"><a class="btn pri" href="#contact">احجز مقعدك المؤسس</a><a class="btn" href="#pricing">الأسعار</a></div></div>
+<figure data-r="2"><img src="img/retro.jpg" alt="جهاز كمبيوتر قديم يتوهج بالبرتقالي في مكان مظلم" style="object-position:30% 55%" loading="lazy"></figure></div></section>
+<section class="sec tight"><div class="wrap"><div class="sh" data-r><p class="eb">المشكلة</p><h2 class="h2">حضورك مهم، بس وقتك ما يكفي</h2></div><div class="lines"><div data-r><h3>المنشور ياخذ ساعات</h3><p>تفكر وتكتب وتعدل، وفي الأخير يمكن ما تنشر</p></div><div data-r><h3>الرسائل تتأخر</h3><p>رسالة عميل تنتظر يومين قبل ما ترد عليها، والفرصة تروح لغيرك</p></div><div data-r><h3>تختفي أسابيع</h3><p>أسبوع ضغط واحد، وتغيب بعده شهرا كاملا، والناس تنساك</p></div></div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">وش يسوي لك</p><h2 class="h2">أربع مهام تاخذ وقتك اليوم، يجهزها توأمك</h2></div><div class="feats four"><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.2-1L19 8.2 15.8 5 5 15.8z"/><path d="M13.5 7.3l3.2 3.2"/></svg></span><h3>يكتب منشوراتك</h3><p>16 منشورا مقترحا كل شهر في لينكدإن وإكس وإنستقرام، بأسلوبك وكلماتك</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><h3>يجهز ردودك</h3><p>ترسل له الرسالة، ويرجع لك الرد جاهزا، حتى 150 ردا في الشهر</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg></span><h3>يرتب طلباتك</h3><p>طلبات العمل والمواعيد في قائمة وحدة، وما يضيع منك شي</p></div><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.5 11l5.6-1.9z"/></svg></span><h3>يقترح أفكارك</h3><p>أفكار أسبوعية من مجالك تستاهل منشورا، وأنت تختار منها</p></div></div></div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">لمن توأمك</p><h2 class="h2">لكل شخص اسمه جزء من شغله</h2></div><div class="chips" data-r><span class="chip">المستقل</span><span class="chip">المستشار والمدرب</span><span class="chip">صانع المحتوى</span><span class="chip">الموظف الطموح</span><span class="chip">رائد الأعمال</span><span class="chip">الأكاديمي والمتحدث</span></div></div></section>
+<section class="sec alt"><div class="wrap split">
+  <div><div class="sh" data-r><p class="eb">أسبوع مع توأمك</p><h2 class="h2">قرابة 15 دقيقة من وقتك في الأسبوع</h2></div>
+    <div class="wk" data-r><div><b>الأحد</b><span>يرسل لك 4 أفكار للأسبوع، وتختار منها</span></div><div><b>الاثنين</b><span>المسودات جاهزة، تعتمد أو تعدل بكلمة</span></div><div><b>كل يوم</b><span>ترسل له أي رسالة تحتاج رد، ويرجعها جاهزة</span></div><div><b>وقت النشر</b><span>ننشر في الوقت المناسب إذا ربطت حسابك، أو تنشر بنفسك</span></div><div><b>الخميس</b><span>ملخص: وش انتشر، ومين تفاعل، وطلبات تنتظرك</span></div></div>
+    <p class="fine">كل هذا على واتساب، توأمك يراسلك هناك مثل أي محادثة</p></div>
+  <div class="card" style="padding:24px" data-r="2"><p class="who" style="margin-bottom:14px">مثال توضيحي لمصمم مستقل</p><div class="chat">
+    <div class="bub out">فكرة: عميل طلب مني شعار في يومين، ورفضت</div>
+    <div class="bub in">فكرة حلوة، قبل ما أكتب: وش صار بعدها؟ ما أبي أكتب شي ما صار</div>
+    <div class="bub out">رجع بعد أسبوع ووافق على أسبوعين</div>
+    <div class="bub in">مسودة لينكدإن: «طلب مني عميل شعارا في يومين، فاعتذرت وشرحت له إن الشعار اللي يعيش سنين يستاهل أسبوعين، وبعد أسبوع رجع ووافق»</div>
+  </div></div>
+</div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">أنت صاحب القرار</p><h2 class="h2">توأمك يجهز، وأنت تقرر</h2></div><div class="feats "><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>موافقتك أولا</h3><p>ولا منشور أو رد يطلع باسمك بدون اعتمادك</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l7 2.8v5.6c0 4.2-2.9 7.4-7 9.2-4.1-1.8-7-5-7-9.2V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>خطوطك الحمراء</h3><p>مواضيع وكلمات ما تبيها، والتوأم يلتزم فيها</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="3.8" height="14" rx="1.2"/><rect x="13.7" y="5" width="3.8" height="14" rx="1.2"/></svg></span><h3>إيقاف بضغطة</h3><p>توقفه متى ما بغيت، ويتوقف فورا</p></div><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h9.5A3.5 3.5 0 0118 8v11.5H8.5A3.5 3.5 0 015 16z"/><path d="M5 16a3.5 3.5 0 013.5-3.5H18"/></svg></span><h3>ملف أسلوبك لك</h3><p>وثيقة مكتوبة عن أسلوبك، تاخذها معك متى ما طلبت</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c1.4-3.6 4.2-5.6 7.5-5.6s6.1 2 7.5 5.6"/></svg></span><h3>فريق وراه</h3><p>فريقنا يتابع جودة توأمك، ويعدله إذا حسيت إنه مو شبهك</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 017 0v3"/></svg></span><h3>يبتعد عن الحساس</h3><p>ما يكتب في الدين أو السياسة أو أي موضوع خلافي باسمك</p></div></div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">كيف نبدأ</p><h2 class="h2">من أول جلسة إلى أول منشور خلال 7 أيام</h2></div><ol class="steps"><li data-r="1"><span class="d">اليوم 1</span><h3>جلسة تعارف</h3><p>30 دقيقة عن أهدافك وجمهورك وطريقة كلامك</p></li><li data-r="2"><span class="d">اليوم 2 إلى 3</span><h3>نجمع كتاباتك</h3><p>منشوراتك ورسائلك السابقة، بإذنك</p></li><li data-r="3"><span class="d">اليوم 4 إلى 5</span><h3>ملف أسلوبك</h3><p>كلماتك ونبرتك، وما تقوله وما تقوله أبدا</p></li><li data-r="4"><span class="d">اليوم 6</span><h3>أول 10 منشورات</h3><p>مسودات تراجعها وتعدل عليها</p></li><li data-r="4"><span class="d">اليوم 7</span><h3>الانطلاق</h3><p>تعتمد، ويبدأ توأمك الشغل</p></li></ol><p class="fine">الأيام السبعة تمشي إذا وصلتنا كتاباتك في اليومين الأولين</p></div></section>
+<section class="sec"><div class="wrap split">
+  <div><div class="sh" data-r><p class="eb">السعر</p><h2 class="h2">باقة وحدة واضحة</h2></div><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>16 منشورا مقترحا كل شهر، غير أول 10 منشورات في التأسيس</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>حتى 150 ردا جاهزا لرسائلك، وجولتا تعديل لكل منشور</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>أفكار أسبوعية، وملخص كل خميس</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الاشتراك شهري، وتلغيه قبل التجديد متى ما بغيت</span></li></ul><a class="more" href="#pricing">قارن كل الباقات</a></div>
+  <div class="plan-mini card" data-r="2"><p class="eb" style="margin:0">توأمك</p><div class="p"><b>199</b><span class="soft">ريال شهريا</span></div><p class="soft">وتأسيس 499 ريال لمرة واحدة</p><p class="fine" style="margin-top:8px">أول 30 شخص: 99 ريال شهريا لأول 3 أشهر، وبدون تأسيس</p><a class="btn pri" style="margin-top:18px" href="#contact">احجز مقعدك</a></div>
+</div></section>
+<section class="sec alt"><div class="narrow"><div class="sh" data-r><p class="eb">أسئلة الأفراد</p><h2 class="h2">قبل ما تبدأ</h2></div><div class="qa"><details name="ind" open><summary>هل الناس بيعرفون إن الذكاء الاصطناعي كتب؟</summary><p>المنشور يطلع بعد مراجعتك واعتمادك فهو كلامك، والمحتوى المولد بالكامل مثل فيديو بصوت مولد نوسمه بوضوح</p></details><details name="ind"><summary>وإذا ما طلع شبهي؟</summary><p>أول شهر نعدل أسلوبه مجانا لين تقول: هذا أنا</p></details><details name="ind"><summary>أحتاج رخصة موثوق؟</summary><p>الترويج لخدماتك أنت في حسابك مستثنى عادة، والإعلان لغيرك مقابل أجر أو منفعة يحتاج رخصة موثوق من الهيئة العامة لتنظيم الإعلام</p></details><details name="ind"><summary>وش يصير لبياناتي إذا ألغيت؟</summary><p>تاخذ ملف أسلوبك، وإذا طلبت الحذف نحذف بياناتك خلال 30 يوما ونأكد لك كتابيا</p></details></div></div></section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">أول 30 شخص يبدؤون بسعر 99 ريال شهريا لأول 3 أشهر</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">احجز مقعدك</a><a class="btn" href="#faq">الأسئلة الشائعة</a></div></div></section>
+
+</div>
+<div class="view" data-route="business" data-title="توأم نشاطك | ردود واتساب وإنستقرام وتقييمات قوقل بأسلوبك | أورا توين" hidden>
+
+<section class="ph"><div class="wrap"><div><p class="eb" data-r>توأم نشاطك · لأصحاب الأعمال</p><h1 data-r="2">يرد على عملائك 24 ساعة، بأسلوبك</h1><p class="lead" data-r="3">نبني لنشاطك توأما يعرف منتجاتك ويتكلم بأسلوبك، ويحول لفريقك كل قرار حساس، ويكون جاهزا خلال 14 يوما</p><div class="acts" data-r="4"><a class="btn pri" href="#contact">شوف توأم نشاطك قبل ما تدفع</a><a class="btn" href="#pricing">الأسعار</a></div></div>
+<figure data-r="2"><img src="img/windows.jpg" alt="أشخاص جالسون أمام نوافذ مضيئة بالبرتقالي" style="object-position:50% 60%" loading="lazy"></figure></div></section>
+<section class="sec tight"><div class="wrap"><div class="sh" data-r><p class="eb">المشكلة</p><h2 class="h2">كل رسالة متأخرة عميل رايح لغيرك</h2></div><div class="lines"><div data-r><h3>وقت الذروة</h3><p>وقت الزحمة ما أحد فاضي يرد، والعميل ما ينتظر، فتضيع الطلبات والحجوزات</p></div><div data-r><h3>نفس الأسئلة</h3><p>الأسعار والفروع والدوام والتوصيل مئات المرات، ووقت فريقك يروح في التكرار</p></div><div data-r><h3>بعد الدوام</h3><p>رسائل الليل والإجازات ما تنرد إلا الصبح، والعميل يشتري من اللي رد أول</p></div></div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">وش يسوي لنشاطك</p><h2 class="h2">ست مهام تاخذ وقت فريقك اليوم</h2></div><div class="feats "><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><h3>يرد على الرسائل</h3><p>في واتساب وإنستقرام خلال أقل من دقيقة، 24 ساعة</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg></span><h3>يوجه للطلب والحجز</h3><p>يوصل العميل للطلب أو الحجز، ويذكره بالموعد</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.6l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg></span><h3>يرد على التقييمات</h3><p>تقييمات قوقل بأسلوبك، والسلبي يوصلك أول</p></div><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.2-1L19 8.2 15.8 5 5 15.8z"/><path d="M13.5 7.3l3.2 3.2"/></svg></span><h3>يكتب محتواك</h3><p>منشورات ونصوص شهرية بأسلوبك في باقة توأم النشاط</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c1.4-3.6 4.2-5.6 7.5-5.6s6.1 2 7.5 5.6"/></svg></span><h3>يحول للبشر</h3><p>الشكاوى والطلبات الخاصة توصلك فورا مع ملخص</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16.5v-5M12 16.5V7M17 16.5v-8"/></svg></span><h3>يعطيك تقريرا</h3><p>كل أحد: المحادثات وزمن الرد والفرص اللي ضاعت</p></div></div></div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">القطاعات</p><h2 class="h2">نبدأ بأربعة قطاعات في الرياض</h2><p class="lead">الأنسب لنا نشاط تجيه 15 رسالة يوميا أو أكثر، وكل رسالة فيها طلب أو حجز</p></div><div class="lines"><div data-r><h3>المقاهي والمطاعم</h3><p>يرد على المنيو والأسعار والفروع وأوقات التوصيل، ويوجه للطلب وقت الذروة، وأسئلة الحساسية والمكونات يحولها لموظف</p></div><div data-r><h3>الصالونات ومراكز العناية</h3><p>يرد على أسئلة الخدمات والأسعار، ويرتب الحجز ويذكر بالموعد، والطلب الخاص يوصلك فورا</p></div><div data-r><h3>المتاجر الإلكترونية</h3><p>يرد على الشحن والمقاسات والإرجاع، ويتابع حالة الطلب، والاسترجاع والشكاوى عند فريقك</p></div><div data-r><h3>مكاتب العقار</h3><p>يفرز الاستفسارات الجادة، ويسأل عن الميزانية والموقع، ويحدد مواعيد المعاينة</p></div></div><p class="fine">ما نخدم العيادات والقطاعات الطبية حاليا، لأن الكلام الطبي يحتاج ضوابط خاصة</p></div></section>
+<section class="sec alt"><div class="wrap split">
+  <div class="card" style="padding:24px" data-r><p class="who" style="margin-bottom:14px">مثال توضيحي لمقهى افتراضي، الساعة 11 الليل</p><div class="chat">
+    <div class="bub in">السلام عليكم، فرع الملقا مفتوح الحين؟</div>
+    <div class="bub out">وعليكم السلام، إيه مفتوح لين 1 الليل، تبي الموقع أو تطلب توصيل؟</div>
+    <div class="bub in">أبي أطلب، بس عندي حساسية من المكسرات</div>
+    <div class="bub out">سلامتك أهم، المكونات يأكدها لك موظف الفرع، حولت له سؤالك وبيرد عليك هنا</div>
+  </div></div>
+  <div><div class="sh" data-r><p class="eb">لاحظ</p><h2 class="h2">يبيع ويسهل، وما يجزم في الحساس</h2></div><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>رد خلال ثواني بأسلوب المقهى</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>عرض الخطوة الجاية: الموقع أو الطلب</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>سؤال الحساسية راح لموظف، وما جزم فيه ولا وعد بوقت</span></li></ul></div>
+</div></section>
+<section class="sec"><div class="narrow"><div class="sh" data-r><p class="eb">وعودنا</p><h2 class="h2">مكتوبة في العقد، وتنقاس كل أسبوع</h2></div><div class="scroll" data-r><table class="tbl"><thead><tr><th>الوعد</th><th>المعيار</th></tr></thead><tbody><tr><td>رد التوأم على الرسائل</td><td class="soft">أقل من دقيقة على 95% من الرسائل، 24 ساعة في اليوم</td></tr><tr><td>التحويل للبشر</td><td class="soft">يوصلك فورا، ويبلغ العميل إن موظفا بيتابع في أوقات عملك</td></tr><tr><td>تصحيح أي إجابة خاطئة</td><td class="soft">خلال 24 ساعة من اكتشافها</td></tr><tr><td>التقرير الأسبوعي</td><td class="soft">كل أحد: المحادثات وزمن الرد وأكثر الأسئلة والفرص اللي ضاعت</td></tr><tr><td>محتوى الشهر في توأم النشاط</td><td class="soft">قبل يوم 25 من الشهر السابق، والتعديل خلال 48 ساعة</td></tr><tr><td>المراجعة الشهرية</td><td class="soft">30 دقيقة معك، وتطلع بقرار واحد على الأقل</td></tr></tbody></table></div><p class="fine">انقطاع واتساب أو إنستقرام نفسها ما يحسب إخلافا، وإذا أخلفنا وعدا مرتين في شهر واحد تحصل على خصم 25% من اشتراك ذلك الشهر</p></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">الباقات</p><h2 class="h2">باقتان واضحتان، والتأسيس يغطي جهد البناء</h2></div>
+  <div class="seats"><div class="plan-mini card" data-r><p class="eb" style="margin:0">توأم الرد</p><div class="p"><b>990</b><span class="soft">ريال شهريا</span></div><p class="soft">ردود واتساب وإنستقرام وتقييمات قوقل، حتى 1,000 محادثة شهريا، وتقرير أسبوعي، وتأسيس 1,500 ريال</p></div>
+  <div class="plan-mini card" data-r="2"><p class="eb" style="margin:0">توأم النشاط</p><div class="p"><b>2,490</b><span class="soft">ريال شهريا</span></div><p class="soft">كل ما في توأم الرد، وحتى 2,500 محادثة، ومعها 12 منشورا شهريا ومراجعة شهرية، وتأسيس 2,500 ريال</p></div></div>
+  <a class="more" href="#pricing">قارن الباقات واحسب هل يستاهل</a></div></section>
+<section class="sec"><div class="wrap split">
+  <div><div class="sh" data-r><p class="eb">المؤسسون</p><h2 class="h2">أول 10 أنشطة يبدؤون بشروط خاصة</h2></div><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>14 يوما مجانا بعد الإطلاق</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>بدون رسوم تأسيس</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>خصم 50% أول شهرين، ثم السعر الكامل</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>مقابل دراسة حالة بالأرقام وجلسة ملاحظات كل أسبوعين</span></li></ul></div>
+  <div class="seat card" data-r="2"><span class="n grad">10</span><h3>أنشطة فقط</h3><p>توفر حتى 4,990 ريال مع توأم النشاط، والبرنامج للقطاعات الأربعة فقط</p></div>
+</div></section>
+<section class="sec alt"><div class="narrow"><div class="sh" data-r><p class="eb">أسئلة أصحاب الأعمال</p><h2 class="h2">قبل ما تبدأ</h2></div><div class="qa"><details name="biz" open><summary>وش الفرق عن وكيل ميتا للأعمال؟</summary><p>وكيل ميتا أداة، ونحن نبني ونشغل ونراقب، ونختار لك الأنسب ونضيف الكتاب والاختبار والتقارير، وإذا كان وكيل ميتا يكفي نشاطك نبنيه لك عليه</p></details><details name="biz"><summary>أحتاج أغير رقم الواتساب؟</summary><p>غالبا نشغله على رقمك الحالي عبر منصة واتساب للأعمال الرسمية، ونأكد لك في الجلسة الأولى حسب وضع حسابك</p></details><details name="biz"><summary>كم ياخذ من وقتي؟</summary><p>جلسة ساعة، وقرابة ساعة لتقييم إجابات الاختبار، وبعدها مراجعة شهرية 30 دقيقة</p></details><details name="biz"><summary>وإذا غلط التوأم؟</summary><p>نصحح أي إجابة خاطئة خلال 24 ساعة، والحساس أصلا يروح لفريقك مو للتوأم</p></details></div></div></section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">أرسل «توأم نشاطي» مع اسم نشاطك على واتساب، ونوريك توأمك قبل ما تدفع ريال</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#pricing">الأسعار</a></div></div></section>
+
+</div>
+<div class="view" data-route="enterprise" data-title="توأم العلامة للشركات | صوت واحد لعلامتك في كل القنوات | أورا توين" hidden>
+
+<section class="ph"><div class="wrap"><div><p class="eb" data-r>توأم العلامة · للشركات</p><h1 data-r="2">صوت واحد لعلامتك في كل القنوات</h1><p class="lead" data-r="3">للشركات اللي تتعامل مع جمهور كبير: توأم موحد في واتساب وإنستقرام وإكس والموقع والتقييمات، مربوط بأنظمتك وتحت حوكمة واضحة</p><div class="acts" data-r="4"><a class="btn pri" href="#contact">اطلب تجربة مدفوعة</a><a class="btn" href="#how">كيف نشتغل</a></div></div>
+<figure data-r="2"><img src="img/tvs.jpg" alt="شاشات تلفزيون قديمة فوق بعض تعرض وجوها بإضاءة برتقالية" style="object-position:50% 40%" loading="lazy"></figure></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">وش يشمل</p><h2 class="h2">كل اللي تحتاجه علامة كبيرة</h2></div><div class="feats "><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.4 3.6 5.2 3.6 8.5s-1.1 6.1-3.6 8.5c-2.5-2.4-3.6-5.2-3.6-8.5S9.5 5.9 12 3.5z"/></svg></span><h3>قنوات موحدة</h3><p>توأم واحد بصوت واحد في واتساب وإنستقرام وإكس والموقع والتقييمات</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7.5V3.5M15 7.5V3.5M6.5 7.5h11v3.5a5.5 5.5 0 01-11 0z"/><path d="M12 16.5v4"/></svg></span><h3>ربط بأنظمتك</h3><p>العملاء والطلبات والحجوزات، عبر الفريق التقني في عائلة سبارك أورا</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c1.4-3.6 4.2-5.6 7.5-5.6s6.1 2 7.5 5.6"/></svg></span><h3>مخرج مخصص</h3><p>شخص من فريقنا لعلامتك، يراجع ويحدث ويرفع التقارير</p></div><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>اختبار 300 سؤال</h3><p>قبل الإطلاق، بمعايير قبول تتفقون عليها</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l7 2.8v5.6c0 4.2-2.9 7.4-7 9.2-4.1-1.8-7-5-7-9.2V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>صلاحيات واعتمادات</h3><p>أنتم تحددون من يعتمد المحتوى ومن يستقبل التحويل</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16.5v-5M12 16.5V7M17 16.5v-8"/></svg></span><h3>تقارير واتفاقية خدمة</h3><p>لوحة تقارير، واتفاقية مستوى خدمة، واتفاقية معالجة بيانات</p></div></div></div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">كيف نبدأ</p><h2 class="h2">نبدأ صغار، ونكبر بالدليل</h2></div><ol class="steps"><li data-r="1"><span class="d">الخطوة 1</span><h3>تقرير صوت العلامة</h3><p>نحلل 200 رد علني لعلامتك ونقارنها بمنافسيها، مجانا</p></li><li data-r="2"><span class="d">الخطوة 2</span><h3>تجربة مدفوعة</h3><p>30 يوما لقناة واحدة بقرابة 20 ألف ريال، تخصم من التأسيس إذا وقعتم</p></li><li data-r="3"><span class="d">الخطوة 3</span><h3>البناء والربط</h3><p>من 4 إلى 6 أسابيع للتكاملات والاعتمادات</p></li><li data-r="4"><span class="d">الخطوة 4</span><h3>التشغيل</h3><p>عقد سنوي، ومراجعات دورية، وتقارير</p></li><li data-r="4"><span class="d">الخطوة 5</span><h3>التوسع</h3><p>قنوات وأقسام إضافية بنفس الكتاب</p></li></ol></div></section>
+<section class="sec alt"><div class="wrap split">
+  <figure data-r><img src="img/stage.jpg" alt="أشخاص على درج بإضاءة برتقالية" loading="lazy" style="object-position:50% 50%"></figure>
+  <div><div class="sh" data-r><p class="eb">الحوكمة والبيانات</p><h2 class="h2">نشتغل بشكل نظامي من أول يوم</h2></div><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>أنتم المتحكم في بيانات عملائكم ونحن المعالج، باتفاقية معالجة مكتوبة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نلتزم بنظام حماية البيانات الشخصية في المملكة ولائحته</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>خطة مكتوبة للحوادث: نبلغكم فورا، ونساعدكم في إبلاغ سدايا خلال 72 ساعة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>التوأم يعرف نفسه بأنه مساعد ذكي، ونوسم المحتوى المولد</span></li></ul><a class="more" href="#privacy">سياسة الخصوصية</a></div>
+</div></section>
+<section class="sec"><div class="wrap split">
+  <div><div class="sh" data-r><p class="eb">الاستثمار</p><h2 class="h2">سعر يبدأ من حجم علامتك</h2></div><p class="lead">يتحدد السعر حسب عدد القنوات وحجم المحادثات والتكاملات، ونبدأ دائما بتجربة مدفوعة تقلل المخاطرة عليكم</p><a class="more" href="#pricing">كل الأسعار</a></div>
+  <div class="plan-mini card" data-r="2"><p class="eb" style="margin:0">توأم العلامة</p><div class="p"><span class="soft">يبدأ من</span><b>15,000</b><span class="soft">ريال شهريا</span></div><p class="soft">وتأسيس يبدأ من 25,000 ريال، والتجربة المدفوعة تخصم منه</p></div>
+</div></section>
+<section class="cta"><div class="wrap"><h2 data-r>علامتك، <span class="grad">بصوت واحد</span></h2><p class="lead" data-r="2">نبدأ بتقرير صوت العلامة مجانا، ونقرر معكم الخطوة الجاية بالأرقام</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">اطلب التقرير</a><a class="btn" href="#pricing">الأسعار</a></div></div></section>
+
+</div>
+<div class="view" data-route="pricing" data-title="الأسعار | باقات التوأم الرقمي للأفراد والأعمال والشركات | أورا توين" hidden>
+
+<section class="ph"><div class="wrap"><div><p class="eb" data-r>الأسعار</p><h1 data-r="2">أسعار واضحة، بدون مفاجآت</h1><p class="lead" data-r="3">اشتراك شهري يغطي التشغيل والمراجعة، ورسوم تأسيس لمرة واحدة تغطي جهد البناء، وكل الأسعار بالريال السعودي ولا تشمل ضريبة القيمة المضافة</p><div class="acts" data-r="4"><a class="btn pri" href="#" data-to="plans">شوف الباقات</a><a class="btn" href="#" data-to="calc-sec">احسب هل يستاهل</a></div></div>
+<figure data-r="2"><img src="img/gradient.jpg" alt="تدرج ضوئي برتقالي ناعم" style="object-position:50% 40%" loading="lazy"></figure></div></section>
+<section class="sec alt" id="plans"><div class="wrap"><div class="sh" data-r><p class="eb">الباقات</p><h2 class="h2">أربع باقات، لكل حجم باقة</h2></div>
+  <div class="plans">
+    <article class="plan card" data-r><p class="pn">توأمك</p><p class="pw">للأفراد المهنيين</p><div class="pv"><b>199</b><span>ريال شهريا</span></div><p class="ps">وتأسيس 499 ريال لمرة واحدة</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>16 منشورا مقترحا كل شهر</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>حتى 150 ردا جاهزا لرسائلك</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>جولتا تعديل لكل منشور</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>ملخص كل خميس على واتساب</span></li></ul><a class="btn" href="#contact">ابدأ بتوأمك</a></article>
+    <article class="plan card" data-r><p class="pn">توأم الرد</p><p class="pw">لنشاط تجيه رسائل كثيرة</p><div class="pv"><b>990</b><span>ريال شهريا</span></div><p class="ps">وتأسيس 1,500 ريال لمرة واحدة</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>ردود واتساب وإنستقرام 24 ساعة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الرد على تقييمات قوقل</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>حتى 1,000 محادثة شهريا</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>تقرير أسبوعي</span></li></ul><a class="btn" href="#contact">اختر توأم الرد</a></article>
+    <article class="plan card hot" data-r><span class="tagp">الأشمل للأعمال</span><p class="pn">توأم النشاط</p><p class="pw">لنشاط يبي الرسائل والمحتوى</p><div class="pv"><b>2,490</b><span>ريال شهريا</span></div><p class="ps">وتأسيس 2,500 ريال لمرة واحدة</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>كل ما في توأم الرد، وتعليقات المنشورات</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>حتى 2,500 محادثة شهريا</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>12 منشورا ونصا شهريا بأسلوبك</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>مراجعة شهرية 30 دقيقة</span></li></ul><a class="btn pri" href="#contact">اختر توأم النشاط</a></article>
+    <article class="plan card" data-r><p class="pn">توأم العلامة</p><p class="pw">للشركات والعلامات الكبيرة</p><div class="pv"><span>يبدأ من</span><b>15,000</b><span>ريال شهريا</span></div><p class="ps">وتأسيس يبدأ من 25,000 ريال</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>كل القنوات بصوت واحد</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>ربط بأنظمة العملاء والطلبات</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>مخرج مخصص واختبار 300 سؤال</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>تجربة مدفوعة 30 يوما قبل العقد</span></li></ul><a class="btn" href="#contact">اطلب تجربة</a></article>
+  </div>
+  <p class="fine">باقات الأعمال بعقد 3 أشهر أولا ثم شهري، وتقدر تنتقل بين توأم الرد وتوأم النشاط من الشهر الجاي</p></div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">المقارنة</p><h2 class="h2">كل الفروق في جدول واحد</h2></div><div class="scroll" data-r><table class="tbl cmp"><thead><tr><th>الميزة</th><th>توأمك</th><th>توأم الرد</th><th>توأم النشاط</th><th>توأم العلامة</th></tr></thead><tbody><tr><td>القنوات</td><td>لينكدإن وإكس وإنستقرام</td><td>واتساب وإنستقرام وتقييمات قوقل</td><td>نفسها مع تعليقات المنشورات</td><td>كل القنوات والموقع</td></tr><tr><td>الرد على الرسائل</td><td>ردود جاهزة تعتمدها</td><td>تلقائي 24 ساعة</td><td>تلقائي 24 ساعة</td><td>تلقائي 24 ساعة</td></tr><tr><td>حد الاستخدام</td><td>150 ردا مقترحا</td><td>1,000 محادثة</td><td>2,500 محادثة</td><td>حسب الاتفاق</td></tr><tr><td>المحتوى الشهري</td><td>16 منشورا</td><td>—</td><td>12 منشورا ونصا</td><td>حسب الاتفاق</td></tr><tr><td>التقرير</td><td>ملخص كل خميس</td><td>أسبوعي</td><td>أسبوعي ومراجعة شهرية</td><td>لوحة تقارير</td></tr><tr><td>الإشراف البشري</td><td>فريق يتابع الجودة</td><td>مخرج يراجع أسبوعيا</td><td>مخرج يراجع أسبوعيا</td><td>مخرج مخصص</td></tr><tr><td>الربط بالأنظمة</td><td>—</td><td>—</td><td>—</td><td>متاح</td></tr><tr><td>مدة البناء</td><td>7 أيام</td><td>14 يوما</td><td>14 يوما</td><td>من 4 إلى 6 أسابيع</td></tr><tr><td>العقد</td><td>شهري</td><td>3 أشهر ثم شهري</td><td>3 أشهر ثم شهري</td><td>سنوي بعد التجربة</td></tr><tr><td>التأسيس</td><td>499 ريال</td><td>1,500 ريال</td><td>2,500 ريال</td><td>من 25,000 ريال</td></tr></tbody></table></div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">المقاعد المؤسسة</p><h2 class="h2">أفضل الشروط لأول المشتركين</h2></div>
+  <div class="seats"><div class="seat card" data-r><span class="n grad">10</span><h3>أنشطة فقط</h3><p>14 يوما مجانا بعد الإطلاق، وبدون رسوم تأسيس، وخصم 50% أول شهرين، مقابل دراسة حالة بالأرقام وجلسة ملاحظات كل أسبوعين</p></div>
+  <div class="seat card" data-r="2"><span class="n grad">30</span><h3>فردا فقط</h3><p>99 ريال شهريا لأول 3 أشهر بدل 199، وبدون تأسيس، مقابل رأيك الصريح مكتوبا كل أسبوعين</p></div></div>
+  <p class="fine">البرنامج ينتهي إذا اكتمل العدد، ولا يشمل قطاعات خارج القطاعات الأربعة</p></div></section>
+<section class="sec" id="calc-sec"><div class="wrap"><div class="sh" data-r><p class="eb">هل يستاهل؟</p><h2 class="h2">احسب كم عملية إضافية تغطي الاشتراك</h2><p class="lead">حرك الأرقام على نشاطك: متوسط الفاتورة، وهامش ربحك</p></div>
+  <div class="calc card" id="calc" data-r>
+    <div><fieldset class="seg"><legend>الباقة</legend><label><input type="radio" name="plan" value="990" checked><span>توأم الرد · 990</span></label><label><input type="radio" name="plan" value="2490"><span>توأم النشاط · 2,490</span></label></fieldset>
+      <label class="rng"><span>متوسط الفاتورة: <b id="tkv">100</b> ريال</span><input type="range" id="tk" min="20" max="2000" step="5" value="100"></label>
+      <label class="rng"><span>هامش ربحك: <b id="mgv">30</b>%</span><input type="range" id="mg" min="5" max="90" step="1" value="30"></label></div>
+    <div class="cout"><p class="muted">يغطي الاشتراك</p><b class="big-n grad" id="o1">33</b><p>عملية إضافية في الشهر</p><p class="muted">يعني قرابة <b id="o2">1.1</b> في اليوم</p></div>
+  </div>
+  <p class="fine">مثال توضيحي للحساب فقط، والنتيجة الفعلية تختلف من نشاط لنشاط</p></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">الإضافات</p><h2 class="h2">حسب احتياجك</h2></div>
+  <div class="addons" data-r><div><b>فيديو بأفاتار أو بصوت صاحبه</b><span>من 300 ريال للمقطع، وبموافقة موقعة</span></div><div><b>محادثات فوق الحد</b><span>باقة إضافية حسب الاستخدام</span></div><div><b>رسائل واتساب التسويقية</b><span>بسعر ميتا، وتحسب على العميل</span></div><div><b>تصوير حقيقي مع فريق الإنتاج</b><span>بعرض سعر</span></div></div></div></section>
+<section class="sec"><div class="narrow"><div class="sh" data-r><p class="eb">أسئلة الدفع</p><h2 class="h2">قبل ما تشترك</h2></div><div class="qa"><details name="pay" open><summary>متى يبدأ الاشتراك؟</summary><p>رسوم التأسيس تدفع مع بداية البناء، والاشتراك الشهري يبدأ من يوم الإطلاق</p></details><details name="pay"><summary>هل الأسعار شاملة الضريبة؟</summary><p>لا، كل الأسعار لا تشمل ضريبة القيمة المضافة، وتضاف في الفاتورة</p></details><details name="pay"><summary>وش يصير إذا تجاوزت حد المحادثات؟</summary><p>نبلغك قبل ما توصل الحد، ونقترح باقة إضافية، وما نوقف التوأم فجأة</p></details><details name="pay"><summary>هل فيه عقد؟</summary><p>الأفراد اشتراك شهري، وأصحاب الأعمال عقد 3 أشهر أولا ثم شهري، والشركات عقد سنوي بعد التجربة المدفوعة</p></details><details name="pay"><summary>هل أقدر ألغي؟</summary><p>إيه، وتفاصيل الإلغاء والاسترجاع مكتوبة في سياسة الإلغاء والاسترجاع</p></details></div><a class="more" href="#refunds">سياسة الإلغاء والاسترجاع</a></div></section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">اختر باقتك، وأرسل لنا على واتساب، ونبدأ</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#faq">الأسئلة الشائعة</a></div></div></section>
+
+</div>
+<div class="view" data-route="how" data-title="كيف نشتغل | بناء التوأم الرقمي واختباره خلال 14 يوما | أورا توين" hidden>
+
+<section class="ph"><div class="wrap"><div><p class="eb" data-r>كيف نشتغل</p><h1 data-r="2">كيف نبني التوأم ونشغله</h1><p class="lead" data-r="3">مصنع صغير بخطوات ثابتة: نفس الطريقة مع كل عميل، والإنسان حاضر في كل مرحلة</p><div class="acts" data-r="4"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#pricing">الأسعار</a></div></div>
+<figure data-r="2"><img src="img/light.jpg" alt="ضوء برتقالي من نافذة في غرفة مظلمة" style="object-position:50% 45%" loading="lazy"></figure></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">رحلة البناء</p><h2 class="h2">من استلام المواد إلى الإطلاق في 14 يوما</h2><p class="lead">العداد يبدأ لما نستلم المواد والصلاحيات كاملة، وتوأم الأفراد جاهز خلال 7 أيام، والشركات من 4 إلى 6 أسابيع</p></div><ol class="steps"><li data-r="1"><span class="d">اليوم 0</span><h3>المواد والصلاحيات</h3><p>جلسة ساعة، ونستلم المنيو أو الكتالوج والأسئلة المتكررة، ومعها 50 محادثة سابقة بإذنك وصلاحيات القنوات</p></li><li data-r="2"><span class="d">اليوم 1 إلى 5</span><h3>كتاب التوأم</h3><p>نكتب صوتك ومعرفتك وقواعدك، ونبني التوأم ونربط القنوات في بيئة تجريبية</p></li><li data-r="3"><span class="d">اليوم 6 إلى 9</span><h3>اختبار 100 سؤال</h3><p>تقيم 100 إجابة، ونعدل حتى نوصل 95 صحيحة بلا خطأ خطير</p></li><li data-r="4"><span class="d">اليوم 10 إلى 12</span><h3>تشغيل جزئي</h3><p>التوأم يرد في المساء أو على جزء من الرسائل، ومخرجنا يراقب كل محادثة</p></li><li data-r="4"><span class="d">اليوم 13 إلى 14</span><h3>الإطلاق</h3><p>تشغيل كامل، وأول تقرير، وموعد أول مراجعة أسبوعية</p></li></ol></div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">كتاب التوأم</p><h2 class="h2">اللي يتعلمه التوأم قبل ما يتكلم باسمك</h2><p class="lead">الأدوات يقدر أي أحد يشتريها، والكتاب الجيد والتحديث الأسبوعي هو اللي يخلي التوأم كأنه أنت</p></div><div class="feats "><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M6 11.5a6 6 0 0012 0M12 17.5v3"/></svg></span><h3>الصوت والشخصية</h3><p>اللهجة، والكلمات المحببة والممنوعة، وطول الرد</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h9.5A3.5 3.5 0 0118 8v11.5H8.5A3.5 3.5 0 015 16z"/><path d="M5 16a3.5 3.5 0 013.5-3.5H18"/></svg></span><h3>المعرفة</h3><p>المنتجات والأسعار والفروع والساعات والسياسات، بمصدر لكل معلومة</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><h3>الأسئلة المتكررة</h3><p>أكثر 50 سؤالا، وأفضل إجابة لكل منها بكلماتك</p></div><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5V4.5h8l8.5 8.5-8 8z"/><circle cx="8" cy="9" r="1.4"/></svg></span><h3>قواعد البيع</h3><p>متى يعرض، ومتى يحجز، ومتى يحول الطلب لموظف</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l7 2.8v5.6c0 4.2-2.9 7.4-7 9.2-4.1-1.8-7-5-7-9.2V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h3>الخطوط الحمراء</h3><p>لا وعود ولا خصومات غير معتمدة، ولا كلام طبي أو قانوني</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c1.4-3.6 4.2-5.6 7.5-5.6s6.1 2 7.5 5.6"/></svg></span><h3>التصعيد</h3><p>لمن تروح الشكوى أو الطلب الخاص، وخلال كم</p></div></div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">الجودة</p><h2 class="h2">اختبار قبل الإطلاق، وإنسان عند كل قرار حساس</h2></div>
+  <div class="duo"><div class="card" data-r><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3 class="h3" style="margin-top:16px">اختبار 100 سؤال</h3><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>100 سؤال من محادثاتك وتقييماتك ومنافسيك</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>تقيم كل إجابة: صحيحة، أو تحتاج تعديل، أو خطأ</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>شرط الإطلاق 95 إجابة صحيحة وصفر أخطاء خطيرة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعيد الاختبار بعد كل تغيير كبير في الكتاب</span></li></ul></div>
+  <div class="card" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c1.4-3.6 4.2-5.6 7.5-5.6s6.1 2 7.5 5.6"/></svg></span><h3 class="h3" style="margin-top:16px">يروح للبشر دائما</h3><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الشكاوى وطلبات الاسترجاع</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>أي سعر أو خصم مو موجود في القائمة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الكلام الطبي أو القانوني أو المالي</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>العميل الغاضب أو الطلب الخارج عن النطاق</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>أي سؤال ما يعرف التوأم إجابته بثقة</span></li></ul></div></div>
+  <p class="fine">هدفنا دقة 95% فأكثر، وتحويل أقل من 15% من المحادثات للبشر بعد أول شهر</p></div></section>
+<section class="sec"><div class="wrap split">
+  <div><div class="sh" data-r><p class="eb">المخرج البشري</p><h2 class="h2">الإنسان خلف كل توأم</h2></div><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يراجع محادثات التوأم ويصحح</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يحدث كتاب التوأم كل أسبوع من محادثات الأسبوع</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يعتمد المحتوى قبل النشر</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يتعامل مع التصعيدات الحساسة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يقابلك شهريا بقرار واحد على الأقل</span></li></ul></div>
+  <div class="card" style="padding:26px" data-r="2"><p class="eb">يوم المخرج</p><div class="dl"><div><b>9:30</b><span>وقفة الصباح وأرقام الأمس</span></div><div><b>10:00 إلى 12:00</b><span>مراجعة المحادثات والأخطاء</span></div><div><b>12:00 إلى 2:00</b><span>تحديث الكتب واعتماد المحتوى</span></div><div><b>3:00 إلى 4:00</b><span>مكالمات العملاء</span></div><div><b>4:00 إلى 5:00</b><span>التقارير وتجهيز الغد</span></div></div></div>
+</div></section>
+<section class="sec alt"><div class="narrow"><div class="sh" data-r><p class="eb">وعود الخدمة</p><h2 class="h2">مكتوبة في العقد، وتنقاس كل أسبوع</h2></div><div class="scroll" data-r><table class="tbl"><thead><tr><th>الوعد</th><th>المعيار</th></tr></thead><tbody><tr><td>رد التوأم على الرسائل</td><td class="soft">أقل من دقيقة على 95% من الرسائل، 24 ساعة في اليوم</td></tr><tr><td>التحويل للبشر</td><td class="soft">يوصلك فورا، ويبلغ العميل إن موظفا بيتابع في أوقات عملك</td></tr><tr><td>تصحيح أي إجابة خاطئة</td><td class="soft">خلال 24 ساعة من اكتشافها</td></tr><tr><td>التقرير الأسبوعي</td><td class="soft">كل أحد: المحادثات وزمن الرد وأكثر الأسئلة والفرص اللي ضاعت</td></tr><tr><td>محتوى الشهر في توأم النشاط</td><td class="soft">قبل يوم 25 من الشهر السابق، والتعديل خلال 48 ساعة</td></tr><tr><td>المراجعة الشهرية</td><td class="soft">30 دقيقة معك، وتطلع بقرار واحد على الأقل</td></tr></tbody></table></div><p class="fine">انقطاع واتساب أو إنستقرام نفسها ما يحسب إخلافا، وإذا أخلفنا وعدا مرتين في شهر واحد تحصل على خصم 25% من اشتراك ذلك الشهر</p></div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">التقرير الأسبوعي</p><h2 class="h2">كل أحد تعرف وش صار</h2></div><div class="feats four"><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><h3>المحادثات</h3><p>كم محادثة رد عليها التوأم، وكم راحت لفريقك</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3.2 2"/></svg></span><h3>زمن الرد</h3><p>متوسط زمن الرد، ونسبة الرسائل اللي انردت خلال دقيقة</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.6l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg></span><h3>أكثر الأسئلة</h3><p>وش يسأل عملاؤك أكثر، وكيف رد عليها التوأم</p></div><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.5 11l5.6-1.9z"/></svg></span><h3>فرص ضاعت</h3><p>طلبات ما اكتملت، واقتراح واحد للأسبوع الجاي</p></div></div></div></section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">أرسل كلمة «توأمي» على واتساب، ونبدأ معك من أول جلسة</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#pricing">شوف الأسعار</a></div></div></section>
+
+</div>
+<div class="view" data-route="about" data-title="من نحن | أورا توين من عائلة سبارك أورا" hidden>
+
+<section class="ph"><div class="wrap"><div><p class="eb" data-r>من نحن</p><h1 data-r="2">نبني توائم رقمية تكتب وترد بأسلوب أصحابها</h1><p class="lead" data-r="3">أورا توين ذراع متخصصة من سبارك أورا، ووراء كل توأم نبنيه إنسان من فريقنا</p><div class="acts" data-r="4"><a class="btn pri" href="#contact">تواصل معنا</a><a class="btn" href="#how">كيف نشتغل</a></div></div>
+<figure data-r="2"><img src="img/twins.jpg" alt="ثلاثة أشخاص بتوهج برتقالي في محطة مظلمة" style="object-position:40% 50%" loading="lazy"></figure></div></section>
+<section class="sec alt"><div class="narrow story"><div class="sh" data-r><p class="eb">ليش كأنه أنت</p><h2 class="h2">لأن هذا المعيار الوحيد اللي يهمنا</h2></div>
+  <p data-r>الذكاء الاصطناعي صار متاحا للكل، لكن أغلب الناس وأصحاب الأعمال ما عندهم وقت يدربونه على صوتهم ويتابعونه كل يوم، وهنا بدأت أورا توين</p>
+  <p data-r>نبني لكل شخص أو نشاط توأما يعرف أسلوبه ومعرفته، ونختبره قبل ما يتكلم، ونراجعه كل أسبوع، والسؤال اللي نسأله في كل مرة: هل يقول صاحبه إن هذا كأنه أنا؟</p></div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">مبادئنا</p><h2 class="h2">ست قواعد نرجع لها في كل قرار</h2></div><div class="feats "><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>الشفافية</h3><p>التوأم يعرف نفسه بأنه مساعد ذكي، ولا نقلد أحدا</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c1.4-3.6 4.2-5.6 7.5-5.6s6.1 2 7.5 5.6"/></svg></span><h3>الإنسان عند الحساس</h3><p>الأسعار الخاصة والشكاوى والوعود عند البشر دائما</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 017 0v3"/></svg></span><h3>الخصوصية</h3><p>أقل بيانات ممكنة، ونلتزم بنظام حماية البيانات الشخصية</p></div><div class="feat" data-r="1"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16.5v-5M12 16.5V7M17 16.5v-8"/></svg></span><h3>الجودة المقاسة</h3><p>لكل توأم تقرير أسبوعي، ولكل وعد رقم</p></div><div class="feat" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.4 3.6 5.2 3.6 8.5s-1.1 6.1-3.6 8.5c-2.5-2.4-3.6-5.2-3.6-8.5S9.5 5.9 12 3.5z"/></svg></span><h3>اللهجة والسياق</h3><p>لهجة سعودية، ومواسم وذوق السوق المحلي</p></div><div class="feat" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5V4.5h8l8.5 8.5-8 8z"/><circle cx="8" cy="9" r="1.4"/></svg></span><h3>الوضوح في الأسعار</h3><p>أسعار معلنة، وحدود مكتوبة، وبدون مفاجآت</p></div></div></div></section>
+<section class="sec alt"><div class="wrap split">
+  <figure data-r><img src="img/windows.jpg" alt="أشخاص جالسون أمام نوافذ مضيئة بالبرتقالي" loading="lazy"></figure>
+  <div><div class="sh" data-r><p class="eb">عائلة سبارك أورا</p><h2 class="h2">جزء من وكالة تعرف السوق</h2></div><p class="lead" data-r>أورا توين علامة من عائلة سبارك أورا، مستقلة في فريقها وقرارها، وتستفيد من خبرة الوكالة في الهوية والمحتوى والإنتاج والتقنية</p>
+    <div class="seats" style="margin-top:28px"><div class="seat card" data-r><span class="n grad" style="font-size:clamp(40px,4vw,56px)" data-count="50" data-pre="+">+50</span><p>عميلا حول العالم خدمتهم سبارك أورا</p></div><div class="seat card" data-r="2"><span class="n grad" style="font-size:clamp(40px,4vw,56px)" data-count="10" data-pre="+">+10</span><p>جهات في المملكة تعاملت معها سبارك أورا</p></div></div></div>
+</div></section>
+<section class="sec"><div class="wrap"><div class="sh" data-r><p class="eb">وعدنا</p><h2 class="h2">اللي نسويه، واللي ما نسويه أبدا</h2></div>
+  <div class="duo"><div class="card" data-r><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3 class="h3" style="margin-top:16px">نسويه دائما</h3><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نختبر كل توأم قبل ما يتكلم باسم أحد</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نراجعه كل أسبوع ونصحح أخطاءه خلال 24 ساعة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نبلغك قبل أي تغيير في السعر أو حدود الباقة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نسلمك ملف أسلوبك وكتاب توأمك متى ما طلبت</span></li></ul></div>
+  <div class="card" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></span><h3 class="h3" style="margin-top:16px">ما نسويه أبدا</h3><ul class="ticks no"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span>ما نكتب تقييمات وهمية ولا نشتري متابعين</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span>ما ننتحل شخصية أحد ولا نستنسخ صوته بدون موافقته</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span>ما نرسل رسائل لأحد ما وافق على استقبالها</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span>ما نبيع بياناتك ولا نستخدمها لعميل ثاني</span></li></ul></div></div></div></section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">أرسل كلمة «توأمي» على واتساب، ونبدأ معك من أول جلسة</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#pricing">شوف الأسعار</a></div></div></section>
+
+</div>
+<div class="view" data-route="faq" data-title="الأسئلة الشائعة عن التوأم الرقمي | أورا توين" hidden>
+
+<section class="ph txt"><div class="wrap"><div><p class="eb" data-r>الأسئلة الشائعة</p><h1 data-r="2">كل اللي تبي تعرفه عن التوأم الرقمي</h1><p class="lead" data-r="3">إجابات مختصرة وواضحة عن الفكرة والأسعار والبيانات والتشغيل، وإذا ما لقيت سؤالك راسلنا</p></div></div></section>
+<section class="sec tight" style="padding-top:12px"><div class="narrow"><div style="margin-bottom:46px"><h2 class="h3" style="margin-bottom:16px" data-r>عن التوأم</h2><div class="qa"><details name="f0" open><summary>ما هو التوأم الرقمي من أورا توين؟</summary><p>مساعد ذكي مبني بالذكاء الاصطناعي، يتعلم أسلوبك ومعرفتك، ثم يرد على عملائك في واتساب وإنستقرام وتقييمات قوقل ويكتب محتواك بلهجتك، ووراه مخرج بشري من فريق أورا توين يراجعه كل أسبوع</p></details><details name="f0"><summary>ما الفرق بين التوأم الرقمي وروبوت الردود أو وكيل ميتا للأعمال؟</summary><p>الروبوت يرد بردود جاهزة، ووكيل ميتا أداة، أما أورا توين فتبني التوأم على كتاب مكتوب لنشاطك، وتختبره على 100 سؤال قبل الإطلاق، وتشغله وتراقبه كل أسبوع، وإذا كان وكيل ميتا يكفي نشاطك نبنيه لك عليه</p></details><details name="f0"><summary>هل يعرف العميل أنه يكلم ذكاء اصطناعيا؟</summary><p>نعم، كل توأم يعرف نفسه بأنه مساعد ذكي، ويحول المحادثة لموظف متى ما طلب العميل</p></details><details name="f0"><summary>هل يكتب التوأم باللهجة السعودية؟</summary><p>نعم، يكتب بلهجتك أو بالفصحى، وبالإنجليزية إذا جمهورك يحتاجها</p></details><details name="f0"><summary>ماذا يحدث إذا أخطأ التوأم؟</summary><p>نصحح أي إجابة خاطئة خلال 24 ساعة من اكتشافها، والأمور الحساسة مثل الشكاوى والأسعار الخاصة تروح لفريقك أصلا، وإذا أخلفنا وعدا مرتين في شهر واحد تحصل على خصم 25% من اشتراك ذلك الشهر</p></details></div></div><div style="margin-bottom:46px"><h2 class="h3" style="margin-bottom:16px" data-r>الأسعار والاشتراك</h2><div class="qa"><details name="f1" open><summary>كم سعر التوأم الرقمي؟</summary><p>للأفراد 199 ريال شهريا مع 499 ريال تأسيس، ولأصحاب الأعمال توأم الرد بسعر 990 ريال شهريا وتأسيس 1,500 ريال، أو توأم النشاط بسعر 2,490 ريال شهريا وتأسيس 2,500 ريال، وللشركات يبدأ توأم العلامة من 15,000 ريال شهريا، والأسعار لا تشمل ضريبة القيمة المضافة</p></details><details name="f1"><summary>كم يستغرق بناء التوأم؟</summary><p>لأصحاب الأعمال 14 يوما من استلام المواد والصلاحيات كاملة، وللأفراد 7 أيام، وللشركات من 4 إلى 6 أسابيع بسبب الربط مع الأنظمة</p></details><details name="f1"><summary>هل فيه عقد؟</summary><p>الأفراد اشتراك شهري، وأصحاب الأعمال عقد 3 أشهر أولا ثم شهري، والشركات عقد سنوي بعد تجربة مدفوعة 30 يوما</p></details><details name="f1"><summary>وش هي المقاعد المؤسسة؟</summary><p>أول 10 أنشطة يحصلون على 14 يوما مجانا بعد الإطلاق وبدون تأسيس وخصم 50% أول شهرين، وأول 30 فردا يشتركون بسعر 99 ريال شهريا لأول 3 أشهر وبدون تأسيس</p></details><details name="f1"><summary>هل أقدر ألغي الاشتراك؟</summary><p>للأفراد الاشتراك شهري وتلغيه قبل التجديد، ولأصحاب الأعمال بعد الأشهر الثلاثة الأولى يصير شهريا وتلغيه قبل التجديد</p></details></div></div><div style="margin-bottom:46px"><h2 class="h3" style="margin-bottom:16px" data-r>البيانات والخصوصية</h2><div class="qa"><details name="f2" open><summary>هل بياناتي وبيانات عملائي آمنة؟</summary><p>نلتزم بنظام حماية البيانات الشخصية في المملكة: اتفاقية معالجة بيانات مع كل عميل، وأقل بيانات ممكنة، وحذف المحادثات بعد 90 يوما، وخطة للإبلاغ عن أي حادث خلال 72 ساعة</p></details><details name="f2"><summary>هل تستخدمون بياناتي لعملاء ثانيين؟</summary><p>لا، بيانات كل عميل تستخدم لتشغيل توأمه فقط، وما نبيعها ولا نشاركها لأغراض تسويقية</p></details><details name="f2"><summary>هل تستنسخون صوتي أو صورتي؟</summary><p>ما نستنسخ صوت أحد أو صورته إلا بطلبه وموافقته الموقعة، ولا نقلد أي شخص</p></details><details name="f2"><summary>وين تشتغل النماذج؟</summary><p>بعض أدوات الذكاء الاصطناعي تعمل على خوادم خارج المملكة، ونلتزم بشروط نقل البيانات في النظام، ونستخدم أقل بيانات ممكنة</p></details></div></div><div style="margin-bottom:46px"><h2 class="h3" style="margin-bottom:16px" data-r>التشغيل والتقنية</h2><div class="qa"><details name="f3" open><summary>هل يشتغل التوأم على رقم الواتساب الحالي؟</summary><p>غالبا نعم عبر منصة واتساب للأعمال الرسمية، ونأكد ذلك في الجلسة الأولى حسب وضع حسابك، ولا نرسل رسائل لأي شخص قبل موافقته</p></details><details name="f3"><summary>هل تخدمون العيادات والقطاعات الطبية؟</summary><p>ليس حاليا، نبدأ بالمقاهي والمطاعم والصالونات والمتاجر الإلكترونية ومكاتب العقار، لأن الكلام الطبي يحتاج ضوابط خاصة</p></details><details name="f3"><summary>كم ياخذ التوأم من وقتي؟</summary><p>للأفراد جلسة 30 دقيقة ثم قرابة 15 دقيقة أسبوعيا، ولأصحاب الأعمال جلسة ساعة وساعة لتقييم الاختبار ثم مراجعة شهرية 30 دقيقة</p></details><details name="f3"><summary>هل أقدر أوقف التوأم؟</summary><p>إيه، توقفه بضغطة متى ما بغيت، ويتوقف فورا</p></details></div></div><a class="more" href="#contact">ما لقيت سؤالك؟ راسلنا</a></div></section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">أرسل كلمة «توأمي» على واتساب، ونبدأ معك من أول جلسة</p><div class="acts" data-r="3"><a class="btn pri" href="#contact">ابدأ الآن</a><a class="btn" href="#pricing">شوف الأسعار</a></div></div></section>
+
+</div>
+<div class="view" data-route="contact" data-title="تواصل معنا | ابدأ مع أورا توين" hidden>
+
+<section class="ph"><div class="wrap"><div><p class="eb" data-r>تواصل معنا</p><h1 data-r="2">خلنا نبدأ</h1><p class="lead" data-r="3">أرسل كلمة وحدة على واتساب، ونرد عليك ونحدد جلسة البداية</p><div class="acts" data-r="4"><a class="btn pri" href="#" data-to="say">وش أرسل؟</a></div></div>
+<figure data-r="2"><img src="img/seats.jpg" alt="مقاعد برتقالية في قاعة مظلمة ويد على أحدها" style="object-position:30% 50%" loading="lazy"></figure></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">القنوات</p><h2 class="h2">وين تلقانا</h2></div>
+  <div class="chan"><div class="ch card" data-r><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><h3>واتساب</h3><p>الأسرع للبدء، ونرد في أوقات العمل</p><span class="ph-chip">الرقم يضاف قبل الإطلاق</span></div>
+  <div class="ch card" data-r="2"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4.5 7l7.5 6 7.5-6"/></svg></span><h3>البريد الإلكتروني</h3><p>للشركات والشراكات والطلبات الرسمية</p><span class="ph-chip">البريد يضاف قبل الإطلاق</span></div>
+  <div class="ch card" data-r="3"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6.5" width="17" height="13" rx="3"/><circle cx="12" cy="13" r="3.6"/><path d="M9 6.5l1.2-2.5h3.6L15 6.5"/></svg></span><h3>إنستقرام</h3><p>تابع التوأم وهو يشتغل قدام الناس</p><span class="ph-chip">الحساب يضاف قبل الإطلاق</span></div></div></div></section>
+<section class="sec" id="say"><div class="narrow"><div class="sh" data-r><p class="eb">وش أرسل؟</p><h2 class="h2">كلمة وحدة تكفي</h2></div>
+  <div class="sayrows">
+    <div class="sayrow card" data-r><div><p class="eb">للأفراد</p><p class="w">توأمي</p></div><div><button class="btn sm" type="button" data-copy="توأمي">انسخ الكلمة</button><p class="cfb" aria-live="polite"></p></div></div>
+    <div class="sayrow card" data-r="2"><div><p class="eb">لأصحاب الأعمال</p><p class="w">توأم نشاطي</p><p class="muted" style="font-size:14px">ومعها اسم نشاطك</p></div><div><button class="btn sm" type="button" data-copy="توأم نشاطي">انسخ الكلمة</button><p class="cfb" aria-live="polite"></p></div></div>
+    <div class="sayrow card" data-r="3"><div><p class="eb">للشركات</p><p class="w">توأم العلامة</p><p class="muted" style="font-size:14px">ومعها اسم الشركة</p></div><div><button class="btn sm" type="button" data-copy="توأم العلامة">انسخ الكلمة</button><p class="cfb" aria-live="polite"></p></div></div>
+  </div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sh" data-r><p class="eb">وش يصير بعدها</p><h2 class="h2">من رسالتك إلى الإطلاق</h2></div><ol class="steps"><li data-r="1"><span class="d">الخطوة 1</span><h3>رسالتك</h3><p>نرد عليك ونسألك عن نشاطك أو هدفك</p></li><li data-r="2"><span class="d">الخطوة 2</span><h3>جلسة البداية</h3><p>30 دقيقة للأفراد، وساعة لأصحاب الأعمال</p></li><li data-r="3"><span class="d">الخطوة 3</span><h3>المواد</h3><p>ترسل لنا المعلومات والصلاحيات</p></li><li data-r="4"><span class="d">الخطوة 4</span><h3>البناء والاختبار</h3><p>للأفراد 7 أيام، ولأصحاب الأعمال 14 يوما</p></li><li data-r="4"><span class="d">الخطوة 5</span><h3>الإطلاق</h3><p>توأمك يشتغل، ونراجعه معك</p></li></ol><p class="fine">نخدم الرياض أولا، والجلسات عن بعد متاحة في كل المملكة</p></div></section>
+<section class="cta"><div class="wrap"><h2 data-r>كأنه <span class="grad">أنت</span></h2><p class="lead" data-r="2">إذا عندك سؤال قبل ما تبدأ، تلقى أغلب الإجابات في الأسئلة الشائعة</p><div class="acts" data-r="3"><a class="btn pri" href="#faq">الأسئلة الشائعة</a><a class="btn" href="#pricing">الأسعار</a></div></div></section>
+
+</div>
+<div class="view" data-route="privacy" data-title="سياسة الخصوصية | أورا توين" hidden>
+<section class="ph txt"><div class="wrap"><div><p class="eb" data-r>السياسات</p><h1 data-r="2">سياسة الخصوصية</h1><p class="lead" data-r="3">كيف نجمع بياناتك ونستخدمها ونحميها، وما هي حقوقك، بلغة واضحة قدر الإمكان</p><span class="upd" data-r="3">آخر تحديث: 10 ديسمبر 2026</span></div></div></section>
+<div class="wrap lg" style="padding-bottom:clamp(90px,11vw,140px)">
+  <nav class="toc" aria-label="محتويات الصفحة"><a href="#pv-1" data-to="pv-1">من نحن</a><a href="#pv-2" data-to="pv-2">البيانات التي نجمعها</a><a href="#pv-3" data-to="pv-3">كيف نستخدم البيانات</a><a href="#pv-4" data-to="pv-4">الأساس النظامي للمعالجة</a><a href="#pv-5" data-to="pv-5">بيانات عملائك</a><a href="#pv-6" data-to="pv-6">مع من نشارك البيانات</a><a href="#pv-7" data-to="pv-7">نقل البيانات خارج المملكة</a><a href="#pv-8" data-to="pv-8">مدة الاحتفاظ</a><a href="#pv-9" data-to="pv-9">حقوقك</a><a href="#pv-10" data-to="pv-10">الحماية والحوادث</a><a href="#pv-11" data-to="pv-11">ملفات تعريف الارتباط</a><a href="#pv-12" data-to="pv-12">الأطفال</a><a href="#pv-13" data-to="pv-13">تحديث السياسة والتواصل</a></nav>
+  <div class="body"><div class="brief card" data-r><p class="eb">باختصار</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نجمع أقل قدر ممكن من البيانات، ونستخدمها لتشغيل توأمك فقط</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>ما نبيع بياناتك، ولا نشاركها لأغراض تسويقية</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>في بيانات عملائك أنت المتحكم ونحن المعالج، باتفاقية مكتوبة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>تقدر تطلب نسخة من بياناتك أو حذفها في أي وقت</span></li></ul></div><section id="pv-1"><h2>من نحن</h2><ul><li>أورا توين علامة تابعة لسبارك أورا، منشأة مسجلة في المملكة العربية السعودية ومقرها الرياض</li><li>رقم السجل التجاري: <span class="ph-chip">رقم السجل التجاري يضاف قبل الإطلاق</span></li><li>تنطبق هذه السياسة على هذا الموقع وعلى خدمات التوائم الرقمية التي نقدمها للأفراد وأصحاب الأعمال والشركات</li><li>نلتزم في معالجة البيانات الشخصية بنظام حماية البيانات الشخصية في المملكة ولوائحه التنفيذية</li></ul></section><section id="pv-2"><h2>البيانات التي نجمعها</h2><ul><li>بيانات التواصل: الاسم ورقم الجوال والبريد الإلكتروني واسم النشاط، عندما تراسلنا أو تشترك</li><li>مواد بناء التوأم: الكتابات والمنشورات والرسائل السابقة ومعلومات النشاط التي ترسلها لنا بإذنك</li><li>محادثات التشغيل: الرسائل التي يستقبلها التوأم ويرد عليها في القنوات المربوطة</li><li>بيانات الفوترة: بيانات الفواتير والمدفوعات، ولا نخزن بيانات البطاقات البنكية لدينا</li><li>سجلات تقنية أساسية تلزم لتشغيل الخدمة وحمايتها</li></ul></section><section id="pv-3"><h2>كيف نستخدم البيانات</h2><ul><li>لبناء التوأم وتشغيله ومراجعة جودته</li><li>للتواصل معك بخصوص الخدمة والفواتير والتحديثات المهمة</li><li>لإعداد تقاريرك الأسبوعية والشهرية</li><li>لحماية الخدمة ومنع إساءة استخدامها</li><li>لا نستخدم بياناتك لبناء توائم لعملاء آخرين، ولا نبيعها، ولا نشاركها لأغراض تسويقية</li></ul></section><section id="pv-4"><h2>الأساس النظامي للمعالجة</h2><ul><li>تنفيذ الاتفاق بيننا وبينك</li><li>موافقتك، ويمكنك سحبها في أي وقت دون أن يؤثر ذلك على ما تم قبل السحب</li><li>الالتزامات النظامية، مثل متطلبات الفوترة والزكاة والضريبة</li><li>مصلحتنا المشروعة في حماية الخدمة وتحسينها، بما لا يضر بحقوقك</li></ul></section><section id="pv-5"><h2>بيانات عملائك</h2><ul><li>عندما يرد التوأم على عملاء نشاطك، تكون أنت المتحكم في بياناتهم ونحن المعالج نيابة عنك</li><li>نوقع معك اتفاقية معالجة بيانات تحدد ما نعالجه، ولماذا، وإلى متى</li><li>نعالج بيانات عملائك وفق تعليماتك المكتوبة فقط، ولغرض تشغيل التوأم</li><li>أنت مسؤول عن إشعار عملائك بأن مساعدا ذكيا يرد عليهم، ونساعدك في صياغة هذا الإشعار</li></ul></section><section id="pv-6"><h2>مع من نشارك البيانات</h2><ul><li>مزودو التقنية الذين نعتمد عليهم لتشغيل الخدمة، مثل مزودي نماذج الذكاء الاصطناعي والاستضافة والمراسلة</li><li>المنصات التي تربط التوأم بها، مثل واتساب وإنستقرام من ميتا وتقييمات قوقل، وفق شروط كل منصة</li><li>الجهات المختصة عندما يطلب النظام ذلك</li><li>نلزم كل مزود بحماية البيانات بمستوى لا يقل عن التزامنا، وباستخدامها لتقديم الخدمة فقط</li></ul></section><section id="pv-7"><h2>نقل البيانات خارج المملكة</h2><ul><li>بعض أدوات الذكاء الاصطناعي والاستضافة تعمل على خوادم خارج المملكة</li><li>لا ننقل البيانات إلا وفق الضوابط التي يقررها نظام حماية البيانات الشخصية ولوائحه</li><li>ننقل أقل قدر ممكن من البيانات، ونختار إعدادات تمنع استخدامها في تدريب النماذج متى ما كانت متاحة</li></ul></section><section id="pv-8"><h2>مدة الاحتفاظ</h2><ul><li>محادثات التشغيل: نحذفها بعد 90 يوما، إلا إذا اتفقنا كتابيا على مدة أخرى</li><li>مواد بناء التوأم وكتابه: طوال مدة الاشتراك، ثم نحذفها خلال 30 يوما من طلبك بعد الإلغاء</li><li>بيانات الفوترة: المدة التي تفرضها الأنظمة المحاسبية والضريبية</li><li>بيانات التواصل: ما دامت العلاقة قائمة، أو حتى تطلب حذفها</li></ul></section><section id="pv-9"><h2>حقوقك</h2><ul><li>أن تعرف ما نجمعه من بياناتك وكيف نستخدمه</li><li>أن تحصل على نسخة من بياناتك بصيغة واضحة</li><li>أن تطلب تصحيح بياناتك أو تحديثها</li><li>أن تطلب حذف بياناتك متى ما لم تعد لازمة، مع مراعاة ما يفرضه النظام</li><li>أن تسحب موافقتك في أي وقت</li><li>نرد على طلبك خلال 30 يوما، ولك حق تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي</li></ul></section><section id="pv-10"><h2>الحماية والحوادث</h2><ul><li>نحمي البيانات بضوابط تقنية وإدارية، منها تقييد الوصول حسب الحاجة وتشفير الاتصالات</li><li>يصل إلى محادثات كل عميل الفريق المعني بتوأمه فقط</li><li>عند وقوع حادث يمس البيانات الشخصية نبلغ الجهة المختصة خلال 72 ساعة من العلم به وفق النظام، ونبلغ المتأثرين متى ما لزم ذلك</li></ul></section><section id="pv-11"><h2>ملفات تعريف الارتباط</h2><ul><li>لا يستخدم هذا الموقع ملفات تعريف ارتباط للإعلانات أو لتتبعك عبر المواقع</li><li>قد نستخدم تخزينا ضروريا في متصفحك لتشغيل الموقع، مثل تذكر تفضيلات العرض</li></ul></section><section id="pv-12"><h2>الأطفال</h2><ul><li>خدماتنا موجهة للبالغين وأصحاب الأعمال، ولا نجمع بيانات الأطفال عن قصد</li></ul></section><section id="pv-13"><h2>تحديث السياسة والتواصل</h2><ul><li>قد نحدث هذه السياسة، ونوضح تاريخ آخر تحديث أعلى الصفحة، ونبلغ المشتركين بأي تغيير جوهري قبل سريانه</li><li>لأي سؤال أو طلب يخص بياناتك راسلنا على <span class="ph-chip">البريد يضاف قبل الإطلاق</span></li></ul></section></div>
+</div>
+</div>
+<div class="view" data-route="terms" data-title="الشروط والأحكام | أورا توين" hidden>
+<section class="ph txt"><div class="wrap"><div><p class="eb" data-r>السياسات</p><h1 data-r="2">الشروط والأحكام</h1><p class="lead" data-r="3">الاتفاق بيننا وبينك عند الاشتراك في أي خدمة من خدمات أورا توين</p><span class="upd" data-r="3">آخر تحديث: 10 ديسمبر 2026</span></div></div></section>
+<div class="wrap lg" style="padding-bottom:clamp(90px,11vw,140px)">
+  <nav class="toc" aria-label="محتويات الصفحة"><a href="#tm-1" data-to="tm-1">التعريفات</a><a href="#tm-2" data-to="tm-2">قبول الشروط</a><a href="#tm-3" data-to="tm-3">الخدمة</a><a href="#tm-4" data-to="tm-4">التزاماتك</a><a href="#tm-5" data-to="tm-5">التزاماتنا</a><a href="#tm-6" data-to="tm-6">الأسعار والدفع</a><a href="#tm-7" data-to="tm-7">مدة الاشتراك والتجديد</a><a href="#tm-8" data-to="tm-8">الملكية الفكرية</a><a href="#tm-9" data-to="tm-9">الاستخدام المقبول</a><a href="#tm-10" data-to="tm-10">حدود المسؤولية</a><a href="#tm-11" data-to="tm-11">السرية</a><a href="#tm-12" data-to="tm-12">الإيقاف والإنهاء</a><a href="#tm-13" data-to="tm-13">القانون الحاكم</a><a href="#tm-14" data-to="tm-14">التعديلات والتواصل</a></nav>
+  <div class="body"><div class="brief card" data-r><p class="eb">باختصار</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نبني توأمك ونشغله ونراجعه، ومحتواك وحساباتك ملك لك</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الأسعار لا تشمل الضريبة، والتأسيس يدفع مرة واحدة عند بدء البناء</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الأفراد شهري، والأعمال 3 أشهر ثم شهري، والشركات سنوي</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>أنظمة المملكة العربية السعودية هي المرجع، ومحاكم الرياض هي المختصة</span></li></ul></div><section id="tm-1"><h2>التعريفات</h2><ul><li>«أورا توين» أو «نحن»: علامة أورا توين التابعة لسبارك أورا</li><li>«العميل» أو «أنت»: الشخص أو المنشأة التي تشترك في إحدى خدماتنا</li><li>«التوأم»: المساعد الذكي الذي نبنيه ونشغله لك بالذكاء الاصطناعي</li><li>«كتاب التوأم»: الوثيقة التي تجمع أسلوبك ومعرفتك وقواعدك وخطوطك الحمراء</li><li>«الإطلاق»: اليوم الذي يبدأ فيه التوأم العمل الكامل في قنواتك</li></ul></section><section id="tm-2"><h2>قبول الشروط</h2><ul><li>باشتراكك أو دفعك لأي رسوم فأنت توافق على هذه الشروط، وعلى سياسة الخصوصية وسياسة الإلغاء والاسترجاع وسياسة الذكاء الاصطناعي والإفصاح</li><li>يجب أن يكون عمرك 18 سنة أو أكثر، وإذا اشتركت باسم منشأة فأنت تؤكد أن لديك صلاحية ذلك</li><li>قد يتضمن عرض السعر أو العقد الموقع شروطا إضافية، ويقدم العقد الموقع عند التعارض</li></ul></section><section id="tm-3"><h2>الخدمة</h2><ul><li>نبني لك توأما رقميا ونشغله ونراجعه حسب الباقة التي اخترتها، كما توضحها صفحة الأسعار أو عرض السعر</li><li>تبدأ مدة البناء من استلامنا للمواد والصلاحيات كاملة</li><li>يعمل التوأم بنماذج ذكاء اصطناعي من مزودين خارجيين ويتابعه مخرج بشري، وقد يخطئ أحيانا، وتوضح سياسة الذكاء الاصطناعي والإفصاح كيف نتعامل مع ذلك</li><li>تعتمد بعض المزايا على منصات خارجية مثل واتساب وإنستقرام وقوقل، وتخضع لشروطها وتوفرها</li></ul></section><section id="tm-4"><h2>التزاماتك</h2><ul><li>تزويدنا بمعلومات صحيحة ومحدثة عن نشاطك وأسعارك وسياساتك، وإبلاغنا بأي تغيير</li><li>منحنا الصلاحيات اللازمة على القنوات، والمحافظة على أمان حساباتك</li><li>مراجعة إجابات الاختبار واعتماد المحتوى في الأوقات المتفق عليها</li><li>الالتزام بالأنظمة في نشاطك وإعلاناتك، ومنها الحصول على رخصة موثوق عند الإعلان لغيرك مقابل أجر أو منفعة</li><li>عدم إرسال رسائل تسويقية لأي شخص إلا بعد موافقته</li></ul></section><section id="tm-5"><h2>التزاماتنا</h2><ul><li>بناء التوأم وتشغيله بعناية مهنية، وحسب وعود الخدمة المنشورة في صفحة كيف نشتغل</li><li>عدم نشر أي محتوى باسمك في باقة الأفراد قبل اعتمادك</li><li>حماية بياناتك وفق سياسة الخصوصية</li><li>إبلاغك بأي تغيير في الأسعار أو حدود الباقات قبل 30 يوما على الأقل من سريانه</li></ul></section><section id="tm-6"><h2>الأسعار والدفع</h2><ul><li>الأسعار بالريال السعودي ولا تشمل ضريبة القيمة المضافة، وتضاف في الفاتورة</li><li>رسوم التأسيس تدفع مرة واحدة عند بدء البناء، والاشتراك الشهري يبدأ من يوم الإطلاق ويدفع مقدما</li><li>إذا تأخر الدفع أكثر من 7 أيام عن موعد الاستحقاق يحق لنا إيقاف التوأم مؤقتا بعد إشعارك، ويعود فور السداد</li><li>المحادثات فوق حد الباقة تحسب باقة إضافية بعد إبلاغك، ولا نوقف التوأم فجأة بسبب تجاوز الحد</li></ul></section><section id="tm-7"><h2>مدة الاشتراك والتجديد</h2><ul><li>اشتراك الأفراد شهري ويتجدد تلقائيا، ويمكن إلغاؤه قبل موعد التجديد</li><li>باقات أصحاب الأعمال بالتزام 3 أشهر من يوم الإطلاق، ثم تتجدد شهريا</li><li>عقود الشركات سنوية بعد التجربة المدفوعة، وتحدد شروطها في العقد الموقع</li><li>تفاصيل الإلغاء والاسترجاع في سياسة الإلغاء والاسترجاع</li></ul></section><section id="tm-8"><h2>الملكية الفكرية</h2><ul><li>محتواك ومعلومات نشاطك وعلامتك التجارية ملك لك، وتمنحنا حق استخدامها لتقديم الخدمة فقط طوال مدة الاشتراك</li><li>المحتوى الذي يكتبه التوأم لك وتعتمده يصبح ملكا لك بعد سداد رسومه</li><li>ملف أسلوبك وكتاب توأمك من حقك، ونسلمك نسخة منهما متى ما طلبت</li><li>منهجيتنا وقوالبنا وأدواتنا الداخلية ملك لنا</li></ul></section><section id="tm-9"><h2>الاستخدام المقبول</h2><ul><li>لا يجوز استخدام التوأم لانتحال شخصية أحد أو تضليل الناس</li><li>لا يجوز طلب تقييمات وهمية، أو محتوى مضلل أو مخالف للأنظمة أو للذوق العام</li><li>لا يجوز استخدامه لإرسال رسائل مزعجة أو غير مرغوبة</li><li>يحق لنا رفض أي محتوى أو إيقاف التوأم عند مخالفة هذه الشروط أو الأنظمة، مع إشعارك متى ما أمكن</li></ul></section><section id="tm-10"><h2>حدود المسؤولية</h2><ul><li>نبذل عناية مهنية معقولة، ولا نضمن نتائج تجارية محددة مثل عدد المبيعات أو المتابعين</li><li>لا نتحمل مسؤولية انقطاع المنصات الخارجية أو تغيير شروطها، ولا الأضرار غير المباشرة مثل فوات الربح</li><li>لا تتجاوز مسؤوليتنا الإجمالية في جميع الأحوال ما دفعته لنا خلال الأشهر الثلاثة السابقة للمطالبة</li><li>لا تحد هذه الفقرة من أي مسؤولية لا يجوز تحديدها نظاما</li></ul></section><section id="tm-11"><h2>السرية</h2><ul><li>يلتزم الطرفان بحفظ المعلومات السرية للطرف الآخر وعدم استخدامها إلا لتنفيذ الخدمة، ويستمر هذا الالتزام بعد انتهاء الاشتراك</li></ul></section><section id="tm-12"><h2>الإيقاف والإنهاء</h2><ul><li>يحق لك إنهاء الاشتراك وفق سياسة الإلغاء والاسترجاع</li><li>يحق لنا إنهاء الاشتراك عند مخالفة جوهرية لهذه الشروط لا تعالج خلال 14 يوما من إشعارك</li><li>بعد الإنهاء نوقف التوأم، ونسلمك ملف أسلوبك عند الطلب، ونحذف بياناتك وفق سياسة الخصوصية</li></ul></section><section id="tm-13"><h2>القانون الحاكم</h2><ul><li>تخضع هذه الشروط لأنظمة المملكة العربية السعودية</li><li>نسعى لحل أي خلاف وديا خلال 30 يوما، وإذا تعذر ذلك تختص محاكم مدينة الرياض بالنظر فيه</li></ul></section><section id="tm-14"><h2>التعديلات والتواصل</h2><ul><li>قد نعدل هذه الشروط، ونبلغ المشتركين بأي تغيير جوهري قبل 30 يوما من سريانه</li><li>لأي استفسار عن هذه الشروط راسلنا على <span class="ph-chip">البريد يضاف قبل الإطلاق</span></li></ul></section></div>
+</div>
+</div>
+<div class="view" data-route="refunds" data-title="سياسة الإلغاء والاسترجاع | أورا توين" hidden>
+<section class="ph txt"><div class="wrap"><div><p class="eb" data-r>السياسات</p><h1 data-r="2">سياسة الإلغاء والاسترجاع</h1><p class="lead" data-r="3">متى تقدر تلغي، ومتى نرجع لك المبلغ، وكيف، بدون تعقيد</p><span class="upd" data-r="3">آخر تحديث: 10 ديسمبر 2026</span></div></div></section>
+<div class="wrap lg" style="padding-bottom:clamp(90px,11vw,140px)">
+  <nav class="toc" aria-label="محتويات الصفحة"><a href="#rf-1" data-to="rf-1">قبل بدء البناء</a><a href="#rf-2" data-to="rf-2">اشتراك الأفراد</a><a href="#rf-3" data-to="rf-3">باقات أصحاب الأعمال</a><a href="#rf-4" data-to="rf-4">المقاعد المؤسسة</a><a href="#rf-5" data-to="rf-5">إخلاف الوعود</a><a href="#rf-6" data-to="rf-6">التجربة المدفوعة للشركات</a><a href="#rf-7" data-to="rf-7">كيف تلغي</a><a href="#rf-8" data-to="rf-8">إعادة المبالغ</a></nav>
+  <div class="body"><div class="brief card" data-r><p class="eb">باختصار</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>ألغيت قبل جلسة البداية؟ نرجع لك رسوم التأسيس كاملة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الأفراد يلغون قبل موعد التجديد في أي وقت</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>أصحاب الأعمال: التزام 3 أشهر من الإطلاق، ثم شهري</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>إذا أخلفنا وعدا مرتين في شهر واحد، تحصل على خصم 25%</span></li></ul></div><section id="rf-1"><h2>قبل بدء البناء</h2><ul><li>إذا ألغيت قبل جلسة البداية نعيد لك رسوم التأسيس كاملة</li><li>بعد جلسة البداية وبدء البناء لا تسترد رسوم التأسيس، لأنها تغطي جهد البناء الذي بدأ فعلا</li></ul></section><section id="rf-2"><h2>اشتراك الأفراد</h2><ul><li>الاشتراك شهري ويتجدد تلقائيا، وتقدر تلغيه في أي وقت قبل موعد التجديد</li><li>يستمر توأمك حتى نهاية الشهر المدفوع، ولا نسترد قيمة الجزء المتبقي منه</li><li>في الشهر الأول، إذا حسيت إن التوأم مو شبهك نعدل أسلوبه مجانا</li></ul></section><section id="rf-3"><h2>باقات أصحاب الأعمال</h2><ul><li>الالتزام 3 أشهر من يوم الإطلاق، وبعدها يصير الاشتراك شهريا وتلغيه قبل موعد التجديد</li><li>إذا ألغيت خلال الأشهر الثلاثة الأولى تستحق رسوم ما تبقى منها</li><li>تقدر تنتقل بين توأم الرد وتوأم النشاط، ويسري التغيير من الشهر التالي</li></ul></section><section id="rf-4"><h2>المقاعد المؤسسة</h2><ul><li>إذا ألغى النشاط المؤسس خلال الفترة المجانية بعد الإطلاق، وهي 14 يوما، لا يدفع أي رسوم</li><li>بعد الفترة المجانية تنطبق شروط باقات أصحاب الأعمال، مع خصم 50% أول شهرين</li><li>الفرد المؤسس يدفع 99 ريال شهريا لأول 3 أشهر، ويلغي قبل أي تجديد</li></ul></section><section id="rf-5"><h2>إخلاف الوعود</h2><ul><li>إذا أخلفنا وعدا من وعود الخدمة مرتين في شهر واحد، تحصل على خصم 25% من اشتراك ذلك الشهر في الفاتورة التالية</li><li>انقطاع المنصات الخارجية مثل واتساب أو إنستقرام لا يحسب إخلافا</li></ul></section><section id="rf-6"><h2>التجربة المدفوعة للشركات</h2><ul><li>رسوم التجربة غير مستردة بعد بدايتها، وتخصم من رسوم التأسيس إذا وقعتم العقد السنوي بعدها</li></ul></section><section id="rf-7"><h2>كيف تلغي</h2><ul><li>أرسل طلب الإلغاء على واتساب أو على البريد الإلكتروني المذكور في صفحة التواصل</li><li>نؤكد الإلغاء كتابيا خلال يومي عمل، ونوقف التوأم في الموعد المستحق</li><li>عند الإلغاء نسلمك ملف أسلوبك وكتاب توأمك إذا طلبت، ونحذف بياناتك خلال 30 يوما من طلبك</li></ul></section><section id="rf-8"><h2>إعادة المبالغ</h2><ul><li>نعيد المبالغ المستحقة بنفس طريقة الدفع خلال 14 يوم عمل من تأكيد الإلغاء</li><li>لا تخل هذه السياسة بأي حق يكفله لك نظام التجارة الإلكترونية أو غيره من الأنظمة في المملكة</li></ul></section></div>
+</div>
+</div>
+<div class="view" data-route="ai-policy" data-title="سياسة الذكاء الاصطناعي والإفصاح | أورا توين" hidden>
+<section class="ph txt"><div class="wrap"><div><p class="eb" data-r>السياسات</p><h1 data-r="2">الذكاء الاصطناعي والإفصاح</h1><p class="lead" data-r="3">كيف نستخدم الذكاء الاصطناعي في توائمنا، ووين حدوده، ومتى يتدخل الإنسان</p><span class="upd" data-r="3">آخر تحديث: 10 ديسمبر 2026</span></div></div></section>
+<div class="wrap lg" style="padding-bottom:clamp(90px,11vw,140px)">
+  <nav class="toc" aria-label="محتويات الصفحة"><a href="#ai-1" data-to="ai-1">الإفصاح</a><a href="#ai-2" data-to="ai-2">الإنسان في كل مرحلة</a><a href="#ai-3" data-to="ai-3">حدود التوأم</a><a href="#ai-4" data-to="ai-4">الصوت والصورة والمحتوى المولد</a><a href="#ai-5" data-to="ai-5">الأخطاء والتصحيح</a><a href="#ai-6" data-to="ai-6">البيانات والنماذج</a><a href="#ai-7" data-to="ai-7">الإعلان والمحتوى المدفوع</a><a href="#ai-8" data-to="ai-8">الإيقاف</a><a href="#ai-9" data-to="ai-9">التواصل</a></nav>
+  <div class="body"><div class="brief card" data-r><p class="eb">باختصار</p><ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>التوأم يقول إنه مساعد ذكي، وما يدعي إنه إنسان</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الإنسان يراجع، والقرارات الحساسة عند البشر دائما</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>ما نستنسخ صوت أحد أو صورته بدون موافقته الموقعة</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نصحح أي إجابة خاطئة خلال 24 ساعة من اكتشافها</span></li></ul></div><section id="ai-1"><h2>الإفصاح</h2><ul><li>كل توأم يعرف نفسه بأنه مساعد ذكي في بداية المحادثة وعند السؤال</li><li>لا يدعي التوأم أنه إنسان، ولا يخفي أنه ذكاء اصطناعي</li><li>يحول التوأم المحادثة لموظف متى ما طلب العميل ذلك</li></ul></section><section id="ai-2"><h2>الإنسان في كل مرحلة</h2><ul><li>خلف كل توأم مخرج بشري من فريقنا يراجع محادثاته ويحدث كتابه كل أسبوع</li><li>تذهب للبشر دائما: الشكاوى، وطلبات الاسترجاع، والأسعار والخصومات غير المعتمدة، والأسئلة الطبية أو القانونية أو المالية، وكل سؤال لا يعرف التوأم إجابته بثقة</li><li>في باقة الأفراد لا ينشر أي منشور أو رد باسمك قبل اعتمادك</li></ul></section><section id="ai-3"><h2>حدود التوأم</h2><ul><li>لا يقدم استشارات طبية أو قانونية أو مالية</li><li>لا يعطي وعودا أو خصومات أو مواعيد خارج القواعد المكتوبة في كتابه</li><li>لا يكتب في الدين أو السياسة أو المواضيع الخلافية باسم أحد</li><li>إذا لم يعرف الإجابة يقول ذلك ويحول السؤال، بدل أن يخمن</li></ul></section><section id="ai-4"><h2>الصوت والصورة والمحتوى المولد</h2><ul><li>لا نستنسخ صوت أحد أو صورته إلا بطلبه وموافقته الموقعة، ولا نقلد أي شخص آخر</li><li>نوسم المحتوى المولد بالكامل، مثل الفيديو بصوت أو صورة مولدة، بإشارة واضحة</li><li>لصاحب الصوت أو الصورة سحب موافقته في أي وقت، ونوقف الاستخدام خلال 7 أيام من طلبه</li></ul></section><section id="ai-5"><h2>الأخطاء والتصحيح</h2><ul><li>قد يخطئ الذكاء الاصطناعي أحيانا، ولذلك نختبر كل توأم على 100 سؤال قبل الإطلاق ونراقبه بعده</li><li>نصحح أي إجابة خاطئة خلال 24 ساعة من اكتشافها، ونضيف التصحيح إلى كتاب التوأم حتى لا يتكرر</li><li>تستطيع أنت أو عملاؤك الإبلاغ عن أي رد غير مناسب عبر قنوات التواصل</li></ul></section><section id="ai-6"><h2>البيانات والنماذج</h2><ul><li>نستخدم نماذج ذكاء اصطناعي من مزودين خارجيين، ونختار لكل مهمة ما يناسبها</li><li>لا نستخدم بياناتك أو بيانات عملائك لبناء توائم لعملاء آخرين</li><li>نختار إعدادات تمنع مزودي النماذج من استخدام البيانات في التدريب متى ما كانت متاحة، والتفاصيل في سياسة الخصوصية</li></ul></section><section id="ai-7"><h2>الإعلان والمحتوى المدفوع</h2><ul><li>يلتزم التوأم بأنظمة الإعلان في المملكة، ويوضح المحتوى الإعلاني عند الحاجة</li><li>الإعلان لغيرك مقابل أجر أو منفعة يحتاج رخصة موثوق من الهيئة العامة لتنظيم الإعلام، وهي مسؤولية صاحب الحساب</li><li>لا يرسل التوأم رسائل تسويقية إلا لمن وافق على استقبالها</li></ul></section><section id="ai-8"><h2>الإيقاف</h2><ul><li>تستطيع إيقاف التوأم بضغطة في أي وقت، ويتوقف فورا</li><li>نوقف التوأم من جهتنا إذا رصدنا إساءة استخدام أو خطرا على العملاء، ونبلغك بذلك</li></ul></section><section id="ai-9"><h2>التواصل</h2><ul><li>لأي ملاحظة عن سلوك أحد توائمنا راسلنا على <span class="ph-chip">البريد يضاف قبل الإطلاق</span></li></ul></section></div>
+</div>
+</div>
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div class="cols">
+      <div><div class="lock lat"><b>AURA TWIN</b><small>by spark aura</small></div><p class="about">أورا توين ذراع متخصصة من سبارك أورا في المملكة العربية السعودية، تبني توائم رقمية بالذكاء الاصطناعي للأفراد وأصحاب الأعمال والشركات</p></div>
+      <div><p class="t">التوائم</p><a href="#design">صمم توأمك</a><a href="#individuals">توأمك للأفراد</a><a href="#business">توأم نشاطك</a><a href="#enterprise">توأم العلامة</a><a href="#pricing">الأسعار</a></div>
+      <div><p class="t">أورا توين</p><a href="#how">كيف نشتغل</a><a href="#about">من نحن</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a></div>
+      <div><p class="t">السياسات</p><a href="#privacy">سياسة الخصوصية</a><a href="#terms">الشروط والأحكام</a><a href="#refunds">الإلغاء والاسترجاع</a><a href="#ai-policy">الذكاء الاصطناعي والإفصاح</a></div>
+    </div>
+    <div class="bot"><span>© 2026 أورا توين، جميع الحقوق محفوظة</span><span>كل توأم يعرف نفسه بأنه مساعد ذكي · آخر تحديث ديسمبر 2026</span></div>
+  </div>
+</footer>
+<script>
+{
+const doc=document.documentElement,body=document.body,SPA=body.dataset.mode==='spa';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+/* move without the page's smooth scrolling (works in every browser) */
+const jump=y=>{const h=doc.style.scrollBehavior;doc.style.scrollBehavior='auto';scrollTo(0,y);doc.style.scrollBehavior=h};
+
+/* header and menu */
+const hd=$('#hd'),mbtn=$('#mbtn'),menu=$('#menu');
+const onHead=()=>hd.classList.toggle('solid',scrollY>24);
+function setMenu(open){doc.classList.toggle('menu-open',open);mbtn.setAttribute('aria-expanded',open);menu.setAttribute('aria-hidden',!open);body.style.overflow=open?'hidden':''}
+mbtn.addEventListener('click',()=>setMenu(!doc.classList.contains('menu-open')));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+const arm=root=>$$('[data-r]',root).forEach(el=>{if(!el.classList.contains('in'))io.observe(el)});
+
+/* numbers count up once, when first seen */
+const countIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;countIO.unobserve(e.target);const el=e.target,to=+el.dataset.count,pre=el.dataset.pre||'',t0=performance.now(),D=1400;const step=t=>{const k=Math.min(1,(t-t0)/D),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v.toLocaleString('en-US');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+if(!reduce)$$('[data-count]').forEach(el=>{el.textContent=(el.dataset.pre||'')+'0';countIO.observe(el)});
+
+/* in-page jumps that never touch the address (so the preview's routes stay intact) */
+$$('[data-to]').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.dataset.to);if(!t)return;e.preventDefault();const y=t.getBoundingClientRect().top+scrollY-(hd.offsetHeight+16);scrollTo({top:y,behavior:reduce?'auto':'smooth'})}));
+
+/* policy pages: the contents list follows the reading position */
+let spyIO=null;
+function spy(root){if(spyIO)spyIO.disconnect();const secs=$$('.lg section[id]',root).filter(x=>x.offsetParent);if(!secs.length)return;const links=new Map(secs.map(x=>[x.id,$('.lg .toc a[data-to="'+x.id+'"]',root)]));
+ spyIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l&&l.classList.remove('on'));const l=links.get(e.target.id);if(l)l.classList.add('on')}}),{rootMargin:'-30% 0px -60% 0px'});secs.forEach(x=>spyIO.observe(x))}
+
+/* routing in the one-file preview */
+const views=$$('.view');
+function route(){
+ if(!SPA)return;
+ const id=(location.hash||'#home').slice(1);
+ const v=views.find(x=>x.dataset.route===id)||views[0];
+ views.forEach(x=>{x.hidden=x!==v});
+ document.title=v.dataset.title;
+ $$('.nav a,.menu .big a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v.dataset.route));
+ jump(0);arm(v);spy(v);tick();
+}
+
+/* home stage: her face turns with the scroll while the story changes around her */
+const hero=$('#hero'),chs=$$('#hero .chp'),dots=$$('#hero .dots button');
+const SEQ={n:97,dir:'seq/',ext:'.webp'},cv=$('#seq'),imgs=[];let ctx=null,lastKey='',lastF=0,chapter=-1;
+if(cv&&SEQ.n>0)hero.classList.add('seq');
+/* frames load coarse to fine (every 16th, 8th, 4th...), so the turn works early and sharpens as it loads; phones skip every other frame */
+function loadSeq(){if(ctx||!cv||!SEQ.n)return;ctx=cv.getContext('2d');fit();const steps=innerWidth<=900?[16,8,4,2]:[16,8,4,2,1],order=[],seen=new Set();for(const st of steps)for(let i=0;i<SEQ.n;i+=st)if(!seen.has(i)){seen.add(i);order.push(i)}
+ let k=0;const next=()=>{if(k>=order.length)return;const i=order[k++],im=new Image();im.decoding='async';im.onload=()=>{imgs[i]=im;if(!hero.classList.contains('ready'))requestAnimationFrame(()=>hero.classList.add('ready'));lastKey='';paint(lastF);next()};im.onerror=next;im.src=SEQ.dir+String(i+1).padStart(3,'0')+SEQ.ext};
+ for(let c=0;c<4;c++)next()}
+function fit(){if(!ctx)return;const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,3);cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);lastKey=''}
+function pick(f){if(imgs[f])return imgs[f];for(let d=1;d<SEQ.n;d++){if(imgs[f-d])return imgs[f-d];if(imgs[f+d])return imgs[f+d]}return null}
+function paint(f){if(!ctx||!cv.width)return;lastF=f;const im=pick(Math.round(f*(SEQ.n-1)));if(!im)return;const W=cv.width,H=cv.height,key=im.src+W+'x'+H;if(key===lastKey)return;lastKey=key;
+ const iw=im.naturalWidth,ih=im.naturalHeight,s=Math.max(W/iw,H/ih),w=iw*s,h=ih*s;ctx.clearRect(0,0,W,H);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(im,(W-w)/2,(H-h)*.3,w,h)}
+/* each part owns a fifth of the scroll: it fades in, holds, then fades out before the next one arrives */
+function heroTick(){if(!hero||!hero.offsetParent)return;loadSeq();if(ctx&&cv.width<2)fit();
+ const r=hero.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))),N=chs.length,seg=1/N,fd=seg*.2;
+ hero.style.setProperty('--p',p.toFixed(4));
+ chs.forEach((c,i)=>{const a=i*seg;let v=1;if(i>0)v=Math.min(v,(p-a)/fd);if(i<N-1)v=Math.min(v,(a+seg-p)/fd);v=Math.max(0,Math.min(1,v));c.style.setProperty('--v',v.toFixed(3));c.classList.toggle('vis',v>0);const on=v>.5;if(c.classList.contains('on')!==on){c.classList.toggle('on',on);c.inert=!on}});
+ const cur=Math.min(N-1,Math.floor(p*N));if(cur!==chapter){chapter=cur;dots.forEach((d,k)=>{d.classList.toggle('on',k===cur);d.setAttribute('aria-current',k===cur?'step':'false')})}
+ paint(reduce?.5:(1-Math.cos(2*Math.PI*p))/2)}
+dots.forEach((d,k)=>d.addEventListener('click',()=>{const r=hero.getBoundingClientRect(),total=r.height-innerHeight,N=chs.length;scrollTo({top:r.top+scrollY+total*(k/N+(k?.3/N:0)),behavior:reduce?'auto':'smooth'})}));
+
+/* words that light up while reading */
+const mans=$$('[data-words]');
+mans.forEach(m=>{const words=m.textContent.trim().split(/\s+/);m.textContent='';words.forEach((w,i)=>{const s=document.createElement('span');s.textContent=w;m.append(s);if(i<words.length-1)m.append(' ')})});
+function manTick(){mans.forEach(m=>{if(!m.offsetParent)return;const r=m.getBoundingClientRect(),sp=m.children,p=reduce?1:Math.min(1,Math.max(0,(innerHeight*.82-r.top)/(r.height+innerHeight*.35))),n=Math.round(p*sp.length);for(let i=0;i<sp.length;i++)sp[i].classList.toggle('lit',i<n)})}
+
+const prog=$('#prog');
+function progTick(){const h=doc.scrollHeight-innerHeight;prog.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0).toFixed(4)+')'}
+function tick(){onHead();heroTick();manTick();progTick()}
+let ticking=false;addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(()=>{tick();ticking=false})}},{passive:true});
+addEventListener('resize',()=>{fit();tick()});fit();tick();
+
+/* try the twin */
+const DEMO={
+ cafe:{name:'توأم مقهى المساء',hi:'هلا والله، معك المساعد الذكي لمقهى المساء، وش تحتاج؟',q:['فيه توصيل الحين؟','عندكم مشروبات بدون سكر؟','كم سعر الكورتادو؟'],a:['إيه، التوصيل شغال لين 3 الفجر، تبي أرسل لك رابط الطلب؟','أكيد، أي مشروب نسويه لك بدون سكر، وأنصحك تجرب السبانش لاتيه بحليب الشوفان','الكورتادو 16 ريال، وإذا تبيه مع كروسان يصير الكومبو 28 ريال، أجهزه لك؟']},
+ salon:{name:'توأم صالون لمسة',hi:'أهلا فيك، معك المساعد الذكي لصالون لمسة، كيف أخدمك؟',q:['أبي موعد بكرة العصر','كم سعر الصبغة؟','عندكم خدمة في البيت؟'],a:['أبشري، عندنا بكرة 4:30 العصر أو 6 المغرب، أي وقت يناسبك؟','الصبغة تبدأ من 250 ريال حسب طول الشعر، أحجز لك استشارة قصيرة مع الأخصائية؟','حاليا الخدمة داخل الصالون فقط، وأبلغ الفريق باهتمامك ونرد عليك أول ما تتوفر']},
+ store:{name:'توأم متجر خطوة',hi:'هلا، معك المساعد الذكي لمتجر خطوة، وش أقدر أسوي لك؟',q:['متى يوصل طلبي؟','المقاس 42 يناسبني؟','أبي أرجع المنتج'],a:['أرسل لي رقم الطلب وأعطيك حالته فورا، والتوصيل داخل الرياض عادة من يوم إلى 3 أيام','مقاساتنا أوروبية، فإذا تلبس 42 عادة فهو مناسب، وإذا قدمك عريضة أنصحك تاخذ 43','ولا يهمك، حولت طلبك لفريق الاسترجاع ويتواصلون معك في أوقات العمل']},
+ estate:{name:'توأم مكتب دار',hi:'حياك الله، معك المساعد الذكي لمكتب دار العقاري، كيف أساعدك؟',q:['أبي شقة للإيجار شمال الرياض','كم سعر الفيلا اللي في الإعلان؟','أقدر أشوف العقار اليوم؟'],a:['حياك، عشان أرشح لك الأنسب: كم ميزانيتك السنوية، وكم غرفة تحتاج؟','السعر المعلن 1,850,000 ريال، تحب أحجز لك موعد معاينة؟','عندنا مواعيد اليوم 5 العصر أو 7:30 المساء، أي وقت يناسبك؟']}};
+const pb=$('#pbody'),pn=$('#pname'),qs=$('#qs');let sector='cafe',busy=false;
+function bubble(cls,txt){const b=document.createElement('div');b.className='bub '+cls;b.textContent=txt;pb.append(b);pb.scrollTop=pb.scrollHeight;return b}
+function setSector(k){sector=k;busy=false;$$('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));pn.textContent=DEMO[k].name;pb.textContent='';bubble('out',DEMO[k].hi);bubble('sys','اضغط على أي سؤال، والتوأم يرد');qs.textContent='';DEMO[k].q.forEach((q,i)=>{const b=document.createElement('button');b.type='button';b.className='qbtn';b.textContent=q;b.addEventListener('click',()=>ask(k,i));qs.append(b)})}
+async function ask(k,i){if(busy)return;busy=true;const sys=$('.bub.sys',pb);if(sys)sys.remove();bubble('in',DEMO[k].q[i]);await wait(reduce?0:450);if(sector!==k)return;const t=document.createElement('div');t.className='bub out typing';t.innerHTML='<i></i><i></i><i></i>';pb.append(t);pb.scrollTop=pb.scrollHeight;await wait(reduce?0:1000);t.remove();if(sector!==k)return;const b=bubble('out','');const words=DEMO[k].a[i].split(' ');for(let w=0;w<words.length;w++){if(sector!==k)return;b.textContent=words.slice(0,w+1).join(' ');pb.scrollTop=pb.scrollHeight;if(!reduce)await wait(55)}busy=false}
+if(pb){$$('#tabs button').forEach(b=>b.addEventListener('click',()=>setSector(b.dataset.k)));setSector('cafe');
+ const demoIO=new IntersectionObserver(es=>{if(es[0].isIntersecting){demoIO.disconnect();setTimeout(()=>{if(!$('.bub.in',pb))ask(sector,0)},700)}},{threshold:.5});demoIO.observe($('#demo'))}
+
+/* is it worth it: break-even calculator */
+const cal=$('#calc');
+if(cal){const pr=$$('[name=plan]',cal),tk=$('#tk',cal),mg=$('#mg',cal),o1=$('#o1',cal),o2=$('#o2',cal),tv=$('#tkv',cal),mv=$('#mgv',cal);
+ const run=()=>{const plan=+pr.find(x=>x.checked).value,t=+tk.value,m=+mg.value,per=t*m/100,n=Math.ceil(plan/per);tv.textContent=t.toLocaleString('en-US');mv.textContent=m;o1.textContent=n.toLocaleString('en-US');o2.textContent=(n/30).toFixed(1)};
+ [...pr,tk,mg].forEach(x=>x.addEventListener('input',run));run()}
+
+/* copy buttons */
+$$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const fb=b.parentElement.querySelector('.cfb');try{await navigator.clipboard.writeText(b.dataset.copy);if(fb)fb.textContent='تم النسخ، أرسلها على واتساب'}catch(e){if(fb)fb.textContent='اكتبها في رسالة واتساب: '+b.dataset.copy}}));
+
+/* the aura that follows the cursor */
+const cur=$('#cur');
+if(cur&&matchMedia('(pointer:fine)').matches&&!reduce){let x=innerWidth/2,y=innerHeight/2,tx=x,ty=y,run=false;
+ addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;cur.classList.add('on');if(!run){run=true;requestAnimationFrame(loop)}},{passive:true});
+ function loop(){x+=(tx-x)*.12;y+=(ty-y)*.12;cur.style.transform=`translate3d(${x}px,${y}px,0)`;if(Math.abs(tx-x)+Math.abs(ty-y)>.5)requestAnimationFrame(loop);else run=false}}
+
+/* start: in the one-file preview show the page in the address, otherwise mark the current page */
+const here=location.pathname.split('/').pop()||'index.html';
+if(SPA){addEventListener('hashchange',route);route()}else{arm(document);spy(document);$$('.nav a,.menu .big a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')===here))}
+
+/* ===== design your twin ===== */
+const studio=$('#studio');
+if(studio){
+/* the avatar: twelve photographic characters, each in three frames (a rest, b talking, c blink) */
+const BG={ember:['#F2A35E','#7A2E12'],night:['#4A2E1F','#120B08'],cream:['#FBF4EC','#D9C4AE'],rose:['#F4C3B4','#9C4A3A'],sky:['#C9DFEA','#4E7488'],sage:['#D5E0C9','#5D7350']};
+const CHARS=['01','02','03','04','05','06','07','08','09','10','11','12'];
+const NOB={'10':1};
+const AV='img/av/';
+
+const A0={ch:'01',bg:'ember'};
+let A=Object.assign({},A0);
+const avf=$('#avf'),tabs2=$('#tabs2'),opts=$('#opts');
+tabs2.hidden=true;
+function paintAv(){const c=A.ch,g=BG[A.bg];avf.style.background=`radial-gradient(circle at 50% 36%,${g[0]},${g[1]} 78%)`;
+ avf.innerHTML=`<div class="avi"><img class="fr fa" src="${AV}av${c}-a.webp" alt="" decoding="async">${NOB[c]?'':`<img class="fr fb" src="${AV}av${c}-b.webp" alt="" decoding="async">`}<img class="fr fc" src="${AV}av${c}-c.webp" alt="" decoding="async"></div>`;save()}
+function renderTabs(){}
+function renderOpts(){opts.textContent='';
+ const b1=document.createElement('div');b1.className='opt';const h1=document.createElement('h4');h1.textContent='اختر شخصية تمثلك';b1.append(h1);
+ const g1=document.createElement('div');g1.className='tiles chars';CHARS.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='tile';b.setAttribute('aria-pressed',A.ch===c);b.setAttribute('aria-label','الشخصية '+(i+1));
+  const im=document.createElement('img');im.src=AV+'av'+c+'-t.webp';im.alt='';im.loading='lazy';im.style.background=`radial-gradient(circle at 50% 36%,${BG[A.bg][0]},${BG[A.bg][1]} 90%)`;b.append(im);
+  b.addEventListener('click',()=>{A.ch=c;paintAv();renderOpts()});g1.append(b)});b1.append(g1);
+ const b2=document.createElement('div');b2.className='opt';const h2=document.createElement('h4');h2.textContent='لون الخلفية';b2.append(h2);
+ const g2=document.createElement('div');g2.className='sw';Object.keys(BG).forEach((k,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',A.bg===k);b.setAttribute('aria-label','لون الخلفية '+(i+1));b.style.background=`radial-gradient(circle at 50% 35%,${BG[k][0]},${BG[k][1]})`;
+  b.addEventListener('click',()=>{A.bg=k;paintAv();renderOpts()});g2.append(b)});b2.append(g2);
+ opts.append(b1,b2)}
+const rnd=(n)=>Math.floor(Math.random()*n),pick=l=>l[rnd(l.length)];
+$('#rnd').addEventListener('click',()=>{let c;do{c=pick(CHARS)}while(c===A.ch);A.ch=c;A.bg=pick(Object.keys(BG));paintAv();renderOpts()});
+
+/* persona */
+const P={name:'توأمي',for:'me',field:'',biz:'cafe',bizName:'',tone:'friendly',dialect:'saudi',phrase:'',voice:'buttery'};
+const BIZ={cafe:'مقهى',salon:'صالون',store:'متجر إلكتروني',estate:'مكتب عقار',service:'خدمات'};
+const pName=$('#pName'),pField=$('#pField'),pBiz=$('#pBiz'),pBizName=$('#pBizName'),pPhrase=$('#pPhrase');
+function syncP(){pName.value=P.name==='توأمي'?'':P.name;pField.value=P.field;pBiz.value=P.biz;pBizName.value=P.bizName;pPhrase.value=P.phrase;
+ $$('.segs',studio).forEach(g=>{const k=g.dataset.k;$$('button',g).forEach(b=>b.setAttribute('aria-pressed',P[k]===b.dataset.v))});
+ $$('[data-show]',studio).forEach(f=>{f.hidden=f.dataset.show!==P.for});$('#avn').textContent=P.name;$('#cName').textContent=P.name}
+[[pName,'name'],[pField,'field'],[pBiz,'biz'],[pBizName,'bizName'],[pPhrase,'phrase']].forEach(([el,k])=>el.addEventListener('input',()=>{P[k]=k==='name'?(el.value.trim()||'توأمي'):el.value.trim();$('#avn').textContent=P.name;$('#cName').textContent=P.name;save()}));
+$$('.segs',studio).forEach(g=>$$('button',g).forEach(b=>b.addEventListener('click',()=>{P[g.dataset.k]=b.dataset.v;syncP();save();if(g.dataset.k==='voice')say(sample1(),true)})));
+
+/* steps */
+let step=1;
+function go(n){step=n;$$('.pane',studio).forEach(p=>p.hidden=+p.dataset.p!==n);$$('#stp button').forEach(b=>{b.toggleAttribute('aria-current',+b.dataset.s===n);if(+b.dataset.s===n)b.setAttribute('aria-current','step')});$('#rnd').hidden=n===3;
+ if(n===3)openChat();const top=studio.getBoundingClientRect().top+scrollY-70;if(scrollY>top)scrollTo({top,behavior:reduce?'auto':'smooth'})}
+$$('[data-go]',studio).forEach(b=>b.addEventListener('click',()=>go(+b.dataset.go)));
+$$('#stp button').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.s)));
+
+/* save in this browser only */
+const KEY='auratwin.design.v3';
+const okVal=(k,v)=>k==='ch'?CHARS.includes(v):k==='bg'?(typeof v==='string'&&v in BG):false;
+function save(){try{localStorage.setItem(KEY,JSON.stringify({A,P}))}catch(e){}}
+try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d){Object.keys(A0).forEach(k=>{if(d.A&&d.A[k]!==undefined&&okVal(k,d.A[k]))A[k]=d.A[k]});Object.keys(P).forEach(k=>{if(d.P&&typeof d.P[k]==='string')P[k]=d.P[k]})}}catch(e){}
+
+/* alive: blinking, eyes that follow, talking */
+const avc=$('#avc');
+(function blink(){setTimeout(()=>{avc.classList.add('blink');setTimeout(()=>avc.classList.remove('blink'),130);blink()},2200+Math.random()*3800)})();
+let talkT=0;function talk(ms){avc.classList.add('talk');clearTimeout(talkT);if(ms)talkT=setTimeout(()=>avc.classList.remove('talk'),ms)}
+function hush(){clearTimeout(talkT);avc.classList.remove('talk')}
+
+/* voice out: Claude voice when offered, else the device's Arabic voice */
+let TTS=null,DICT=null,SAMPLE=null,speakOn=false,arVoice=null;
+const spk=$('#spk'),mic=$('#mic'),SS=('speechSynthesis' in window)?speechSynthesis:null;
+/* only a natural Arabic voice that matches the character speaks; old robotic voices and a man's voice for a woman are never used, and without a good voice the twin answers in text only */
+const FEM={'07':1,'08':1,'09':1,'10':1,'11':1,'12':1};
+const MV=/hamed|majed|maged|hamdan|fahed|shakir|bassel|moaz|ali\b|jamal|hedi|taim|laith|omar|tarik/i,FV=/zariyah|fatima|laila|layla|amal|noura|salma|sana|rana|reem|iman|mouna|amina|mariam|hoda|zeina/i;
+const GULF=/-(SA|AE|KW|QA|BH|OM)\b/i;
+function pickVoice(){return null;if(!SS)return null;const f=!!FEM[A.ch],want=f?FV:MV;
+ const vs=SS.getVoices().filter(v=>/^ar/i.test(v.lang)&&/natural|online|neural|premium|enhanced/i.test(v.name)&&want.test(v.name));
+ if(!vs.length)return null;const sc=v=>(/-SA\b/i.test(v.lang)?4:GULF.test(v.lang)?2:0)+(/natural|neural/i.test(v.name)?1:0);
+ return vs.sort((a,b)=>sc(b)-sc(a))[0]}
+function findVoice(){refreshVoice()}
+let autoOn=false;
+function refreshVoice(){arVoice=pickVoice();spk.hidden=!arVoice;$('#voiceFld').hidden=true;
+ if(!arVoice&&speakOn)setSpeak(false);if(arVoice&&!autoOn){autoOn=true;setSpeak(true)}
+ const all=SS?SS.getVoices().filter(v=>/^ar/i.test(v.lang)).length:0,vn=$('#vnote'),f=!!FEM[A.ch];
+ if(!callOn){$('#callT').textContent='كلّمه بالصوت';$('#call').title=f?'مكالمة صوتية بصوت نسائي سعودي':'مكالمة صوتية بصوت رجالي سعودي';vn.textContent=`تبي تسمعه؟ اضغط «كلّمه بالصوت» وكلمه من هنا ب${f?'صوت نسائي':'صوت رجالي'} سعودي، يطلب منك المتصفح إذن المايك`}}
+if(SS){findVoice();SS.onvoiceschanged=findVoice;let n=0;const iv=setInterval(()=>{findVoice();if(++n>15||arVoice)clearInterval(iv)},500)}
+function showVoice(){refreshVoice()}
+function setSpeak(on){speakOn=on;spk.setAttribute('aria-pressed',on);if(!on){if(SS)SS.cancel();hush()}}
+spk.addEventListener('click',()=>{setSpeak(!speakOn);if(speakOn){const last=[...$$('#clog .bub.out')].pop();if(last)say(last.textContent)}});
+/* what is read aloud: no notes in brackets, no quote marks, line breaks become pauses */
+const forEar=t=>clean(t).replace(/\([^)]*\)/g,'').replace(/[«»"“”]/g,'').replace(/\s*\n+\s*/g,'، ').replace(/،\s*،/g,'،').replace(/:\s*،/g,':').replace(/\s+/g,' ').replace(/^،\s*|،\s*$/g,'').trim();
+function say(text,force){if(!speakOn&&!force)return;text=forEar(text).slice(0,1800);if(!text)return;
+ const dv=pickVoice();
+ if(dv){SS.cancel();const u=new SpeechSynthesisUtterance(text);u.voice=dv;u.lang=dv.lang;u.rate=1;u.pitch=FEM[A.ch]?1.05:.95;u.onstart=()=>talk(0);u.onend=u.onerror=hush;SS.speak(u);return}
+}
+function sample1(){return P.dialect==='saudi'?`هلا، أنا ${P.name}، وهذا صوتي`:`مرحبا، أنا ${P.name}، وهذا صوتي`}
+
+const ctext=$('#ctext');let dBase='';
+
+/* chat */
+const clog=$('#clog'),sugs=$('#sugs');let hist=[],busy=false;
+function bub(cls,txt){const b=document.createElement('div');b.className='bub '+cls;b.textContent=txt;clog.append(b);clog.scrollTop=clog.scrollHeight;return b}
+const clean=t=>String(t||'').replace(/[-]/g,'').replace(/\*\*?/g,'').replace(/(^|[^0-9])\.(?=\s|$)/g,'$1').trim();
+function greet(){const n=P.name,sa=P.dialect==='saudi',me=P.for==='me',who=me?(P.tone==='fun'?'نسختك الرقمية':'توأمك الرقمي'):'توأم '+(P.bizName||BIZ[P.biz]);
+ const hi={friendly:sa?'هلا والله':'أهلا بك',formal:'أهلا وسهلا',fun:sa?'هلا هلا':'أهلا أهلا'}[P.tone];
+ const l2=me?(sa?'جرب تطلب مني منشور أو رد على رسالة، وشوف هل أشبهك':'اطلب مني منشورا أو ردا على رسالة، ولنرى هل أشبهك'):(sa?'كلمني كأنك عميل واسألني أي شي، وشوف كيف أرد':'حدثني كأنك عميل واسألني ما شئت، ولترى كيف أرد');
+ return `${hi}، أنا ${n}، ${who}\n${l2}`}
+let sig='';
+function openChat(){refreshVoice();const s2=JSON.stringify(P);if(sig&&s2!==sig){hist=[];clog.textContent='';elEnd()}sig=s2;if(!hist.length){const g=greet();hist.push({r:'tw',t:g});bub('out',g);talk(1600);say(g)}renderSugs();setTimeout(()=>ctext.focus({preventScroll:true}),300)}
+function renderSugs(){sugs.textContent='';const L=P.for==='me'?['عرفني على نفسك','اكتب لي منشور عن شغلي','رد على عميل يسأل عن السعر','أنت إنسان؟']:['وش تقدمون؟','متى تفتحون؟','عندكم توصيل؟','أبي أحجز موعد','أنت إنسان؟'];
+ L.forEach(q=>{const b=document.createElement('button');b.type='button';b.textContent=q;b.addEventListener('click',()=>send(q));sugs.append(b)})}
+$('#cin').addEventListener('submit',e=>{e.preventDefault();send(ctext.value)});
+function sysPrompt(){const tone={friendly:'ودود ودافئ وقريب من الناس',formal:'رسمي ومحترم ومختصر',fun:'مرح وخفيف دم بدون مبالغة'}[P.tone],dia=P.dialect==='saudi'?'باللهجة السعودية البيضاء':'بالعربية الفصحى السهلة';
+ const who=P.for==='me'?`أنت التوأم الرقمي لشخص${P.field?' يشتغل '+P.field:''}، تكتب وترد بأسلوبه وتساعده في منشوراته ورسائله`:`أنت التوأم الرقمي لنشاط من نوع ${BIZ[P.biz]}${P.bizName?' اسمه «'+P.bizName+'»':''}، ترد على العملاء بأسلوب صاحب النشاط`;
+ return[`اسمك «${P.name}»، وأنت مساعد ذكي بنته أورا توين`,who,`أسلوبك ${tone}، وتتكلم ${dia}`,P.phrase?`صاحبك يحب يقول «${P.phrase}»، استخدمها نادرا وفي مكانها المناسب فقط، ولا تبدأ فيها ردودك`:'',
+  P.for==='me'?'هذي تجربة: صاحبك نفسه يكلمك الحين عشان يتعرف عليك ويشوف هل تشبهه، كلمه مباشرة كأنك مساعده الشخصي':'هذي تجربة: اللي يكلمك الحين يلعب دور عميل للنشاط، رد عليه مباشرة كأنه عميل حقيقي، ولا تشرح وش بتسوي أو كيف تشتغل',
+  'ردودك قصيرة مثل رسائل واتساب، من جملة إلى ثلاث جمل، بدون عناوين ولا قوائم ولا رموز تعبيرية كثيرة',
+  'لا تكتب نقطة في نهاية الجملة، ولا تستخدم التنوين',
+  'إذا انسألت عن سعر أو موعد أو عنوان أو أي معلومة محددة، أعط مثالا معقولا واكتب بعده (مثال توضيحي)، ولا تقدمه كمعلومة أكيدة',
+  'إذا أحد سألك هل أنت إنسان، قل بوضوح إنك مساعد ذكي',
+  'لا تعطي نصائح طبية أو قانونية أو مالية، ولا تتكلم في الدين أو السياسة',
+  'إذا طلب منك منشور أو رد على عميل، اكتبه مباشرة بأسلوبه'].filter(Boolean).join('\n')}
+async function send(q){q=String(q||'').trim();if(!q||busy)return;busy=true;ctext.value='';dBase='';hist.push({r:'me',t:q});bub('in',q);
+ const t=document.createElement('div');t.className='bub out typing';t.innerHTML='<i></i><i></i><i></i>';clog.append(t);clog.scrollTop=clog.scrollHeight;
+ let reply='',b=null;
+ if(!callOn){try{const r=await elAsk(q,txt=>{const c=clean(txt);if(!c)return;if(!b){t.remove();b=bub('out','')}b.textContent=c;clog.scrollTop=clog.scrollHeight});reply=clean(r)}catch(e){console.warn('twin',e);reply=''}}
+ if(!reply){await wait(reduce?0:700+Math.random()*500);reply=local(q)}
+ t.remove();if(!b)b=bub('out','');b.textContent=reply;clog.scrollTop=clog.scrollHeight;hist.push({r:'tw',t:reply});
+ if(speakOn&&arVoice)say(reply);else talk(Math.min(4000,600+reply.length*45));busy=false}
+
+/* scripted replies when Claude isn't reachable from this view */
+function local(q){const sa=P.dialect==='saudi',n=P.name,me=P.for==='me',nm=P.bizName||BIZ[P.biz],T=(a,b)=>sa?a:b,ph=(P.phrase&&sa)?P.phrase+'، ':'',note='\n(مثال توضيحي، والمعلومة الحقيقية يحددها صاحب النشاط)';
+ const EX={cafe:['القهوة المختصة تبدأ من 16 ريال','نفتح يوميا من 7 صباحا إلى 1 بعد منتصف الليل','التوصيل داخل الرياض خلال 40 دقيقة تقريبا','قهوة مختصة وحلا ومشروبات باردة','الطاولات تنحجز للمجموعات من 6 أشخاص وأكثر'],
+  salon:['القص يبدأ من 80 ريال','نستقبلكم يوميا من 10 صباحا إلى 10 مساء','عندنا خدمة منزلية في بعض الأحياء','قص وصبغة وعناية بالبشرة والأظافر','أقرب موعد متاح غدا الساعة 5 مساء'],
+  store:['الأسعار تبدأ من 59 ريال','الطلب متاح 24 ساعة، وخدمة العملاء من 9 صباحا إلى 11 مساء','الشحن داخل الرياض خلال يومين بـ25 ريال','ملابس وإكسسوارات بكل المقاسات','الطلب مباشرة من رابط المتجر'],
+  estate:['الشقق تبدأ من 45 ألف ريال سنويا','المكتب يستقبلكم من 9 صباحا إلى 9 مساء','نرتب لك معاينة في الموقع','شقق وفلل للإيجار والبيع شمال الرياض','أقرب معاينة متاحة غدا الساعة 6 مساء'],
+  service:['الباقة الأساسية تبدأ من 300 ريال','نستقبلكم من الأحد إلى الخميس، 9 صباحا إلى 6 مساء','نقدم الخدمة عندك أو عن بعد','باقات أساسية ومتقدمة حسب احتياجك','أقرب موعد متاح غدا الساعة 11 صباحا']}[P.biz];
+ const ws=/السلام عليكم|سلام عليكم/.test(q)?'وعليكم السلام، ':'';
+ const R2=[
+  [/انسان|إنسان|بشر|حقيقي|روبوت|بوت/,()=>T('لا، أنا مساعد ذكي، توأمك الرقمي، أكتب بأسلوبك وأنت تعتمد قبل ما يطلع شي باسمك','لا، أنا مساعد ذكي، توأمك الرقمي، أكتب بأسلوبك ولا يخرج شيء باسمك قبل اعتمادك'),()=>T(`لا، أنا مساعد ذكي لـ${nm}، وإذا تبي تكلم موظف أحولك له الحين`,`لا، أنا مساعد ذكي لـ${nm}، وإن أردت موظفا أحولك إليه الآن`)],
+  [/عرفني|عرّفني|مين انت|من انت|من أنت|وش انت|ايش انت|نفسك/,()=>T(`أنا ${n}، أكتب منشوراتك وأجهز ردود رسائلك بأسلوبك، وأنت تعتمد قبل ما يطلع أي شي باسمك`,`أنا ${n}، أكتب منشوراتك وأجهز ردود رسائلك بأسلوبك، ولا يخرج شيء باسمك قبل اعتمادك`),()=>T(`أنا ${n}، المساعد الذكي لـ${nm}، أساعدك في الطلب والحجز وأي سؤال عندك`,`أنا ${n}، المساعد الذكي لـ${nm}، أساعدك في الطلب والحجز وفي أي سؤال لديك`)],
+  [/منشور|بوست|تغريدة|لينكد|اكتب/,()=>T(`مسودة منشور:\n«${P.field?'في شغلي كـ'+P.field:'في شغلي'} تعلمت إن العميل ما يشتري الخدمة بس، يشتري الإحساس إنك فاهمه، وهذا اللي أحاول أسويه كل يوم»\nتبي أخليها أقصر ولا أضيف قصة؟`,`مسودة منشور:\n«${P.field?'في عملي كـ'+P.field:'في عملي'} تعلمت أن العميل لا يشتري الخدمة فقط، بل يشتري شعوره بأنك تفهمه، وهذا ما أحاول فعله كل يوم»\nهل أختصرها أم أضيف قصة؟`),()=>T(`مسودة منشور لـ${nm}:\n«${EX[3]}، ننتظركم اليوم»\nتبي أخليها أطول ولا أضيف عرض؟`,`مسودة منشور لـ${nm}:\n«${EX[3]}، ننتظركم اليوم»\nهل أطيلها أم أضيف عرضا؟`)],
+  [/توصيل|شحن|يوصل/,()=>T('هذي من أسئلة عملاء الأنشطة، وأنا هنا أكتب منشوراتك وأجهز ردودك، جرب تطلب مني رد على رسالة','هذا من أسئلة عملاء الأنشطة، وأنا هنا أكتب منشوراتك وأجهز ردودك، جرب أن تطلب مني ردا على رسالة'),()=>EX[2]+T('، تبي أرسل لك رابط الطلب؟','، هل أرسل لك رابط الطلب؟')+note],
+  [/موعد|حجز|احجز|أحجز/,()=>T('أبشر، أرتب لك الموعد وأذكرك فيه قبلها، بس قل لي متى ومع مين','حسنا، أرتب لك الموعد وأذكرك به قبله، أخبرني متى ومع من'),()=>(ph||T('أبشر، ','بكل سرور، '))+EX[4]+T('، يناسبك؟','، هل يناسبك؟')+note],
+  [/متى|دوام|تفتح|مفتوح|ساعات|يفتح/,()=>T('أرتب مواعيدك وطلبات الشغل في قائمة وحدة، وأذكرك فيها قبل وقتها','أرتب مواعيدك وطلبات العمل في قائمة واحدة، وأذكرك بها قبل موعدها'),()=>EX[1]+note],
+  [/(^|\s)(كم|بكم)(\s|$)|سعر|اسعار|أسعار|تكلفة/,()=>T('لو سألك عميل عن السعر أرد عليه كذا:\n«هلا فيك، السعر يعتمد على تفاصيل الشغل، أرسل لي وش تحتاج وأعطيك عرض واضح اليوم»','لو سألك عميل عن السعر أرد عليه هكذا:\n«أهلا بك، يعتمد السعر على تفاصيل العمل، أرسل احتياجك وسأرسل لك عرضا واضحا اليوم»'),()=>T('هلا فيك، ','أهلا بك، ')+EX[0]+note],
+  [/وش تقدم|ايش تقدم|خدمات|تقدمون|عندكم|تسوي/,()=>T('أكتب منشوراتك، وأجهز ردودك، وأرتب طلباتك، وأقترح عليك أفكار كل أسبوع','أكتب منشوراتك، وأجهز ردودك، وأرتب طلباتك، وأقترح عليك أفكارا كل أسبوع'),()=>T(`عندنا ${EX[3]}، وش يهمك منها؟`,`لدينا ${EX[3]}، ما الذي يهمك منها؟`)],
+  [/شكوى|زعلان|سيء|سيئ|مشكلة|غلط/,()=>T('الشكاوى أحولها لك فورا مع ملخص، لأن قرارها عندك أنت','الشكاوى أحيلها إليك فورا مع ملخص، فقرارها لك'),()=>T(`آسفين على اللي صار، حولت كلامك لمسؤول ${nm} وبيتواصل معك هنا بأسرع وقت`,`نعتذر عما حدث، أحلت رسالتك إلى مسؤول ${nm} وسيتواصل معك هنا في أقرب وقت`)],
+  [/صوت|تتكلم|تسمع/,()=>T('أقدر أرد بالصوت، وفي التوأم الحقيقي ممكن يكون الصوت صوتك أنت بعد موافقتك','أستطيع الرد بالصوت، وفي التوأم الحقيقي يمكن أن يكون الصوت صوتك بعد موافقتك'),()=>T('أقدر أرد عليك بالصوت أو بالكتابة، اللي يريحك','أستطيع الرد عليك بالصوت أو بالكتابة، كما يريحك')],
+  [/شكرا|مشكور|يعطيك|تسلم/,()=>T('العفو، هذا شغلي','العفو، هذا عملي'),()=>T('العفو، نورتنا، وإذا احتجت أي شي أنا هنا','العفو، وإن احتجت أي شيء فأنا هنا')],
+  [/سلام|هلا|مرحب|اهلا|أهلا|صباح|مساء/,()=>ws+T('هلا والله، وش نسوي اليوم؟ منشور ولا رد على رسالة؟','أهلا بك، ماذا نفعل اليوم؟ منشور أم رد على رسالة؟'),()=>ws+T(`هلا والله، حياك في ${nm}، كيف أقدر أخدمك؟`,`أهلا بك في ${nm}، كيف أستطيع خدمتك؟`)]];
+ for(const[re,a,b]of R2)if(re.test(q))return(me?a:b)();
+ return me?T('ما عندي معلومة أكيدة عن هذا الحين، والتوأم الحقيقي يتعلمها منك، وإذا ما كان متأكد يسألك قبل ما يرد','لا أملك معلومة مؤكدة عن هذا الآن، والتوأم الحقيقي يتعلمها منك، وإن لم يتأكد يسألك قبل أن يرد'):T('خلني أتأكد لك من الفريق وأرجع لك هنا بأسرع وقت','دعني أتأكد من الفريق وأعود إليك هنا في أقرب وقت');
+ const biz=BIZ[P.biz];
+ const ex={cafe:'مثال توضيحي: القهوة المختصة تبدأ من 16 ريال',salon:'مثال توضيحي: القص يبدأ من 80 ريال',store:'مثال توضيحي: الشحن داخل الرياض 25 ريال',estate:'مثال توضيحي: الشقق تبدأ من 45 ألف ريال سنويا',service:'مثال توضيحي: الباقة الأساسية تبدأ من 300 ريال'}[P.biz];
+ const R=[
+  [/انسان|إنسان|بشر|حقيقي|روبوت|بوت/,()=>sa?'أنا مساعد ذكي، توأمك الرقمي، أتكلم بأسلوبك، وأي قرار حساس أرجعه لك أنت':'أنا مساعد ذكي، توأمك الرقمي، أتحدث بأسلوبك، وأي قرار حساس أعيده إليك'],
+  [/عرفني|عرّفني|مين انت|من انت|من أنت|وش انت|ايش انت/,()=>me?(sa?`أنا ${n}، أكتب منشوراتك وأجهز ردود رسائلك بأسلوبك، وأنت تعتمد قبل ما يطلع أي شي باسمك`:`أنا ${n}، أكتب منشوراتك وأجهز ردود رسائلك بأسلوبك، ولا يخرج شيء باسمك قبل اعتمادك`):(sa?`أنا ${n}، توأم ${P.bizName||biz}، أرد على العملاء في أي وقت بأسلوبك، وأحول لك الشكاوى والطلبات الخاصة`:`أنا ${n}، توأم ${P.bizName||biz}، أرد على العملاء في أي وقت بأسلوبك، وأحيل إليك الشكاوى والطلبات الخاصة`)],
+  [/منشور|بوست|تغريدة|لينكد|اكتب/,()=>`مسودة منشور:\n«${P.field?'في شغلي كـ'+P.field:'في شغلي'} تعلمت إن العميل ما يشتري الخدمة بس، يشتري الإحساس إنك فاهمه، وهذا اللي أحاول أسويه كل يوم»\nتبي أخليها أقصر ولا أضيف قصة؟`],
+  [/سعر|كم|بكم|اسعار|أسعار|تكلفة/,()=>me?(sa?'إذا سألك عميل عن السعر أرد عليه: «هلا فيك، السعر يعتمد على تفاصيل شغلك، أرسل لي وش تحتاج وأعطيك عرض واضح اليوم»':'إذا سألك عميل عن السعر أرد: «أهلا بك، يعتمد السعر على تفاصيل العمل، أرسل احتياجك وسأرسل لك عرضا واضحا اليوم»'):'الأسعار تحددها أنت في كتاب التوأم، وأنا أرد فيها بالضبط بدون زيادة ولا نقص\n'+ex],
+  [/متى|دوام|تفتح|مفتوح|ساعات|يفتح/,()=>sa?'أوقات الدوام تكتبها لي مرة وحدة، وأعطيها لأي عميل خلال ثواني حتى لو راسل الساعة 2 الفجر':'تكتب لي أوقات العمل مرة واحدة، وأعطيها لأي عميل خلال ثوان حتى لو راسل في منتصف الليل'],
+  [/توصيل|شحن|يوصل/,()=>sa?'أشرح للعميل التوصيل ومدته، وأرسل له رابط الطلب مباشرة، وإذا عنده مشكلة في طلبه أحولها لك فورا':'أشرح للعميل التوصيل ومدته، وأرسل له رابط الطلب مباشرة، وأي مشكلة في طلبه أحيلها إليك فورا'],
+  [/موعد|حجز|احجز|أحجز/,()=>sa?'أبشر، أرتب الحجز وأذكر العميل قبل موعده، وإذا الوقت مو متاح أقترح أقرب وقت':'أرتب الحجز وأذكر العميل قبل موعده، وإن لم يتح الوقت أقترح أقرب موعد'],
+  [/وش تقدم|ايش تقدم|خدمات|تقدمون|عندكم/,()=>sa?`أعرف كل خدمات ${P.bizName||biz} اللي تعلمتها منك، وأشرحها للعميل بأسلوبك وأوجهه للطلب أو الحجز`:`أعرف خدمات ${P.bizName||biz} التي تعلمتها منك، وأشرحها للعميل بأسلوبك وأوجهه للطلب أو الحجز`],
+  [/شكوى|زعلان|سيء|سيئ|مشكلة|غلط/,()=>sa?'هذي من الأشياء اللي أحولها لك فورا مع ملخص، لأن الشكاوى قرارها عندك أنت':'هذه من الأمور التي أحيلها إليك فورا مع ملخص، فالشكاوى قرارها لك'],
+  [/صوت|تتكلم|تسمع/,()=>sa?'أقدر أرد بالصوت، وفي التوأم الحقيقي ممكن يكون الصوت صوتك أنت بعد موافقتك':'أستطيع الرد بالصوت، وفي التوأم الحقيقي يمكن أن يكون الصوت صوتك بعد موافقتك'],
+  [/شكرا|مشكور|يعطيك|تسلم/,()=>sa?'العفو، هذا شغلي':'العفو، هذا عملي'],
+  [/سلام|هلا|مرحب|اهلا|أهلا|صباح|مساء/,()=>sa?'هلا والله، نورت، كيف أقدر أساعدك؟':'أهلا بك، كيف أستطيع مساعدتك؟']];
+ for(const[re,f]of R)if(re.test(q))return ph+f();
+ return ph+(sa?pick(['سؤال حلو، في التوأم الحقيقي أجاوب عليه من معلومات '+(me?'شغلك':'نشاطك')+' اللي تعلمتها منك، وإذا ما كنت متأكد أرجع لك','خلني أتأكد منك وأرجع للعميل، هذا اللي أسويه دايما إذا ما عندي معلومة أكيدة']):pick(['سؤال جميل، في التوأم الحقيقي أجيب عنه من معلومات '+(me?'عملك':'نشاطك')+' التي تعلمتها منك، وإن لم أتأكد أعود إليك','دعني أتأكد منك ثم أرد على العميل، هذا ما أفعله دائما حين لا أملك معلومة مؤكدة']))}
+
+/* start */
+renderTabs();renderOpts();paintAv();syncP();
+}
+
+
+/* ElevenLabs: smart text twin + live voice call */
+const EL_TEXT='agent_4601m9hsybr6es3trtex29khv9jp',EL_M='agent_4701m9gm47z7fqma5z4av2sa56pf',EL_F='agent_5501m9gm4rxgf6cvx0dvnxq7q7b4';
+var ELmod=null,tConv=null,tStart=null,tWait=null,tSkip=true,vConv=null,callOn=false;
+function elLib(){return ELmod||(ELmod=import('https://esm.sh/@elevenlabs/client').catch(e=>{ELmod=null;throw e}))}
+function dyn(){const tone={friendly:'ودود ودافئ وقريب من الناس',formal:'رسمي ومحترم ومختصر',fun:'مرح وخفيف دم بدون مبالغة'}[P.tone];
+ const who=P.for==='me'?`التوأم الرقمي لشخص${P.field?' يشتغل '+P.field:''}، تكتب وترد بأسلوبه وتساعده في منشوراته ورسائله`:`التوأم الرقمي لنشاط من نوع ${BIZ[P.biz]}${P.bizName?' اسمه «'+P.bizName+'»':''}، ترد على العملاء بأسلوب صاحب النشاط`;
+ return{greeting:greet(),twin_name:P.name||'توأمي',persona:who,tone,dialect:P.dialect==='saudi'?'باللهجة السعودية البيضاء':'بالعربية الفصحى السهلة',
+  gender_rule:FEM[A.ch]?'أنت أنثى، تكلمي بصيغة المؤنث عن نفسك':'أنت ذكر، تكلم بصيغة المذكر عن نفسك',
+  phrase_rule:P.phrase?`صاحبك يحب يقول «${P.phrase}»، استخدمها نادرا وفي مكانها فقط، ولا تبدأ فيها ردودك`:'ما فيه عبارة مميزة',
+  mode_rule:P.for==='me'?'صاحبك نفسه يكلمك الحين عشان يتعرف عليك ويشوف هل تشبهه، كلمه مباشرة كأنك مساعده الشخصي':'اللي يكلمك الحين يلعب دور عميل للنشاط، رد عليه مباشرة كأنه عميل حقيقي، ولا تشرح وش بتسوي أو كيف تشتغل'}}
+async function elText(){if(tConv)return tConv;if(tStart)return tStart;
+ tStart=(async()=>{const {Conversation}=await elLib();tSkip=true;
+  const c=await Conversation.startSession({agentId:EL_TEXT,connectionType:'websocket',dynamicVariables:dyn(),overrides:{conversation:{textOnly:true}},
+   onMessage:({source,message})=>{if(source!=='ai')return;if(tSkip){tSkip=false;return}if(tWait){const w=tWait;tWait=null;w.ok(message)}},
+   onDisconnect:()=>{tConv=null;tStart=null;if(tWait){const w=tWait;tWait=null;w.no(new Error('closed'))}},
+   onError:e=>console.warn('twin',e)});
+  tConv=c;return c})();
+ try{return await tStart}catch(e){tStart=null;throw e}}
+async function elAsk(q,partial){const c=await elText();await wait(tSkip?400:0);tSkip=false;
+ return new Promise((ok,no)=>{const to=setTimeout(()=>{if(tWait){tWait=null;no(new Error('timeout'))}},25000);
+  tWait={ok:m=>{clearTimeout(to);partial&&partial(m);ok(m)},no:e=>{clearTimeout(to);no(e)}};c.sendUserMessage(q)})}
+function elEnd(){const c=tConv;tConv=null;tStart=null;if(c)c.endSession().catch(()=>{})}
+async function callStart(){const f=!!FEM[A.ch],cl=$('#call'),vn=$('#vnote');callOn=true;cl.classList.add('rec');$('#callT').textContent='جاري الاتصال…';
+ try{await navigator.mediaDevices.getUserMedia({audio:true});const {Conversation}=await elLib();elEnd();
+  vConv=await Conversation.startSession({agentId:f?EL_F:EL_M,connectionType:'webrtc',
+   onConnect:()=>{$('#callT').textContent='إنهاء المكالمة';vn.textContent='المكالمة شغالة، تكلم بشكل طبيعي'},
+   onModeChange:({mode})=>{avc.classList.toggle('talk',mode==='speaking');avc.classList.toggle('listen',mode==='listening')},
+   onMessage:({source,message})=>{const m=clean(message);if(!m)return;bub(source==='user'?'in':'out',m);hist.push({r:source==='user'?'me':'tw',t:m})},
+   onDisconnect:()=>callStop(true),onError:e=>console.warn('call',e)})}
+ catch(e){console.warn('call',e);callStop(true);vn.textContent=e&&e.name==='NotAllowedError'?'لازم تسمح للمتصفح يستخدم المايك عشان تكلمه بالصوت':'ما قدرنا نبدأ المكالمة الحين، جرب بعد شوي'}}
+function callStop(quiet){const c=vConv;vConv=null;callOn=false;$('#call').classList.remove('rec');avc.classList.remove('talk','listen');if(c)c.endSession().catch(()=>{});if(!quiet)refreshVoice();else{$('#callT').textContent='كلّمه بالصوت'}}
+$('#call').addEventListener('click',()=>{callOn?callStop():callStart()});
+window.addEventListener('pagehide',()=>{elEnd();if(vConv)vConv.endSession().catch(()=>{})});
+}
+</script>
+</body>
+</html>
