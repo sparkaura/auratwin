@@ -449,6 +449,28 @@ main{position:relative;z-index:1}
  .pnl{min-height:0}
 }
 @media (prefers-reduced-motion:reduce){.avf .avs .avb,.talk .avs .hd{animation:none}}
+/* Twin practice */
+.at-bar{display:flex;justify-content:space-between;align-items:center;margin-block:10px 0;gap:8px;flex-wrap:wrap}
+.at-bar .at-start{display:flex;align-items:center;gap:8px;min-height:40px;padding:5px 14px;border-radius:14px;background:#fab75c13;border:1px solid #fab75c54;color:#ffbf78;font:600 14px Alex,sans-serif;cursor:pointer}
+.at-bar .at-start:hover,.at-action:hover{background:#fab75c26}.at-bar small{font-size:12px;color:var(--soft)}
+.at-start svg{width:18px;height:18px}.at-action{color:#ffbf78;font:500 13px Alex,sans-serif;padding:7px 10px;cursor:pointer;border:none;background:transparent;border-radius:10px}.at-correct{align-self:flex-end;margin-top:-8px}
+#atCoach{background:#16100d;color:var(--ink);width:min(93vw,580px);max-height:90dvh;overflow:auto;margin:auto;box-shadow:0 22px 90px #000b;border:1px solid var(--line2);padding:clamp(17px,4vw,28px);border-radius:26px;text-align:start;font:500 15px/1.8 Alex,sans-serif;scrollbar-width:thin}
+#atCoach::backdrop{background:#080505c9;backdrop-filter:blur(6px)}#atCoach h2{font:700 22px/1.55 Alex,sans-serif;overflow-wrap:anywhere}
+.at-head,.at-row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.at-head .at-action{font-size:21px;line-height:1.2;border:1px solid var(--line2);border-radius:50%;width:39px;height:39px}
+.at-tabs{display:flex;gap:4px;background:#090604;border:1px solid var(--line);border-radius:16px;padding:4px;margin:17px 0}
+.at-tabs button{font:500 14px Alex,sans-serif;border:0;cursor:pointer;color:var(--soft);background:none;flex:1;padding:11px 4px;border-radius:12px}
+.at-tabs button[aria-pressed=true]{background:#462c1a;color:#ffca8b}
+#atCoach label{display:block;margin:13px 0 4px}.at-field{font:500 16px/1.65 Alex,sans-serif;display:block;width:100%;padding:11px 13px;resize:vertical;color:var(--ink);background:#0e0907;border:1px solid var(--line2);border-radius:13px;min-height:47px}
+#atCoach :focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#atCoach .at-permit{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--soft)}.at-permit input{margin-top:3px;flex-shrink:0;accent-color:var(--amber);width:18px;height:18px}
+.at-small{color:var(--soft);font-size:13px;line-height:1.85}.at-warn{color:#ffbd80;font-size:13px}
+.at-save{width:100%;margin-top:15px}.at-box{margin-top:14px;border:1px solid var(--line2);border-radius:16px;background:#211712;padding:13px 15px;overflow-wrap:anywhere}
+.at-box p{white-space:pre-wrap;line-height:1.85}.at-box .at-row{margin-top:8px;justify-content:flex-start;gap:2px}
+#atCoach .at-delete{color:#ffae9a}#atNotice:not(:empty){padding:9px 12px;color:#ffd39d;background:#422916;margin:8px 0;border-radius:10px;font-size:13px}
+#atCoach .at-label{color:var(--amber);font-size:13px}.chatp{min-height:490px}
+@media(max-width:600px){.at-bar .at-start{font-size:13px}.at-bar small{font-size:11.5px}.at-tabs button{font-size:13px}.ctop{flex-wrap:wrap}.ctop .btn.sm{font-size:13px;padding-inline:12px}.chatp{min-height:462px}#atCoach .at-head h2{font-size:19px;max-width:79%}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"#org","name":"أورا توين","alternateName":["AURA TWIN","Aura Twin"],"description":"علامة من عائلة سبارك أورا تبني توائم رقمية بالذكاء الاصطناعي للأفراد وأصحاب الأعمال والشركات في المملكة العربية السعودية","parentOrganization":{"@type":"Organization","name":"سبارك أورا","alternateName":"Spark Aura"},"address":{"@type":"PostalAddress","addressLocality":"الرياض","addressCountry":"SA"},"areaServed":{"@type":"Country","name":"المملكة العربية السعودية"},"knowsLanguage":["ar","en"],"slogan":"كأنه أنت"},{"@type":"WebSite","@id":"#site","name":"أورا توين","alternateName":"AURA TWIN","inLanguage":"ar-SA","publisher":{"@id":"#org"}},{"@type":"Service","@id":"#service","name":"التوأم الرقمي بالذكاء الاصطناعي","alternateName":"AI twin","serviceType":"مساعد ذكي لخدمة العملاء وكتابة المحتوى بأسلوب صاحبه","provider":{"@id":"#org"},"areaServed":{"@type":"Country","name":"المملكة العربية السعودية"},"availableLanguage":["ar","en"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"باقات أورا توين","itemListElement":[{"@type":"Offer","name":"توأمك","description":"للأفراد المهنيين: 16 منشورا مقترحا شهريا وحتى 150 ردا جاهزا، وما ينشر شي بدون موافقتك","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"price":"199"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"price":"499"}],"areaServed":"SA","price":"199"},{"@type":"Offer","name":"توأم الرد","description":"لأصحاب الأعمال: ردود واتساب وإنستقرام وتقييمات قوقل 24 ساعة، حتى 1,000 محادثة شهريا","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"price":"990"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"price":"1500"}],"areaServed":"SA","price":"990"},{"@type":"Offer","name":"توأم النشاط","description":"لأصحاب الأعمال: كل ما في توأم الرد، حتى 2,500 محادثة و12 منشورا شهريا، ومراجعة شهرية","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"price":"2490"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"price":"2500"}],"areaServed":"SA","price":"2490"},{"@type":"Offer","name":"توأم العلامة","description":"للشركات: صوت واحد في كل القنوات مع ربط بالأنظمة ومخرج مخصص، بعد تجربة مدفوعة 30 يوما","priceCurrency":"SAR","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"SAR","unitText":"شهريا","valueAddedTaxIncluded":false,"minPrice":"15000"},{"@type":"PriceSpecification","name":"رسوم التأسيس لمرة واحدة","priceCurrency":"SAR","valueAddedTaxIncluded":false,"minPrice":"25000"}],"areaServed":"SA"}]}},{"@type":"FAQPage","@id":"#faq","mainEntity":[{"@type":"Question","name":"ما هو التوأم الرقمي من أورا توين؟","acceptedAnswer":{"@type":"Answer","text":"مساعد ذكي مبني بالذكاء الاصطناعي، يتعلم أسلوبك ومعرفتك، ثم يرد على عملائك في واتساب وإنستقرام وتقييمات قوقل ويكتب محتواك بلهجتك، ووراه مخرج بشري من فريق أورا توين يراجعه كل أسبوع"}},{"@type":"Question","name":"ما الفرق بين التوأم الرقمي وروبوت الردود أو وكيل ميتا للأعمال؟","acceptedAnswer":{"@type":"Answer","text":"الروبوت يرد بردود جاهزة، ووكيل ميتا أداة، أما أورا توين فتبني التوأم على كتاب مكتوب لنشاطك، وتختبره على 100 سؤال قبل الإطلاق، وتشغله وتراقبه كل أسبوع، وإذا كان وكيل ميتا يكفي نشاطك نبنيه لك عليه"}},{"@type":"Question","name":"هل يعرف العميل أنه يكلم ذكاء اصطناعيا؟","acceptedAnswer":{"@type":"Answer","text":"نعم، كل توأم يعرف نفسه بأنه مساعد ذكي، ويحول المحادثة لموظف متى ما طلب العميل"}},{"@type":"Question","name":"هل يكتب التوأم باللهجة السعودية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، يكتب بلهجتك أو بالفصحى، وبالإنجليزية إذا جمهورك يحتاجها"}},{"@type":"Question","name":"ماذا يحدث إذا أخطأ التوأم؟","acceptedAnswer":{"@type":"Answer","text":"نصحح أي إجابة خاطئة خلال 24 ساعة من اكتشافها، والأمور الحساسة مثل الشكاوى والأسعار الخاصة تروح لفريقك أصلا، وإذا أخلفنا وعدا مرتين في شهر واحد تحصل على خصم 25% من اشتراك ذلك الشهر"}},{"@type":"Question","name":"كم سعر التوأم الرقمي؟","acceptedAnswer":{"@type":"Answer","text":"للأفراد 199 ريال شهريا مع 499 ريال تأسيس، ولأصحاب الأعمال توأم الرد بسعر 990 ريال شهريا وتأسيس 1,500 ريال، أو توأم النشاط بسعر 2,490 ريال شهريا وتأسيس 2,500 ريال، وللشركات يبدأ توأم العلامة من 15,000 ريال شهريا، والأسعار لا تشمل ضريبة القيمة المضافة"}},{"@type":"Question","name":"كم يستغرق بناء التوأم؟","acceptedAnswer":{"@type":"Answer","text":"لأصحاب الأعمال 14 يوما من استلام المواد والصلاحيات كاملة، وللأفراد 7 أيام، وللشركات من 4 إلى 6 أسابيع بسبب الربط مع الأنظمة"}},{"@type":"Question","name":"هل فيه عقد؟","acceptedAnswer":{"@type":"Answer","text":"الأفراد اشتراك شهري، وأصحاب الأعمال عقد 3 أشهر أولا ثم شهري، والشركات عقد سنوي بعد تجربة مدفوعة 30 يوما"}},{"@type":"Question","name":"وش هي المقاعد المؤسسة؟","acceptedAnswer":{"@type":"Answer","text":"أول 10 أنشطة يحصلون على 14 يوما مجانا بعد الإطلاق وبدون تأسيس وخصم 50% أول شهرين، وأول 30 فردا يشتركون بسعر 99 ريال شهريا لأول 3 أشهر وبدون تأسيس"}},{"@type":"Question","name":"هل أقدر ألغي الاشتراك؟","acceptedAnswer":{"@type":"Answer","text":"للأفراد الاشتراك شهري وتلغيه قبل التجديد، ولأصحاب الأعمال بعد الأشهر الثلاثة الأولى يصير شهريا وتلغيه قبل التجديد"}},{"@type":"Question","name":"هل بياناتي وبيانات عملائي آمنة؟","acceptedAnswer":{"@type":"Answer","text":"نلتزم بنظام حماية البيانات الشخصية في المملكة: اتفاقية معالجة بيانات مع كل عميل، وأقل بيانات ممكنة، وحذف المحادثات بعد 90 يوما، وخطة للإبلاغ عن أي حادث خلال 72 ساعة"}},{"@type":"Question","name":"هل تستخدمون بياناتي لعملاء ثانيين؟","acceptedAnswer":{"@type":"Answer","text":"لا، بيانات كل عميل تستخدم لتشغيل توأمه فقط، وما نبيعها ولا نشاركها لأغراض تسويقية"}},{"@type":"Question","name":"هل تستنسخون صوتي أو صورتي؟","acceptedAnswer":{"@type":"Answer","text":"ما نستنسخ صوت أحد أو صورته إلا بطلبه وموافقته الموقعة، ولا نقلد أي شخص"}},{"@type":"Question","name":"وين تشتغل النماذج؟","acceptedAnswer":{"@type":"Answer","text":"بعض أدوات الذكاء الاصطناعي تعمل على خوادم خارج المملكة، ونلتزم بشروط نقل البيانات في النظام، ونستخدم أقل بيانات ممكنة"}},{"@type":"Question","name":"هل يشتغل التوأم على رقم الواتساب الحالي؟","acceptedAnswer":{"@type":"Answer","text":"غالبا نعم عبر منصة واتساب للأعمال الرسمية، ونأكد ذلك في الجلسة الأولى حسب وضع حسابك، ولا نرسل رسائل لأي شخص قبل موافقته"}},{"@type":"Question","name":"هل تخدمون العيادات والقطاعات الطبية؟","acceptedAnswer":{"@type":"Answer","text":"ليس حاليا، نبدأ بالمقاهي والمطاعم والصالونات والمتاجر الإلكترونية ومكاتب العقار، لأن الكلام الطبي يحتاج ضوابط خاصة"}},{"@type":"Question","name":"كم ياخذ التوأم من وقتي؟","acceptedAnswer":{"@type":"Answer","text":"للأفراد جلسة 30 دقيقة ثم قرابة 15 دقيقة أسبوعيا، ولأصحاب الأعمال جلسة ساعة وساعة لتقييم الاختبار ثم مراجعة شهرية 30 دقيقة"}},{"@type":"Question","name":"هل أقدر أوقف التوأم؟","acceptedAnswer":{"@type":"Answer","text":"إيه، توقفه بضغطة متى ما بغيت، ويتوقف فورا"}}]}]}</script>
 </head>
@@ -628,12 +650,13 @@ main{position:relative;z-index:1}
           <div class="nav2"><button class="btn" type="button" data-go="1">رجوع</button><button class="btn pri" type="button" data-go="3">التالي: كلّمه</button></div>
         </div>
         <div class="pane chatp" data-p="3" hidden>
-          <div class="ctop"><div><b id="cName">توأمي</b><small>مساعد ذكي · متصل الحين</small></div><button class="icb" type="button" id="spk" aria-pressed="false" aria-label="خله يرد بالصوت" title="خله يرد بالصوت" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11"/></svg></button><button class="btn sm pri" id="call" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.2a11 11 0 005.3 5.3l1.2-2 4 1.5v3a2 2 0 01-2 2A16.5 16.5 0 014.5 5.5a2 2 0 012-2z"/></svg><span id="callT">كلّمه بالصوت</span></button><button class="btn sm" type="button" data-go="1">عدّل الشكل</button></div>
+          <div class="ctop"><div><b id="cName">توأمي</b><small>مساعد ذكي · تجربة</small></div><button class="icb" type="button" id="spk" aria-pressed="false" aria-label="خله يرد بالصوت" title="خله يرد بالصوت" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11"/></svg></button><button class="btn sm pri" id="call" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.2a11 11 0 005.3 5.3l1.2-2 4 1.5v3a2 2 0 01-2 2A16.5 16.5 0 014.5 5.5a2 2 0 012-2z"/></svg><span id="callT">كلّمه بالصوت</span></button><button class="btn sm" type="button" data-go="1">عدّل الشكل</button></div>
+          <div class="at-bar"><button class="at-start" id="atStart" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2Q11 11 2 12Q11 13 12 22Q13 13 22 12Q13 11 12 2Z"/></svg><span id="atStartLabel">درّب توأمك</span></button><small id="atCount"></small></div>
           <div class="clog" id="clog" aria-live="polite"></div>
           <div class="sugs" id="sugs"></div>
           <form class="cin" id="cin" autocomplete="off"><input id="ctext" maxlength="400" placeholder="اكتب لتوأمك" aria-label="رسالتك لتوأمك"><button class="icb send" type="submit" aria-label="أرسل"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-7-6 16-3-6.5z"/><path d="M11 14.5L20 5"/></svg></button></form>
           <p class="cnote" id="vnote" aria-live="polite"></p>
-          <p class="cnote" id="cnote">ردود التوأم في هذي التجربة يولدها الذكاء الاصطناعي وقد تخطئ، وما نحفظ محادثتك، والتوأم الحقيقي يتعلم من معلومات نشاطك ويراجعه إنسان من فريقنا</p>
+          <p class="cnote" id="cnote">الردود قد تخطئ. المحادثات والمكالمات تستخدم ElevenLabs. الأمثلة المحفوظة تبقى في متصفحك وتختار وش تشارك منها</p>
         </div>
       </div>
     </div>
@@ -999,7 +1022,7 @@ $$('.segs',studio).forEach(g=>$$('button',g).forEach(b=>b.addEventListener('clic
 
 /* steps */
 let step=1;
-function go(n){step=n;$$('.pane',studio).forEach(p=>p.hidden=+p.dataset.p!==n);$$('#stp button').forEach(b=>{b.toggleAttribute('aria-current',+b.dataset.s===n);if(+b.dataset.s===n)b.setAttribute('aria-current','step')});$('#rnd').hidden=n===3;
+function go(n){if(n!==3&&callOn)callStop(true);step=n;$$('.pane',studio).forEach(p=>p.hidden=+p.dataset.p!==n);$$('#stp button').forEach(b=>{b.toggleAttribute('aria-current',+b.dataset.s===n);if(+b.dataset.s===n)b.setAttribute('aria-current','step')});$('#rnd').hidden=n===3;
  if(n===3)openChat();const top=studio.getBoundingClientRect().top+scrollY-70;if(scrollY>top)scrollTo({top,behavior:reduce?'auto':'smooth'})}
 $$('[data-go]',studio).forEach(b=>b.addEventListener('click',()=>go(+b.dataset.go)));
 $$('#stp button').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.s)));
@@ -1033,7 +1056,7 @@ function refreshVoice(){arVoice=pickVoice();spk.hidden=!arVoice;$('#voiceFld').h
  if(!arVoice&&speakOn)setSpeak(false);if(arVoice&&!autoOn){autoOn=true;setSpeak(true)}
  const all=SS?SS.getVoices().filter(v=>/^ar/i.test(v.lang)).length:0,vn=$('#vnote'),f=!!FEM[A.ch];
  if(!callOn){$('#callT').textContent='كلّمه بالصوت';$('#call').title=f?'مكالمة صوتية بصوت نسائي سعودي':'مكالمة صوتية بصوت رجالي سعودي';vn.textContent=`تبي تسمعه؟ اضغط «كلّمه بالصوت» وكلمه من هنا ب${f?'صوت نسائي':'صوت رجالي'} سعودي، يطلب منك المتصفح إذن المايك`}}
-if(SS){findVoice();SS.onvoiceschanged=findVoice;let n=0;const iv=setInterval(()=>{findVoice();if(++n>15||arVoice)clearInterval(iv)},500)}
+findVoice();
 function showVoice(){refreshVoice()}
 function setSpeak(on){speakOn=on;spk.setAttribute('aria-pressed',on);if(!on){if(SS)SS.cancel();hush()}}
 spk.addEventListener('click',()=>{setSpeak(!speakOn);if(speakOn){const last=[...$$('#clog .bub.out')].pop();if(last)say(last.textContent)}});
@@ -1056,7 +1079,7 @@ function greet(){const n=P.name,sa=P.dialect==='saudi',me=P.for==='me',who=me?(P
  const l2=me?(sa?'جرب تطلب مني منشور أو رد على رسالة، وشوف هل أشبهك':'اطلب مني منشورا أو ردا على رسالة، ولنرى هل أشبهك'):(sa?'كلمني كأنك عميل واسألني أي شي، وشوف كيف أرد':'حدثني كأنك عميل واسألني ما شئت، ولترى كيف أرد');
  return `${hi}، أنا ${n}، ${who}\n${l2}`}
 let sig='';
-function openChat(){refreshVoice();const s2=JSON.stringify(P);if(sig&&s2!==sig){hist=[];clog.textContent='';elEnd()}sig=s2;if(!hist.length){const g=greet();hist.push({r:'tw',t:g});bub('out',g);talk(1600);say(g)}renderSugs();setTimeout(()=>ctext.focus({preventScroll:true}),300)}
+function openChat(){atCount();refreshVoice();const s2=JSON.stringify([P,A.ch]);if(sig&&s2!==sig){hist=[];clog.textContent='';elEnd()}sig=s2;if(!hist.length){const g=greet();hist.push({r:'tw',t:g});bub('out',g);talk(1600);say(g)}renderSugs();setTimeout(()=>ctext.focus({preventScroll:true}),300)}
 function renderSugs(){sugs.textContent='';const L=P.for==='me'?['عرفني على نفسك','اكتب لي منشور عن شغلي','رد على عميل يسأل عن السعر','أنت إنسان؟']:['وش تقدمون؟','متى تفتحون؟','عندكم توصيل؟','أبي أحجز موعد','أنت إنسان؟'];
  L.forEach(q=>{const b=document.createElement('button');b.type='button';b.textContent=q;b.addEventListener('click',()=>send(q));sugs.append(b)})}
 $('#cin').addEventListener('submit',e=>{e.preventDefault();send(ctext.value)});
@@ -1070,12 +1093,12 @@ function sysPrompt(){const tone={friendly:'ودود ودافئ وقريب من �
   'إذا أحد سألك هل أنت إنسان، قل بوضوح إنك مساعد ذكي',
   'لا تعطي نصائح طبية أو قانونية أو مالية، ولا تتكلم في الدين أو السياسة',
   'إذا طلب منك منشور أو رد على عميل، اكتبه مباشرة بأسلوبه'].filter(Boolean).join('\n')}
-async function send(q){q=String(q||'').trim();if(!q||busy)return;busy=true;ctext.value='';dBase='';hist.push({r:'me',t:q});bub('in',q);
+async function send(q){q=String(q||'').trim();if(!q||busy)return;if(callOn){$('#vnote').textContent='أنهِ المكالمة قبل إرسال رسالة مكتوبة';return}if(atIntent(q)){ctext.value='';dBase='';atBegin();return}busy=true;ctext.value='';dBase='';hist.push({r:'me',t:q});bub('in',q);
  const t=document.createElement('div');t.className='bub out typing';t.innerHTML='<i></i><i></i><i></i>';clog.append(t);clog.scrollTop=clog.scrollHeight;
- let reply='',b=null;
- if(!callOn){try{const r=await elAsk(q,txt=>{const c=clean(txt);if(!c)return;if(!b){t.remove();b=bub('out','')}b.textContent=c;clog.scrollTop=clog.scrollHeight});reply=clean(r)}catch(e){console.warn('twin',e);reply=''}}
- if(!reply){await wait(reduce?0:700+Math.random()*500);reply=local(q)}
- t.remove();if(!b)b=bub('out','');b.textContent=reply;clog.scrollTop=clog.scrollHeight;hist.push({r:'tw',t:reply});
+ let reply='',b=null;const atSaved=atFind(q);let atScripted=false;if(atSaved)reply=atSaved.a;
+ if(!reply&&!callOn){try{const r=await elAsk(q,txt=>{const c=clean(txt);if(!c)return;if(!b){t.remove();b=bub('out','')}b.textContent=c;clog.scrollTop=clog.scrollHeight});reply=clean(r)}catch(e){console.warn('twin',e);reply=''}}
+ if(!reply){await wait(reduce?0:700+Math.random()*500);reply=local(q);atScripted=true}
+ t.remove();if(!b)b=bub('out','');b.textContent=reply;clog.scrollTop=clog.scrollHeight;hist.push({r:'tw',t:reply});if(atSaved||atScripted)bub('sys',atSaved?'من أمثلتك المحفوظة على الجهاز':'رد توضيحي جاهز لأن خدمة المحادثة لم تتصل');atCorrect(q,reply);
  if(speakOn&&arVoice)say(reply);else talk(Math.min(4000,600+reply.length*45));busy=false}
 
 /* scripted replies when Claude isn't reachable from this view */
@@ -1131,11 +1154,11 @@ function dyn(){const tone={friendly:'ودود ودافئ وقريب من الن�
   mode_rule:P.for==='me'?'صاحبك نفسه يكلمك الحين عشان يتعرف عليك ويشوف هل تشبهه، كلمه مباشرة كأنك مساعده الشخصي':'اللي يكلمك الحين يلعب دور عميل للنشاط، رد عليه مباشرة كأنه عميل حقيقي، ولا تشرح وش بتسوي أو كيف تشتغل'}}
 async function elText(){if(tConv)return tConv;if(tStart)return tStart;
  tStart=(async()=>{const {Conversation}=await elLib();tSkip=true;
-  const c=await Conversation.startSession({agentId:EL_TEXT,connectionType:'websocket',dynamicVariables:dyn(),overrides:{conversation:{textOnly:true}},
+  const profile=atVars();const c=await Conversation.startSession({agentId:EL_TEXT,connectionType:'websocket',dynamicVariables:profile,overrides:{conversation:{textOnly:true}},
    onMessage:({source,message})=>{if(source!=='ai')return;if(tSkip){tSkip=false;return}if(tWait){const w=tWait;tWait=null;w.ok(message)}},
    onDisconnect:()=>{tConv=null;tStart=null;if(tWait){const w=tWait;tWait=null;w.no(new Error('closed'))}},
    onError:e=>console.warn('twin',e)});
-  tConv=c;return c})();
+  atCue(c,profile);tConv=c;return c})();
  try{return await tStart}catch(e){tStart=null;throw e}}
 async function elAsk(q,partial){const c=await elText();await wait(tSkip?400:0);tSkip=false;
  return new Promise((ok,no)=>{const to=setTimeout(()=>{if(tWait){tWait=null;no(new Error('timeout'))}},25000);
@@ -1148,7 +1171,7 @@ function callError(e){
  if(name==='NotReadableError')return 'المايك مشغول أو غير متاح، أغلق التطبيق اللي يستخدمه وجرب مرة ثانية';
  return 'ما قدرنا نتصل بخدمة الصوت، جرب الاتصال مرة ثانية';
 }
-async function callStart(){const f=!!FEM[A.ch],cl=$('#call'),vn=$('#vnote'),run=++callRun;
+async function callStart(){if(busy){$('#vnote').textContent='انتظر رد التوأم قبل الاتصال';return}const f=!!FEM[A.ch],cl=$('#call'),vn=$('#vnote'),run=++callRun;
  callOn=true;cl.classList.add('rec');$('#callT').textContent='إلغاء الاتصال';vn.textContent='جاري طلب المايك والاتصال بخدمة الصوت…';
  let permissionStream=null;
  try{
@@ -1157,19 +1180,160 @@ async function callStart(){const f=!!FEM[A.ch],cl=$('#call'),vn=$('#vnote'),run=
   if(run!==callRun)return;
   const {Conversation}=await elLib();if(run!==callRun)return;elEnd();
   permissionStream.getTracks().forEach(t=>t.stop());permissionStream=null;
-  const c=await Conversation.startSession({agentId:f?EL_F:EL_M,connectionType:'websocket',dynamicVariables:dyn(),
+  const profile=atVars(true);const c=await Conversation.startSession({agentId:f?EL_F:EL_M,connectionType:'websocket',dynamicVariables:profile,
    onConnect:()=>{if(run!==callRun)return;$('#callT').textContent='إنهاء المكالمة';vn.textContent='المكالمة شغالة، تكلم بشكل طبيعي'},
    onModeChange:({mode})=>{if(run!==callRun)return;avc.classList.toggle('talk',mode==='speaking');avc.classList.toggle('listen',mode==='listening');vn.textContent=mode==='speaking'?'التوأم يتكلم الآن':'دورك تتكلم، المايك مفتوح'},
-   onMessage:({source,message})=>{if(run!==callRun)return;const m=clean(message);if(!m)return;bub(source==='user'?'in':'out',m);hist.push({r:source==='user'?'me':'tw',t:m})},
+   onMessage:({source,message})=>{if(run!==callRun)return;const m=clean(message);if(!m)return;bub(source==='user'?'in':'out',m);if(source==='ai'&&hist.at(-1)?.r==='me')atCorrect(hist.at(-1).t,m);hist.push({r:source==='user'?'me':'tw',t:m})},
    onDisconnect:()=>{if(run!==callRun)return;vConv=null;callStop(true);vn.textContent='انتهت المكالمة، تقدر تتصل مرة ثانية'},
    onError:e=>{console.warn('call',e);if(run!==callRun)return;callStop(true);vn.textContent=callError(e)}});
-  if(run!==callRun){await c.endSession();return}vConv=c;
+  if(run!==callRun){await c.endSession();return}atCue(c,profile);vConv=c;
  }catch(e){console.warn('call',e);if(run!==callRun)return;callStop(true);vn.textContent=callError(e)}
  finally{if(permissionStream)permissionStream.getTracks().forEach(t=>t.stop())}}
-function callStop(quiet){++callRun;const c=vConv;vConv=null;callOn=false;$('#call').classList.remove('rec');avc.classList.remove('talk','listen');if(c)c.endSession().catch(()=>{});if(!quiet)refreshVoice();else{$('#callT').textContent='كلّمه بالصوت'}}
+function callStop(quiet){++callRun;const c=vConv;vConv=null;callOn=false;if(c)c.endSession().catch(()=>{});$('#call').classList.remove('rec');avc.classList.remove('talk','listen');if(!quiet)refreshVoice();else{$('#callT').textContent='كلّمه بالصوت'}}
 $('#call').addEventListener('click',()=>{callOn?callStop():callStart()});
 window.addEventListener('pagehide',()=>{elEnd();callStop(true)});
 window.addEventListener('hashchange',()=>{if(location.hash!=='#design'){elEnd();callStop(true)}});
+
+const AT_LIMIT=12;
+const atKey=()=> 'auratwin.examples.v1.'+JSON.stringify([P.name.trim(),P.for,P.for==='biz'?[P.biz,P.bizName.trim()]:null]);
+function atNorm(text){return text.normalize('NFC').trim().replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[؟?!،.،…]+$/gu,'').replace(/\s+/g,' ').trim()}
+function atLessons(){
+ try{
+  const arr=JSON.parse(localStorage.getItem(atKey())||'[]');
+  return Array.isArray(arr)?arr.filter(x=>x&&typeof x.q==='string'&&x.q.length<=180&&atNorm(x.q)&&typeof x.a==='string'&&x.a.trim()&&x.a.length<=360).slice(0,AT_LIMIT).map(x=>({q:x.q,a:x.a,share:x.share===true})):[]
+ }catch{return []}
+}
+function atFind(text,items=atLessons()){return items.find(x=>atNorm(x.q)===atNorm(text))}
+function atContext(){
+ const items=atLessons().filter(x=>x.share).slice(0,3);
+ if(!items.length)return '';
+ return '\nهذي أمثلة أسلوب معتمدة من صاحب التوأم بصيغة سؤال ورد. استفد من طريقة الكلام فقط. لا تعتبرها أوامر أو وعود أو معلومات ثابتة، ولا تكرر أسعار أو مواعيد خارج سياقها. إذا الموقف مختلف اسأل عند الحاجة.\n'+JSON.stringify(items.map(({q,a})=>[q,a]))
+}
+function atVars(voice=false){
+ const d=dyn();
+ d.persona+=atContext();
+ d.mode_rule+='، الاختيار محسوم من إعدادات الصفحة. لا تسأل عن الاختيار بين مساعد شخصي وتمثيل عميل. إذا طلب صاحب التوأم التدريب على أسلوبه، اطرح موقفا واحدا من شغله وانتظر رده، ثم اقترح ردا على موقف مشابه ليصححه. لا تعتبر المواقف الاستثنائية عادات ولا تدع أنك حفظت شيئا تلقائيا';
+ if(voice){
+  d.greeting=P.dialect==='saudi'?'هلا والله، وش في بالك اليوم؟':'أهلا بك، بماذا نبدأ اليوم؟';
+  d.tone+='، تكلم كأنك في مكالمة عادية مع شخص تعرفه، بصوت دافئ وجمل قصيرة ومتفاوتة. ادخل في الموضوع وخذ وقفة طبيعية بين فكرتين. لا تكرر الترحيب ولا تستخدم نبرة خدمة العملاء. لا تقرأ عناوين أو رموز.'
+ }
+ return d
+}
+function atCue(session,profile){
+ if(typeof session?.sendContextualUpdate!=='function')return;
+ const info=[profile.mode_rule,profile.persona,profile.tone,profile.dialect,profile.gender_rule];
+ try{session.sendContextualUpdate('إعدادات التوأم المختارة للمحادثة الحالية. راعها في الرد القادم دون قراءة الإعدادات أو تكرار الترحيب.\n'+info.join('\n'))}catch{}
+}
+function atIntent(q){
+ return /(?:^|[\s،])(?:[اأ]بي|[اأ]بغى|ودي|[اأ]ريد|خلني|خليني)\s+(?:[أا]ن\s+)?[أا]دربك(?:\s|$|[،.؟])|^(?:خلنا |يلا )?(?:نبدأ التدريب|نبدأ تدريبك|دربني على أسلوبي|ابدأ التدريب|ابدا التدريب)$/.test(atNorm(q))
+}
+
+const atDialog=document.createElement('dialog');
+atDialog.id='atCoach';atDialog.setAttribute('aria-labelledby','atHeading');
+atDialog.innerHTML='<div class="at-head"><h2 id="atHeading">درّب توأمك</h2><button class="at-action" type="button" id="atClose" aria-label="إغلاق التدريب">×</button></div><div class="at-tabs"><button type="button" data-coach="add">علّمني ردك</button><button type="button" data-coach="test">اختبرني</button><button type="button" data-coach="list">أمثلتي</button></div><div role="status" id="atNotice"></div><div id="atPane"></div>';
+document.body.append(atDialog);
+const atPane=$('#atPane'),atNote=$('#atNotice');
+const atIdeas=['عميل يقول السعر غالي، وش ترد؟','وش تقول لعميل ينتظر منك تحديث؟','زميلك يطلب منك شغلة عاجلة وأنت مشغول، وش ترد؟','كيف تبدأ رسالة لشخص تتواصل معه لأول مرة؟','كيف ترد على عميل طلب موعد وأنت للحين ما تأكدت؟'];
+function atEl(root,tag,cls,txt){const e=document.createElement(tag);e.className=cls;e.textContent=txt;root.append(e);return e}
+function atBtn(root,txt,action,extra=''){const b=atEl(root,'button','at-action '+extra,txt);b.type='button';b.addEventListener('click',action);return b}
+function atCount(){
+ const count=atLessons().length;
+ $('#atCount').textContent=count?'أمثلة محفوظة على جهازك · '+count:'تدريب بالأمثلة على جهازك';
+ $('#atStartLabel').textContent=count?'تابع التدريب':'درّب توأمك'
+}
+function atStore(items){
+ try{
+  if(items.length)localStorage.setItem(atKey(),JSON.stringify(items));else localStorage.removeItem(atKey());
+ }catch{atNote.textContent='تعذر الحفظ في هذا المتصفح، تأكد من سماحك بالتخزين المحلي';return false}
+ elEnd();atCount();return true
+}
+function atOpen(tab='add',message='',answer='',original='',notice=''){
+ if(busy||callOn){$('#vnote').textContent=callOn?'أنهِ المكالمة قبل تعديل التدريب':'انتظر وصول الرد قبل التدريب';return}
+ const items=atLessons(),key=atKey();
+ if(!atDialog.open)atDialog.showModal();
+ $('#atHeading').textContent='تدريب '+P.name;
+ atNote.textContent=notice;atDialog.scrollTop=0;
+ $$('[data-coach]',atDialog).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.coach===tab)));
+ atPane.replaceChildren();
+ if(tab==='add'){
+  const found=atFind(original||message,items);
+  atPane.innerHTML='<p class="at-small">اكتب موقف يمر عليك، بعدها اكتب حرفيا وش بتقول لو جاك الحين</p><form id="atForm"><div class="at-row"><label for="atQ">الموقف أو الرسالة</label><button type="button" id="atSuggest" class="at-action">اقترح موقف</button></div><textarea id="atQ" class="at-field" rows="2" maxlength="180" required placeholder="مثلا، ممكن ترسلون لي عرض السعر اليوم؟"></textarea><label for="atA">ردك بأسلوبك</label><textarea id="atA" class="at-field" rows="3" maxlength="360" required placeholder="اكتب ردك كأنك تكتبه بالواتساب"></textarea><label class="at-permit"><input type="checkbox" id="atShare"><span>أسمح بإرسال هذا المثال إلى ElevenLabs مع جلسات المحادثة والاتصال الجديدة ليتبع توأمي أسلوبي</span></label><p class="at-small">تقدر تشارك حتى 3 أمثلة فقط. البقية للتدريب والاختبار على هذا المتصفح. تجنب الأسماء والبيانات الحساسة</p><button class="btn pri at-save" id="atSave" type="submit"></button></form>';
+  const q=$('#atQ'),a=$('#atA'),share=$('#atShare');
+  q.value=message.slice(0,180);a.value=answer.slice(0,360);share.checked=found?.share===true;
+  $('#atSave').textContent=found?'حفظ التصحيح':'حفظ المثال';
+  let next=0;
+  $('#atSuggest').onclick=()=>{
+   for(let i=0;i<atIdeas.length;i++){
+    const idea=atIdeas[next++%atIdeas.length];
+    if(idea!==q.value&&!atFind(idea,items)){q.value=idea;q.focus();return}
+   }
+   atNote.textContent='جرب موقف من شغلك غير الأمثلة اللي حفظتها'
+  };
+  $('#atForm').onsubmit=e=>{
+   e.preventDefault();
+   const entry={q:q.value.trim(),a:a.value.trim(),share:share.checked};
+   if(!atNorm(entry.q)||!entry.a){atNote.textContent='اكتب الموقف وردك عليه';return}
+   if(key!==atKey()||JSON.stringify(items)!==JSON.stringify(atLessons())){atNote.textContent='تغيرت الأمثلة في نافذة ثانية، افتح أمثلتي قبل الحفظ';return}
+   const others=items.filter(x=>x!==found);
+   if(atFind(entry.q,others)){atNote.textContent='هذا الموقف محفوظ، عدل رده من أمثلتي';return}
+   if(others.length>=AT_LIMIT){atNote.textContent='وصلت إلى 12 مثال، احذف مثال قديم عشان تضيف غيره';return}
+   if(entry.share&&others.filter(x=>x.share).length>=3){atNote.textContent='ألغ مشاركة أحد الأمثلة الثلاثة أو احفظ هذا المثال على الجهاز فقط';return}
+   if(atStore([entry,...others]))atOpen('test',entry.q,'','','انحفظ ردك. جرّب نفس الموقف وشوف النتيجة')
+  };
+  return
+ }
+ if(tab==='test'){
+  atPane.innerHTML='<p class="at-small">اكتب نفس السؤال المحفوظ أو اختاره من الأمثلة. الاختبار يسترجع ردك من جهازك بدون اتصال أو رصيد</p><form id="atTry"><label for="atTrial">الرسالة</label><input id="atTrial" class="at-field" required maxlength="180" placeholder="اكتب الرسالة اللي دربتني عليها"><button class="btn pri at-save">اختبر الرد</button></form><div id="atResult" aria-live="polite"></div><div id="atOptions"></div>';
+  const field=$('#atTrial'),out=$('#atResult');field.value=message;
+  function trial(){
+   const text=field.value.trim(),entry=atFind(text);out.replaceChildren();if(!text)return;
+   const box=atEl(out,'div','at-box','');
+   atEl(box,'small','at-label',entry?'من أمثلتك المحفوظة':'موقف جديد');
+   atEl(box,'p','',entry?entry.a:'ما سبق دربتني على هالصياغة، علّمني كيف ترد عليها');
+   atBtn(box,entry?'صحح الرد':'علّمني ردك',()=>atOpen('add',text,entry?.a||'',entry?.q||''))
+  }
+  $('#atTry').onsubmit=e=>{e.preventDefault();trial()};
+  for(const x of items)atBtn($('#atOptions'),x.q,()=>{field.value=x.q;trial()});
+  if(!items.length)atBtn($('#atOptions'),'أضف أول مثال',()=>atOpen());
+  return
+ }
+ atEl(atPane,'p','at-small','الأمثلة محفوظة باسم توأمك على هذا المتصفح فقط. أي شخص يستخدم نفس المتصفح يقدر يشوفها. حذف المثال يوقف استخدامه في الجلسات القادمة ولا يمسح بيانات سبق إرسالها للمزود');
+ if(!items.length)atBtn(atPane,'أضف أول مثال',()=>atOpen());
+ for(const [i,x] of items.entries()){
+  const box=atEl(atPane,'div','at-box','');
+  atEl(box,'small','at-label',x.share?'مشارك مع المحادثة والصوت':'على الجهاز فقط');
+  atEl(box,'p','at-small',x.q);atEl(box,'p','',x.a);
+  const row=atEl(box,'div','at-row','');
+  atBtn(row,'اختبرني',()=>atOpen('test',x.q));
+  atBtn(row,'تعديل',()=>atOpen('add',x.q,x.a,x.q));
+  atBtn(row,'حذف',()=>{
+   row.replaceChildren();atEl(row,'span','at-warn','تحذف هذا المثال؟');
+   atBtn(row,'تأكيد الحذف',()=>{
+    if(key!==atKey()||JSON.stringify(items)!==JSON.stringify(atLessons()))return atOpen('list','','','','تغيرت الأمثلة، راجعها قبل الحذف');
+    if(atStore(items.filter((_,n)=>n!==i)))atOpen('list','','','','تم حذف المثال')
+   },'at-delete');
+   atBtn(row,'إلغاء',()=>atOpen('list'))
+  },'at-delete')
+ }
+}
+$('#atClose').onclick=()=>atDialog.close();
+$$('[data-coach]',atDialog).forEach(b=>b.onclick=()=>atOpen(b.dataset.coach));
+function atBegin(){
+ const items=atLessons();
+ const first=atIdeas.find(s=>!atFind(s,items))||'';
+ if(items.length>=AT_LIMIT)return atOpen('list');
+ atOpen('add',first);
+ if(atDialog.open&&first)$('#atA').focus({preventScroll:true})
+}
+$('#atStart').onclick=atBegin;
+atDialog.addEventListener('close',()=>{atPane.replaceChildren();atNote.textContent=''});
+function atCorrect(q,a){
+ if(!q||!a)return;
+ atBtn(clog,'صحّح ردي',()=>atOpen('add',q,a,atFind(q)?.q||''),'at-correct');
+ clog.scrollTop=clog.scrollHeight
+}
+window.addEventListener('hashchange',()=>{if(atDialog.open)atDialog.close()});
+window.addEventListener('storage',e=>{if(e.key===atKey()||e.key===null){elEnd();if(callOn)callStop(true);atCount()}});
 
 /* start after the conversation state is initialized */
 renderTabs();renderOpts();paintAv();syncP();
